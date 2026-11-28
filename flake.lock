@@ -1544,11 +1544,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795852469,
-        "narHash": "sha256-rV52SyHk6eaX/vB3QoJJdSA2ZdozGEXtnQfyaFxnZEY=",
+        "lastModified": 1795896557,
+        "narHash": "sha256-VPpfZs6Yxm5bCjN8T9TcvdbM7S+sLe2mJzK8bl1pjUY=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-linehash",
-        "rev": "4c6c3639d9f1dbc2f1185567b030c62ece116c3d",
+        "rev": "f38159169a1e185191b30755fbc85fc2b665c8b5",
         "type": "github"
       },
       "original": {
