@@ -1770,11 +1770,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795854421,
-        "narHash": "sha256-wo3caJSaECrn5t5KQJYZsnKuZohzZsKxXGm2OvjN0Hk=",
+        "lastModified": 1795898131,
+        "narHash": "sha256-boKsaGUTLEhdGpUA837gJqikgNgZOHGUL8mXR+rlA6k=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-pi-bolt",
-        "rev": "cec9d754c61271ee31fe91f6b4f9d86f0abd6934",
+        "rev": "5d7bc19a6246a8e3bafe5adbd53e8bdca017beaa",
         "type": "github"
       },
       "original": {
