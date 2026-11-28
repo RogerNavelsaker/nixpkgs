@@ -898,11 +898,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795768341,
-        "narHash": "sha256-Aj9OzCgHLT+2EvWHZXv+zysBdGFatmgXcqh6MFusSJk=",
+        "lastModified": 1795896797,
+        "narHash": "sha256-Biowxbgm9Jk9ExjZNc/EirmSx3QCmKlfjDzsdzeUKjQ=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-antigravity",
-        "rev": "e7216a4c313db4c2acc63e3f6263d2bc111663d9",
+        "rev": "6e41bbb7645076dd720e93da0d2533dc923e6f8e",
         "type": "github"
       },
       "original": {
