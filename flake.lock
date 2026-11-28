@@ -1522,11 +1522,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733816,
-        "narHash": "sha256-X0CK4DJuzpSGCemIM6McUe7y8+ZOJoOdDuy33E60eAk=",
+        "lastModified": 1795907464,
+        "narHash": "sha256-lIr9pQh4wm4vtK4aODZKO3oz3ZfZvHum1IdhsvNpWL0=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-lightcraft",
-        "rev": "be6988e7bfa8c2d36e57602ae602da9116a397db",
+        "rev": "d11c438fb260179a874d4ec30d91f360e263f9f6",
         "type": "github"
       },
       "original": {
