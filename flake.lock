@@ -1401,11 +1401,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733811,
-        "narHash": "sha256-6cvivRskozwEagLwshlKrtQ5gAGDTYcDZcj41c6osPs=",
+        "lastModified": 1795938928,
+        "narHash": "sha256-+/9QC/jPZhT6Yn3l6dbFhIkDEjRCCn2oDJfxI26BTSA=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-gridcraft",
-        "rev": "4f02f3aed01e211c7f8fc54c96de2646f21e6a32",
+        "rev": "d4dda836f8e2341b64742881911730dc4fd5281e",
         "type": "github"
       },
       "original": {
