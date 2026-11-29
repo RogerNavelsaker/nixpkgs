@@ -1045,11 +1045,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733791,
-        "narHash": "sha256-1+vnmoL/EKMrqDbaD5W0ilNUNQ+gLSVImAMAjWRX1AY=",
+        "lastModified": 1795938487,
+        "narHash": "sha256-fWNLsJR0K7AQzDYbG6EbFJVQpSmjDPNZ9+lr2iKlwdo=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-cadcraft",
-        "rev": "1d14ca15a8d32016bcdc9bfc80e94cf57fd099d5",
+        "rev": "2e912b4a31dbaaceadc3f25e45e0653167c6ef8c",
         "type": "github"
       },
       "original": {
