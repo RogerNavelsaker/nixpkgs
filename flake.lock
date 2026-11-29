@@ -1212,11 +1212,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733842,
-        "narHash": "sha256-hBrNgKLp83SFH5Ckg/ukX586vCdZypnkl1f3KWQYqd8=",
+        "lastModified": 1795940091,
+        "narHash": "sha256-w1V/6FKMdEwJszd8XMgr7Rk29YE9qyjDvW6788UIWZU=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-deckcraft",
-        "rev": "6b590ad1ad079dfb3ebcbc5dede72ef645d723df",
+        "rev": "084838de6a7559a7b7f7cef32f3e2e5b94127c82",
         "type": "github"
       },
       "original": {
