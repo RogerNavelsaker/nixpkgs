@@ -1954,11 +1954,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733830,
-        "narHash": "sha256-rze5AnFL2gN+RuIL1wZFUhl/RL0Sn4RPJfpa40iMEWc=",
+        "lastModified": 1795964101,
+        "narHash": "sha256-I9JiEHr6rsuwLBYj+teGbto2LGBNIsA8ljcQT+JWLJo=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-soundcraft",
-        "rev": "f8d562fb365da2cae924e5659baea1dc3e971bd9",
+        "rev": "ed96e0c1c5eea777c6c0496bb823cc4f0b568a58",
         "type": "github"
       },
       "original": {
