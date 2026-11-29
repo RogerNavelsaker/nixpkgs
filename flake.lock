@@ -1232,11 +1232,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733847,
-        "narHash": "sha256-K5IDH2d4lOT4khtFd0OuT7/zDxtmI8AmuYvcsGuqN5Y=",
+        "lastModified": 1795935792,
+        "narHash": "sha256-yIbZpxE3wG6iFB1vqyLjYRoSvey2ck5gA/3EgHC7iPM=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-designcraft",
-        "rev": "90f9c575fa226573aab73fbbeb155261d2c08699",
+        "rev": "d413227c3e6764e4e98fcbeaca706f9df7a791f8",
         "type": "github"
       },
       "original": {
