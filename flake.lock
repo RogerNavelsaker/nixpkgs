@@ -1337,11 +1337,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733806,
-        "narHash": "sha256-5ZirsKA2l6AK380Qj5WCUrl5LfZH7Mxhl2wL9sFtZSg=",
+        "lastModified": 1795938822,
+        "narHash": "sha256-aYahNGVo6elOKoWFiT4FzrRpEQh0ExH11xgz0IOhqXY=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-filmcraft",
-        "rev": "db8707fe1599e78f620647ad4809676f7f3c2419",
+        "rev": "8afb9c99e0ce5f358c5aed6900a1a28bbf0c39fc",
         "type": "github"
       },
       "original": {
