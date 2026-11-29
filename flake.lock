@@ -1276,11 +1276,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733796,
-        "narHash": "sha256-CkmHgkDcfPk4d9+1vSckVAS6e0gcsQ9/I6KbqO+mjWE=",
+        "lastModified": 1795984572,
+        "narHash": "sha256-Ovec99po30L0LOLRgeOWQwNcB1TDE05CeOgyZt3Z3Lg=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-effectcraft",
-        "rev": "b6e24bedd54add1d9578c62a514f5260c5993547",
+        "rev": "4fe031fc2b211a1acc39a9b17f1c6f4383b92b91",
         "type": "github"
       },
       "original": {
