@@ -1317,11 +1317,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733801,
-        "narHash": "sha256-GgfNvmCx9rSEBf7vHmyQK7SMvUSnESkLZEoErWfMPtQ=",
+        "lastModified": 1796029591,
+        "narHash": "sha256-b4iZi8ZrX2HO9wv5JKvyLyESocSTp/ZNjhAJZ9hAmos=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-figcraft",
-        "rev": "ab62d41ff06f73cd75346a19b7caea33bfc7a66f",
+        "rev": "80750566b2cdc5850c10c0a56194425e44f18e8f",
         "type": "github"
       },
       "original": {
