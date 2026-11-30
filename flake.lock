@@ -2098,11 +2098,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733834,
-        "narHash": "sha256-kpk03ipfUvgbeB6+z2IgQkADWd0C3UpzFeu+DLZ9fII=",
+        "lastModified": 1796025198,
+        "narHash": "sha256-cUigPR59tcTutcptDbwBrzbdcWEyk3bbifexXfEObOs=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-vectorcraft",
-        "rev": "cda87d97d031211fa483e080daca4395d28e4dd0",
+        "rev": "ee172cc741848fd968d008e1257a813c44c347c8",
         "type": "github"
       },
       "original": {
