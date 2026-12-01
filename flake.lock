@@ -1107,11 +1107,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795736137,
-        "narHash": "sha256-UyC20s8gFm9p69sVOcWs7oubUfNEuSqd9RcUSbAXwT0=",
+        "lastModified": 1796090824,
+        "narHash": "sha256-ofu0muk2xuO9Di7iv3VQIplJ/6T8xpUH4WE3oN+uYa8=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-claude-code",
-        "rev": "66c4542768f1739906f4770542436e5c90097fe3",
+        "rev": "475c0feb5a293e29327ab88ecaeb3b1c7b89271d",
         "type": "github"
       },
       "original": {
