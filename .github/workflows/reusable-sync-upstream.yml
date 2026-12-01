@@ -2,6 +2,11 @@ name: Reusable Sync Upstream
 
 on:
   workflow_call:
+    inputs:
+      ci_ref:
+        description: Ref of RogerNavelsaker/nixpkgs to fetch shared ci/ scripts from (override only to test a branch)
+        type: string
+        default: main
     secrets:
       CACHIX_AUTH_TOKEN:
         required: false
@@ -23,7 +28,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: RogerNavelsaker/nixpkgs
-          ref: main
+          ref: ${{ inputs.ci_ref }}
           path: .nixpkgs-ci
 
       - name: Stage shared CI scripts
@@ -58,9 +63,9 @@ jobs:
       - name: Refresh flake.lock (nixpkgs, bun2nix)
         id: lock
         run: |
-          [ -f flake.lock ] && cp flake.lock "$RUNNER_TEMP/flake.lock.pre"
+          if [ -f flake.lock ]; then cp flake.lock "$RUNNER_TEMP/flake.lock.pre"; fi
           nix shell nixpkgs#jq -c bash "$RUNNER_TEMP/nixpkgs-ci/refresh-lock.sh"
-          [ -f flake.lock ] && cp flake.lock "$RUNNER_TEMP/flake.lock.new"
+          if [ -f flake.lock ]; then cp flake.lock "$RUNNER_TEMP/flake.lock.new"; fi
 
       - name: Build default package (before commit)
         id: build
