@@ -1128,11 +1128,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1795740858,
-        "narHash": "sha256-BrQ9Ht7hBKcnz6KTeQxtdH9l1A9RC++IPbeXK+oeSyM=",
+        "lastModified": 1796126119,
+        "narHash": "sha256-ztOyxbYdBegg13M1OsUvsvhk2DeViQRmLSaQpNAuWn4=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-cloudflare-cli",
-        "rev": "2074aca1608447c1b30eb7ee64bdc845779efd0a",
+        "rev": "12ebe2646bbc35e5d50fc654ab417bec7ade961d",
         "type": "github"
       },
       "original": {
