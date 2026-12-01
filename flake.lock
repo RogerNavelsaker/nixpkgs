@@ -1730,11 +1730,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795733821,
-        "narHash": "sha256-dhSSH2bkt0y806w5+PW6lzFs7IYxVaa9/WwXEiJ8sSQ=",
+        "lastModified": 1796090695,
+        "narHash": "sha256-7VLIOnNGlIjGwKfiF5mAUbJ0tw7dcR1XQlJ1RxQpJC8=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-pdfcraft",
-        "rev": "e04be90d90302ab135f9e96dca8adf9c34f71592",
+        "rev": "83ca8a57370ac185f42943dc178c5affb05366ab",
         "type": "github"
       },
       "original": {
