@@ -1502,11 +1502,11 @@
         "utils": "utils_3"
       },
       "locked": {
-        "lastModified": 1795815931,
-        "narHash": "sha256-omcfmsV/n6vc0Jmzsvr9rQoD6/iVWA5hO0AwcnPjmiQ=",
+        "lastModified": 1796092771,
+        "narHash": "sha256-QbexMzwDkXWgXOSD9lQNZslQ2plaj1k8r7/m3tIpFfU=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-lean-ctx",
-        "rev": "6efb2d291dd1ce83d01411bc7485d1a32ea46dd2",
+        "rev": "26b0f0ff86f6d0abf0b3c847058cf26b40d4a6b9",
         "type": "github"
       },
       "original": {
