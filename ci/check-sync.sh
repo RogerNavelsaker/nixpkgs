@@ -97,6 +97,8 @@ else
       case "$latest" in "$manifest_version"*) pass "pinned rev == upstream HEAD (${latest:0:12})";;
         *) bad "pinned rev $manifest_version != upstream HEAD $latest";; esac
     elif [ "$manifest_version" = "$latest" ]; then pass "manifest version == latest upstream ($latest)"
+    elif [ "$KIND" = github-release ] && [ "$(gh api "repos/$UPSTREAM/releases/latest" -q '.assets | length' 2>/dev/null)" = 0 ]; then
+      skip "manifest version $manifest_version != latest upstream $latest (release has no assets yet)"
     else bad "manifest version $manifest_version != latest upstream $latest"; fi
   fi
 fi
