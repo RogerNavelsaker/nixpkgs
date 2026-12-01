@@ -2,7 +2,7 @@ name: sync-meta-flake
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [nixpkg-updated]
@@ -30,14 +30,20 @@ jobs:
         with:
           name: rogernavelsaker
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
-      - name: Sync nixpkg-* inputs
-        id: sync
+      - name: Assemble store index from nixpkg-* releases
+        id: index
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: scripts/sync-meta-flake.sh
+        run: nix shell nixpkgs#jq -c scripts/build-store-index.sh
+      - name: Sync legacy nixpkg-* inputs (only while flake.nix still has them)
+        id: legacy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if grep -q '^    nixpkg-[a-z0-9-]*\.url' flake.nix; then scripts/sync-meta-flake.sh; else echo "no legacy inputs"; fi
       - name: nix flake check
         run: nix flake check --accept-flake-config
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: sync nixpkg-* inputs ${{ steps.sync.outputs.summary || github.event.client_payload.repo || 'lock bump' }}"
-          file_pattern: flake.nix flake.lock
+          commit_message: "chore: sync nixpkg-* ${{ steps.index.outputs.summary || 'store index' }}${{ steps.legacy.outputs.summary && format('; inputs {0}', steps.legacy.outputs.summary) || '' }}"
+          file_pattern: flake.nix flake.lock index/*.json

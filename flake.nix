@@ -202,16 +202,53 @@
     nixpkg-warren.inputs.trellis.follows = "nixpkg-trellis";
   };
 
-  outputs = inputs@{ nixpkgs, ... }:
-    let
-      system = "x86_64-linux";
-      lib = nixpkgs.lib;
-      packageInputs = builtins.removeAttrs inputs [ "nixpkgs" "self" ];
 
+  # Output shape is unchanged: nixpkgs.<system>.<pkg>.
+  #
+  # Primary source: index/<system>.json (built by scripts/build-store-index.sh
+  # from each nixpkg-*'s `store-index` release). Entries become fake derivations
+  # whose outPaths substitute from rogernavelsaker.cachix.org; `.original` lazily
+  # fetches the real flake at the recorded rev (nothing is fetched until used).
+  #
+  # Fallback (legacy, removed by scripts/drop-legacy-inputs.sh once every repo
+  # publishes a manifest): the nixpkg-* flake inputs above, used only for
+  # packages absent from the index.
+  outputs = inputs@{ self, ... }:
+    let
+      mkFake = import ./nix/mk-fake-derivation.nix;
+      legacyInputs = builtins.removeAttrs inputs [ "nixpkgs" "self" ];
+      stripPrefix = name: builtins.substring 7 (builtins.stringLength name) name; # "nixpkg-"
+      indexFile = system: ./index/${system}.json;
+      readIndex = system:
+        if builtins.pathExists (indexFile system)
+        then builtins.fromJSON (builtins.readFile (indexFile system))
+        else { };
+      indexSystems = builtins.filter (n: n != null) (map
+        (f:
+          let m = builtins.match "(.*)\\.json" f; in
+          if m == null then null else builtins.head m)
+        (builtins.attrNames (builtins.readDir ./index)));
+      systems = builtins.attrNames (builtins.listToAttrs (map (s: { name = s; value = null; }) (indexSystems ++ [ "x86_64-linux" ])));
+
+      forSystem = system:
+        let
+          index = readIndex system;
+          fromIndex = builtins.mapAttrs
+            (name: entry: mkFake {
+              path = [ "nixpkgs" system name ];
+              original = (builtins.getFlake "github:${entry.repo}/${entry.rev}").packages.${system}.default;
+            } entry)
+            index;
+          fromLegacy = builtins.listToAttrs (builtins.concatMap
+            (iname:
+              let flake = legacyInputs.${iname}; in
+              if flake ? packages && flake.packages ? ${system}
+              then [{ name = stripPrefix iname; value = flake.packages.${system}.default; }]
+              else [ ])
+            (builtins.attrNames legacyInputs));
+        in
+        fromLegacy // fromIndex;
     in {
-      nixpkgs.${system} = lib.mapAttrs' (name: flake:
-        lib.nameValuePair (lib.removePrefix "nixpkg-" name)
-          flake.packages.${system}.default
-      ) packageInputs;
+      nixpkgs = builtins.listToAttrs (map (s: { name = s; value = forSystem s; }) systems);
     };
 }
