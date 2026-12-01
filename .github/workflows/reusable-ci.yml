@@ -18,6 +18,11 @@ on:
         required: false
         type: string
         default: auto
+      sync_checks:
+        description: Run ci/check-sync.sh (set false only to pilot/test the store index while upstream is drifted)
+        required: false
+        type: boolean
+        default: true
       ci_ref:
         description: Ref of RogerNavelsaker/nixpkgs providing ci/*.sh (override only to test an unmerged branch)
         required: false
@@ -70,6 +75,7 @@ jobs:
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
       - name: Sync checks
+        if: inputs.sync_checks
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
           GH_TOKEN: ${{ github.token }}
