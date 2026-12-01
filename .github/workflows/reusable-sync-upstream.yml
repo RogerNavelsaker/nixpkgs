@@ -55,19 +55,46 @@ jobs:
         run: |
           nix shell nixpkgs#jq -c bash -c '. "$RUNNER_TEMP/nixpkgs-ci/lib.sh"; echo "value=$(read_version || true)" >> "$GITHUB_OUTPUT"'
 
+      - name: Refresh flake.lock (nixpkgs, bun2nix)
+        id: lock
+        run: |
+          [ -f flake.lock ] && cp flake.lock "$RUNNER_TEMP/flake.lock.pre"
+          nix shell nixpkgs#jq -c bash "$RUNNER_TEMP/nixpkgs-ci/refresh-lock.sh"
+          [ -f flake.lock ] && cp flake.lock "$RUNNER_TEMP/flake.lock.new"
+
       - name: Build default package (before commit)
-        run: nix build .#default --accept-flake-config --no-link
+        id: build
+        run: |
+          if nix build .#default --accept-flake-config --no-link; then exit 0; fi
+          if [ "${{ steps.lock.outputs.lock_changed }}" != true ]; then exit 1; fi
+          echo "::error::build failed with refreshed flake.lock; reverting lock refresh, keeping upstream sync"
+          cp "$RUNNER_TEMP/flake.lock.pre" flake.lock
+          echo "lock_reverted=true" >> "$GITHUB_OUTPUT"
+          nix build .#default --accept-flake-config --no-link
 
       - name: Commit to default branch
         id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          lock_commit=false
+          if [ "${{ steps.lock.outputs.lock_changed }}" = true ] && [ "${{ steps.build.outputs.lock_reverted }}" != true ]; then
+            lock_commit=true
+            cp "$RUNNER_TEMP/flake.lock.pre" flake.lock   # sync commit carries the pre-refresh lock
+          fi
           git add -A
-          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m "chore: sync upstream ${{ steps.version.outputs.value }}"
-          git push
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          committed=false
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync upstream ${{ steps.version.outputs.value }}"
+            committed=true
+          fi
+          if [ "$lock_commit" = true ]; then
+            cp "$RUNNER_TEMP/flake.lock.new" flake.lock
+            git add flake.lock
+            if ! git diff --cached --quiet; then git commit -m "chore: refresh flake.lock"; committed=true; fi
+          fi
+          if [ "$committed" = true ]; then git push; fi
+          echo "changed=$committed" >> "$GITHUB_OUTPUT"
 
       - name: Verify sync (fails run if version is stale)
         env:
