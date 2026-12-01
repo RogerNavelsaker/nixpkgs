@@ -6,6 +6,7 @@ cd "$(dirname "$0")/.."
 
 OWNER="${OWNER:-RogerNavelsaker}"
 FLAKE=flake.nix
+grep -q "^    nixpkgs\.url" "$FLAKE" || { echo "legacy inputs dropped (scripts/drop-legacy-inputs.sh); nothing to sync"; exit 0; }
 
 token="${GH_TOKEN:-${GITHUB_TOKEN:-$(gh auth token 2>/dev/null || true)}}"
 [ -z "$token" ] || export NIX_CONFIG="${NIX_CONFIG:-}"$'\n'"access-tokens = github.com=$token"

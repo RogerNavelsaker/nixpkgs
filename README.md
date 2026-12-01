@@ -28,6 +28,10 @@ nix flake check
 
 `flake.lock` pins the shared Nixpkgs revision and each package input revision. Individual repositories remain independently buildable with their own lockfiles.
 
+## Store-path index
+
+Packages are served as fake derivations from `index/<system>.json`, built from each repo's `store-index` release asset and substitutable from `rogernavelsaker.cachix.org`. See [docs/store-index.md](docs/store-index.md). The `nixpkg-*` flake inputs below remain only as a fallback until rollout completes.
+
 ## Repository conventions
 
 - Package repositories remain independent Git repositories with `main` as their packaging branch.
