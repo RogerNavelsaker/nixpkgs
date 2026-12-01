@@ -47,4 +47,10 @@ mkdir -p "$ROOT/m" && (cd "$ROOT/m" && git init -q) && bash "$HERE/migrate-repo.
 mkdir -p "$ROOT/central-sync" && (cd "$ROOT/central-sync" && git init -q && git remote add origin https://example.invalid/RogerNavelsaker/nixpkg-cadcraft.git) && bash "$HERE/migrate-repo.sh" "$ROOT/central-sync" >/dev/null
 want=$(( $(printf '%s' nixpkg-cadcraft | cksum | cut -d' ' -f1) % 60 ))
 grep -qE "cron: \"$want " "$ROOT/central-sync/.github/workflows/sync-upstream.yml" && echo "ok    migrate-repo cron minute from origin name" || { echo "NOTOK migrate origin-name minute (want $want)"; nfail=1; }
+# github-release drift: latest release without assets skips; with assets fails
+mkdir -p "$ROOT/stub"
+printf '#!/usr/bin/env bash\ncase "$*" in *assets*) echo "$STUB_ASSETS";; *) echo v1.2.4;; esac\n' > "$ROOT/stub/gh"; chmod +x "$ROOT/stub/gh"
+mk g-drift github-release
+out=$(cd "$ROOT/g-drift" && env -u CHECK_OFFLINE PATH="$ROOT/stub:$PATH" STUB_ASSETS=0 bash "$HERE/check-sync.sh" 2>&1); grep -q 'SKIP  manifest version 1.2.3 != latest upstream 1.2.4 (release has no assets yet)' <<<"$out" && echo "ok    assetless latest release skips drift" || { echo "NOTOK assetless skip"; echo "$out"; nfail=1; }
+out=$(cd "$ROOT/g-drift" && env -u CHECK_OFFLINE PATH="$ROOT/stub:$PATH" STUB_ASSETS=5 bash "$HERE/check-sync.sh" 2>&1); grep -q 'FAIL  manifest version 1.2.3 != latest upstream 1.2.4' <<<"$out" && echo "ok    drift with assets still fails" || { echo "NOTOK drift fail"; echo "$out"; nfail=1; }
 exit $nfail
