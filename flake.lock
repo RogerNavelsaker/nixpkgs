@@ -941,11 +941,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1795815702,
-        "narHash": "sha256-KBu9mb5L6LdnQKG0bAySlq8DB2DimlkxsXU9hsddyiY=",
+        "lastModified": 1796126350,
+        "narHash": "sha256-EKNPEioNCmqIF/nvTwObnxRth6EV2ZGlfnel9GIql48=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-aweb",
-        "rev": "337a826401c2137d9635dda75ae1a890592fbc79",
+        "rev": "8110837a7869b7128c9a99758574456690251d9a",
         "type": "github"
       },
       "original": {
