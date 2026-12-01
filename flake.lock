@@ -772,16 +772,16 @@
     "gemini-cli-nightly-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795482145,
-        "narHash": "sha256-J19f5BDWMbg53Wsbh4lAWriffk0D7dghFZzw2Nwrarw=",
+        "lastModified": 1796088517,
+        "narHash": "sha256-xEesz4xv56PAXP24hWOnRxgdq35VLk7M7EHR2a8N9lk=",
         "owner": "google-gemini",
         "repo": "gemini-cli",
-        "rev": "8fc402068fe37485c7f4fcb561838d01f83f9ed2",
+        "rev": "bd28ae258e828086f52444661be3759d7d0f348e",
         "type": "github"
       },
       "original": {
         "owner": "google-gemini",
-        "ref": "v0.71.0-nightly.20261124.gaafdfdfb5",
+        "ref": "v0.73.0-nightly.20261201.g60f8082b1",
         "repo": "gemini-cli",
         "type": "github"
       }
@@ -1381,11 +1381,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795707812,
-        "narHash": "sha256-0kYuD0qNfIW/ihgke5hk+ebThioqY6sHJZvqfEtCu8Q=",
+        "lastModified": 1796092415,
+        "narHash": "sha256-ifMucxWb+FzPbydRaBsN3buXqwY03NcJoeSGuME1T68=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-gemini",
-        "rev": "065af62a1c2b2c3e38fec2cf20eba6289541eb67",
+        "rev": "d9b0dc1a893a0e30955dd65c6ddf8eb95a21618a",
         "type": "github"
       },
       "original": {
