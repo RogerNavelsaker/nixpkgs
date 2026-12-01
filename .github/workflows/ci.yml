@@ -26,3 +26,5 @@ jobs:
         run: scripts/check-meta-flake.sh
       - name: nix flake check
         run: nix flake check --accept-flake-config
+      - name: ci/test-*.sh
+        run: for t in ci/test-*.sh; do bash "$t" || exit 1; done
