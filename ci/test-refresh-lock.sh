@@ -43,4 +43,10 @@ out=$(run pinned noop 2>&1); if grep -q "input 'nixpkgs' is pinned by rev" <<<"$
 mk branch '{}' nixpkgs
 jq '.nodes.n_nixpkgs={original:{owner:"NixOS",repo:"nixpkgs",ref:"nixos-unstable",type:"github"}}' "$ROOT/branch/flake.lock" > "$ROOT/branch.tmp" && mv "$ROOT/branch.tmp" "$ROOT/branch/flake.lock"
 out=$(run branch noop 2>&1); if grep -q "pinned by rev" <<<"$out"; then echo "NOTOK branch input must not warn"; nfail=1; else echo "ok    branch input does not warn"; fi
+W="$HERE/../.github/workflows"
+for f in reusable-sync-upstream reusable-refresh-lock; do
+  if grep -q "gh workflow run ci.yml --ref" "$W/$f.yml" && grep -q "changed == .true.\|lock_changed == .true." "$W/$f.yml"; then echo "ok    $f dispatches ci.yml after push"; else echo "NOTOK $f dispatches ci.yml after push"; nfail=1; fi
+done
+if grep -q "actions: write" "$W/reusable-refresh-lock.yml"; then echo "ok    refresh workflow grants actions: write"; else echo "NOTOK refresh actions: write"; nfail=1; fi
+if grep -q "^  workflow_dispatch:" "$HERE/templates/ci.yml"; then echo "ok    ci template has workflow_dispatch"; else echo "NOTOK ci template workflow_dispatch"; nfail=1; fi
 exit $nfail
