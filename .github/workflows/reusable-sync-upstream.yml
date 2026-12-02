@@ -112,3 +112,11 @@ jobs:
           if [ -z "$DISPATCH_TOKEN" ]; then echo "META_FLAKE_DISPATCH_TOKEN unset; skipping dispatch"; exit 0; fi
           GH_TOKEN="$DISPATCH_TOKEN" gh api repos/RogerNavelsaker/nixpkgs/dispatches \
             -f event_type=nixpkg-updated -f "client_payload[repo]=${GITHUB_REPOSITORY#*/}"
+
+      - name: Dispatch CI for the pushed commit
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.META_FLAKE_DISPATCH_TOKEN || github.token }}
+        run: |
+          # Pushes with GITHUB_TOKEN do not trigger push workflows; dispatch ci.yml so the store index follows main HEAD.
+          gh workflow run ci.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::could not dispatch ci.yml (token lacks actions: write?)"
