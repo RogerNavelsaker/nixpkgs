@@ -49,4 +49,5 @@ for f in reusable-sync-upstream reusable-refresh-lock; do
 done
 if grep -q "actions: write" "$W/reusable-refresh-lock.yml"; then echo "ok    refresh workflow grants actions: write"; else echo "NOTOK refresh actions: write"; nfail=1; fi
 if grep -q "^  workflow_dispatch:" "$HERE/templates/ci.yml"; then echo "ok    ci template has workflow_dispatch"; else echo "NOTOK ci template workflow_dispatch"; nfail=1; fi
+if ! grep -q "^permissions:" "$W/reusable-sync-upstream.yml"; then echo "ok    sync reusable inherits caller permissions"; else echo "NOTOK sync reusable must inherit caller permissions"; nfail=1; fi
 exit $nfail
