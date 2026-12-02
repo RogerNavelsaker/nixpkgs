@@ -17,10 +17,15 @@ if [ -f "$SYNC_CONFIG" ]; then
 fi
 [ -n "${want:-}" ] || want=$(printf 'nixpkgs\nbun2nix')
 
+pinned_input() { # warn when flake.nix pins the input by rev (a lock refresh cannot move it)
+  jq -e --arg i "$1" '(.nodes.root.inputs[$i] | if type == "array" then .[0] else . end) as $n | .nodes[$n].original | (.rev != null) or ((.ref // "") | test("^[0-9a-f]{40}$"))' flake.lock >/dev/null 2>&1 &&
+    echo "::warning::refresh-lock: input '$1' is pinned by rev in flake.nix; refresh cannot move it (use a branch ref)" || true
+}
+
 inputs=()
 while IFS= read -r i; do
   [ -n "$i" ] || continue
-  if jq -e --arg i "$i" '.nodes.root.inputs | has($i)' flake.lock >/dev/null; then inputs+=("$i")
+  if jq -e --arg i "$i" '.nodes.root.inputs | has($i)' flake.lock >/dev/null; then inputs+=("$i"); pinned_input "$i"
   else echo "refresh-lock: input '$i' not in flake.lock, ignored"; fi
 done <<<"$want"
 [ "${#inputs[@]}" -gt 0 ] || skip "no matching inputs"

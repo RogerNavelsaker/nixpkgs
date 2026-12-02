@@ -37,4 +37,10 @@ mk optout '{"lock_refresh":false}' nixpkgs,bun2nix;        t "lock_refresh false
 mk custom '{"lock_inputs":["flake-utils","nixpkgs"]}' nixpkgs,flake-utils; t "lock_inputs override" custom changed "flake update flake-utils nixpkgs" true
 mk noconf - nixpkgs;                                       t "no .nixpkg-sync.json uses defaults" noconf noop "flake update nixpkgs" false
 mk nolock '{}' -;                                          t "no flake.lock skips" nolock changed - false
+mk pinned '{}' nixpkgs
+jq '.nodes.n_nixpkgs={original:{owner:"NixOS",repo:"nixpkgs",ref:"02c087f3fe673c9e317f206a627cb6b910336dbe",type:"github"}}' "$ROOT/pinned/flake.lock" > "$ROOT/pinned.tmp" && mv "$ROOT/pinned.tmp" "$ROOT/pinned/flake.lock"
+out=$(run pinned noop 2>&1); if grep -q "input 'nixpkgs' is pinned by rev" <<<"$out"; then echo "ok    rev-pinned input warns"; else echo "NOTOK rev-pinned input warns"; nfail=1; fi
+mk branch '{}' nixpkgs
+jq '.nodes.n_nixpkgs={original:{owner:"NixOS",repo:"nixpkgs",ref:"nixos-unstable",type:"github"}}' "$ROOT/branch/flake.lock" > "$ROOT/branch.tmp" && mv "$ROOT/branch.tmp" "$ROOT/branch/flake.lock"
+out=$(run branch noop 2>&1); if grep -q "pinned by rev" <<<"$out"; then echo "NOTOK branch input must not warn"; nfail=1; else echo "ok    branch input does not warn"; fi
 exit $nfail
