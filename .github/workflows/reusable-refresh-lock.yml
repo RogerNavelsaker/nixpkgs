@@ -1,0 +1,77 @@
+name: Reusable Refresh Lock
+
+# Lock-only refresh for repos without upstream sync (kind none). Reuses ci/refresh-lock.sh,
+# builds .#default (plus build_targets) with the refreshed lock, and pushes only if that build passes.
+on:
+  workflow_call:
+    inputs:
+      build_targets:
+        description: Space-separated flake attributes built after .#default
+        type: string
+        default: ""
+      ci_ref:
+        description: Ref of RogerNavelsaker/nixpkgs providing ci/*.sh (override only to test a branch)
+        type: string
+        default: main
+    secrets:
+      CACHIX_AUTH_TOKEN:
+        required: false
+      META_FLAKE_DISPATCH_TOKEN:
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch shared CI scripts
+        uses: actions/checkout@v4
+        with:
+          repository: RogerNavelsaker/nixpkgs
+          ref: ${{ inputs.ci_ref }}
+          path: .nixpkgs-ci
+
+      - name: Stage shared CI scripts
+        run: |
+          cp -r .nixpkgs-ci/ci "$RUNNER_TEMP/nixpkgs-ci"
+          rm -rf .nixpkgs-ci
+
+      - uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            experimental-features = nix-command flakes
+
+      - name: Set up Cachix
+        uses: cachix/cachix-action@v16
+        with:
+          name: rogernavelsaker
+          authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
+
+      - name: Refresh flake.lock
+        id: lock
+        run: nix shell nixpkgs#jq -c bash "$RUNNER_TEMP/nixpkgs-ci/refresh-lock.sh"
+
+      - name: Build with refreshed lock
+        if: steps.lock.outputs.lock_changed == 'true'
+        run: |
+          for t in .#default ${{ inputs.build_targets }}; do
+            nix build "$t" --accept-flake-config --no-link
+          done
+
+      - name: Commit and trigger CI
+        if: steps.lock.outputs.lock_changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.META_FLAKE_DISPATCH_TOKEN || github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add flake.lock
+          git commit -m "chore: refresh flake.lock"
+          git push
+          # GITHUB_TOKEN pushes do not trigger push workflows; dispatch CI so the store index follows main HEAD.
+          gh workflow run ci.yml --ref "${GITHUB_REF_NAME}" || echo "::warning::could not dispatch ci.yml"
