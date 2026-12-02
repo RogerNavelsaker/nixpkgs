@@ -1,7 +1,7 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1796212814,
+    "built_at": 1796241942,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
@@ -12,7 +12,7 @@
     },
     "pname": "antigravity-cli",
     "repo": "RogerNavelsaker/nixpkg-antigravity",
-    "rev": "513afeedea21326b7d1dd4c0901b398b976de6a9",
+    "rev": "ed6f7a3516d08949b38bb4cd38a38af533866a24",
     "system": "x86_64-linux",
     "version": "1.5.22"
   },
@@ -157,7 +157,7 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796212756,
+    "built_at": 1796241952,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -168,7 +168,7 @@
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "a3c447807cb0c2d5cc2d8d2a756af5122fdcbfe2",
+    "rev": "488e3de6f9e1603c72c8368c716316decaeefd46",
     "system": "x86_64-linux",
     "version": "2.1.334"
   },
@@ -191,7 +191,7 @@
   },
   "codex": {
     "attr": "default",
-    "built_at": 1796212803,
+    "built_at": 1796241944,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
@@ -202,7 +202,7 @@
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "53dfa8c703c5506ae394232e67bcfd12f7bff964",
+    "rev": "1a4a6c2b70aa0b223eb3296871a30c6f334aae7b",
     "system": "x86_64-linux",
     "version": "0.173.0"
   },
@@ -490,18 +490,18 @@
   },
   "lightcraft": {
     "attr": "default",
-    "built_at": 1796170725,
+    "built_at": 1796241982,
     "meta": {
       "description": "LightCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "lightcraft"
     },
     "name": "lightcraft",
     "outputs": {
-      "out": "/nix/store/yhj2slwgzrlm97r5j1a2j7yrcvxz381g-lightcraft-0.22.0"
+      "out": "/nix/store/6gl4lzg3kj7l7vrydbx30ljm2947m842-lightcraft-0.22.0"
     },
     "pname": "lightcraft",
     "repo": "RogerNavelsaker/nixpkg-lightcraft",
-    "rev": "023b9751d42bb3ed27a6bb809a3bc7d575196714",
+    "rev": "f4396de41a0bb8f0916ce1fc1d82dbde94938175",
     "system": "x86_64-linux",
     "version": "0.22.0"
   },
@@ -689,7 +689,7 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1796212755,
+    "built_at": 1796241990,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
@@ -699,7 +699,7 @@
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "63d16e2ffc5516b55ba57350008d9b27c2188173",
+    "rev": "794555582ff6a4455679addc00096ae9e10c423c",
     "system": "x86_64-linux",
     "version": "1.7.0-r4"
   },
@@ -812,18 +812,18 @@
   },
   "soundcraft": {
     "attr": "default",
-    "built_at": 1796170648,
+    "built_at": 1796241944,
     "meta": {
       "description": "SoundCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "soundcraft"
     },
     "name": "soundcraft",
     "outputs": {
-      "out": "/nix/store/ff50d627l5pz4rbhz6i2gdfj1isj0ck6-soundcraft-0.21.0"
+      "out": "/nix/store/9na650z6n9kl7gb12zzp5asdsp1hbp1m-soundcraft-0.21.0"
     },
     "pname": "soundcraft",
     "repo": "RogerNavelsaker/nixpkg-soundcraft",
-    "rev": "0c41101d993f6ee81cb6df7ae44c103a62bd6a57",
+    "rev": "be5eb7feed870d8d309e517594c084508fb5fbff",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -973,18 +973,18 @@
   },
   "xberg": {
     "attr": "default",
-    "built_at": 1796170653,
+    "built_at": 1796241994,
     "meta": {
       "description": "Xberg document intelligence CLI",
       "mainProgram": "xberg"
     },
     "name": "xberg",
     "outputs": {
-      "out": "/nix/store/7ip3fkcayv9yflyxyxhpyc2aj4fa7gc5-xberg-1.5.4"
+      "out": "/nix/store/81jf97mr29jn0a3ms22b00q3c48dmp6s-xberg-1.5.4"
     },
     "pname": "xberg",
     "repo": "RogerNavelsaker/nixpkg-xberg",
-    "rev": "b8691359fca617c76c0451015b869736fde34a2f",
+    "rev": "ca0cd19f503cfb1154a657e254944494d5c80a5a",
     "system": "x86_64-linux",
     "version": "1.5.4"
   }
