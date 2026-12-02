@@ -239,7 +239,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1796242052,
+    "built_at": 1796244952,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -250,7 +250,7 @@
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "8bb1dc603bc2fab1a4d8255b113aa8bbafee88bf",
+    "rev": "cfa1d2a0d7294e17ebf07a4cdfc3b28c82c70f71",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -473,20 +473,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1796170608,
+    "built_at": 1796244502,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/mrx36krxl803fn7ly1siw5h6a5nwr0bw-lean-ctx-3.12.9"
+      "out": "/nix/store/c1i5p8w8m970040xvz98vl21ndn74325-lean-ctx-3.12.11"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "4a9db47c36ae74edf6c5de1dc50d0140f63e4462",
+    "rev": "f228f000bc8db75ac6d03397a978b19b1116cbe8",
     "system": "x86_64-linux",
-    "version": "3.12.9"
+    "version": "3.12.11"
   },
   "lightcraft": {
     "attr": "default",
@@ -521,15 +521,15 @@
   },
   "litellm": {
     "attr": "default",
-    "built_at": 1796173228,
+    "built_at": 1796244481,
     "meta": {},
     "name": "litellm",
     "outputs": {
-      "out": "/nix/store/w1vsr79w1s51mqjmj204vcv7r397dh9n-litellm.tar.gz"
+      "out": "/nix/store/xgqldykgi047rcsdlma4kdmh60z2swha-litellm.tar.gz"
     },
     "pname": "litellm",
     "repo": "RogerNavelsaker/nixpkg-litellm",
-    "rev": "c2dd95fdf119e73c5c9b413be5d7a8c6a918d0b4",
+    "rev": "7df2de2af769035dd75c04f12b3734dfa212c03a",
     "system": "x86_64-linux",
     "version": ""
   },
