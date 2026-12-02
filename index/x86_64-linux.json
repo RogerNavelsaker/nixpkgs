@@ -1,20 +1,20 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1796170602,
+    "built_at": 1796212814,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
     },
     "name": "antigravity",
     "outputs": {
-      "out": "/nix/store/9302wbwigfvam3bnmcia262r8v9q9f09-antigravity-cli-1.5.21"
+      "out": "/nix/store/d59pzdhfbashv9bv7gg11k1fm7pzf5ka-antigravity-cli-1.5.22"
     },
     "pname": "antigravity-cli",
     "repo": "RogerNavelsaker/nixpkg-antigravity",
-    "rev": "a9a344143856c9da0209dd287212f8b8a1918245",
+    "rev": "513afeedea21326b7d1dd4c0901b398b976de6a9",
     "system": "x86_64-linux",
-    "version": "1.5.21"
+    "version": "1.5.22"
   },
   "authelia": {
     "attr": "default",
@@ -157,18 +157,18 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796170603,
+    "built_at": 1796212756,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/g7sxjs27hz9777cx7cj8vjqd609xx2zw-claude-2.1.334"
+      "out": "/nix/store/fzkps8wx4nw663nxh6wzgrg782s2yagr-claude-2.1.334"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "a153302b870556e9757d87cef0253f3ba6e1c051",
+    "rev": "a3c447807cb0c2d5cc2d8d2a756af5122fdcbfe2",
     "system": "x86_64-linux",
     "version": "2.1.334"
   },
@@ -191,20 +191,20 @@
   },
   "codex": {
     "attr": "default",
-    "built_at": 1796170609,
+    "built_at": 1796212803,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
     },
     "name": "codex",
     "outputs": {
-      "out": "/nix/store/9pj5vq866avmb13ny09byxqx2343h5w0-codex-0.172.0"
+      "out": "/nix/store/pbv3qx34ljnwc83qd79z4a4hjsmzsj69-codex-0.173.0"
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "e22cf148fdb486f95d2ad38827b0e04b74801d16",
+    "rev": "53dfa8c703c5506ae394232e67bcfd12f7bff964",
     "system": "x86_64-linux",
-    "version": "0.172.0"
+    "version": "0.173.0"
   },
   "crawl4ai": {
     "attr": "default",
@@ -689,17 +689,17 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1796170613,
+    "built_at": 1796212755,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
     "name": "pi-coding-agent",
     "outputs": {
-      "out": "/nix/store/f1ifvpph81bj2893xmajg3kysg42s24a-pi-coding-agent-1.7.0-r4"
+      "out": "/nix/store/qqbk1ji1ywvgrgxgavaxxpzhz7rfqyw6-pi-coding-agent-1.7.0-r4"
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "d3b707229b3a12e537c8c7ba1ae5e04c6aa3310b",
+    "rev": "63d16e2ffc5516b55ba57350008d9b27c2188173",
     "system": "x86_64-linux",
     "version": "1.7.0-r4"
   },
