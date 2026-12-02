@@ -20,29 +20,41 @@ let
     else
       builtins.head outputNames;
   storePath = p: builtins.appendContext p { ${p} = { path = true; }; };
-  outputsSet = builtins.mapAttrs (_: storePath) outputs;
-  outputsList = map (name: {
-    inherit name;
-    value = outputsSet.${name};
-  }) outputNames;
   meta = (entry.meta or { }) // { };
-in
-{
-  name = "${entry.pname or entry.name}-${entry.version or "unknown"}";
-  pname = entry.pname or entry.name;
-  version = entry.version or null;
-  system = entry.system;
-  inherit meta original;
   drvPath = throw ''
     ${builtins.concatStringsSep "." path} is a fake derivation from the store index.
     Use ${builtins.concatStringsSep "." path}.out (or one of: ${builtins.concatStringsSep ", " outputNames}),
     or ${builtins.concatStringsSep "." path}.original for the real derivation.
   '';
-  outPath = outputsSet.${defaultOutput};
-}
-// outputsSet
-// {
-  type = "derivation";
-  outputs = outputNames;
-  all = outputsList;
-}
+  # Shared by the package and by each per-output attr, so `pkg.out`, `pkg.dev`
+  # are derivation-shaped (devenv does `drv.out // {...}`, lib.getExe reads meta).
+  common = {
+    name = "${entry.pname or entry.name}-${entry.version or "unknown"}";
+    pname = entry.pname or entry.name;
+    version = entry.version or null;
+    system = entry.system;
+    inherit meta original drvPath;
+    type = "derivation";
+    outputs = outputNames;
+  };
+  self =
+    common
+    // {
+      outPath = self.${defaultOutput}.outPath;
+      outputName = defaultOutput;
+      all = map (name: self.${name}) outputNames;
+    }
+    // outputsSet;
+  outputsSet = builtins.mapAttrs (
+    name: p:
+    common
+    // {
+      outPath = storePath p;
+      outputName = name;
+      out = outputsSet.out or outputsSet.${name};
+      all = map (n: outputsSet.${n}) outputNames;
+    }
+    // outputsSet
+  ) outputs;
+in
+self
