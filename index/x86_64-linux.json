@@ -18,15 +18,15 @@
   },
   "authelia": {
     "attr": "default",
-    "built_at": 1796170658,
+    "built_at": 1796241129,
     "meta": {},
     "name": "authelia",
     "outputs": {
-      "out": "/nix/store/07mbnvmbcdziy6cjbcrkipiqh6wr5mc3-authelia.tar.gz"
+      "out": "/nix/store/ri1580bb3m2x1i9rc4jf7smlr20d4a70-authelia.tar.gz"
     },
     "pname": "authelia",
     "repo": "RogerNavelsaker/nixpkg-authelia",
-    "rev": "c6d9651f57f0607928d1cc7e0927455905f6fd75",
+    "rev": "43daa4e1df6992ce4c98990565f5d873d9d71cf8",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -143,15 +143,15 @@
   },
   "caveman": {
     "attr": "default",
-    "built_at": 1796170739,
+    "built_at": 1796241636,
     "meta": {},
     "name": "caveman",
     "outputs": {
-      "out": "/nix/store/7vqqbiab35wpbd9n0y41jh4qm3h8cd60-caveman-service-bin-v2.1.0"
+      "out": "/nix/store/r5paiixwxsjrmr7ybjmh87hy9za70qyz-caveman-service-bin-v2.1.0"
     },
     "pname": "caveman",
     "repo": "RogerNavelsaker/nixpkg-caveman",
-    "rev": "02de28da24a3972ddfeabc93295cad0c7a20b1a7",
+    "rev": "d39b409ee5b980e85a7e4dac8456b1ce5455ce44",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -208,15 +208,15 @@
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1796170685,
+    "built_at": 1796241688,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
-      "out": "/nix/store/96br8j3jqcn48gh97vabrbik51bwb4p6-crawl4ai.tar.gz"
+      "out": "/nix/store/hk3z62cx1m5d7czn9394wbdmfasj6cd3-crawl4ai.tar.gz"
     },
     "pname": "crawl4ai",
     "repo": "RogerNavelsaker/nixpkg-crawl4ai",
-    "rev": "7a1177f9cb6c3a0ad12e4fb29c79efe2c81105e0",
+    "rev": "51c36603f12243ffd74fa971fd4d44ed1fbbf420",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -273,15 +273,15 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1796170627,
+    "built_at": 1796241685,
     "meta": {},
     "name": "docling",
     "outputs": {
-      "out": "/nix/store/zkm2g5i8bwrhw25680ivpvdbq603856x-docling-serve.tar.gz"
+      "out": "/nix/store/2kxay2gyl5y5qcnpszp5qhnn1jc32hba-docling-serve.tar.gz"
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "7e28a524b8e1c686e615d8bee41063f01523cb58",
+    "rev": "f7a5fb1ff33588f3ed07fae10ae27d27ddd7f1e6",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -535,18 +535,18 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1796170663,
+    "built_at": 1796241661,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
     },
     "name": "mnemosyne",
     "outputs": {
-      "out": "/nix/store/8ng8y848llcx9z03gykvs1gaw8pxkbwn-mnemosyne-memory-4.0.0"
+      "out": "/nix/store/x9ksyba6lpyhh32dbdgh8kr8fxs4a8k4-mnemosyne-memory-4.0.0"
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "26719f9d9c2de41749a37f06d6d6046dadc066a6",
+    "rev": "dc865bb168a91d8127b6173cbacfaa16a604b504",
     "system": "x86_64-linux",
     "version": "4.0.0"
   },
@@ -705,18 +705,18 @@
   },
   "pi-compression-proxy": {
     "attr": "default",
-    "built_at": 1796170714,
+    "built_at": 1796241612,
     "meta": {
       "description": "Pi client router for existing Headroom and Caveman proxies",
       "mainProgram": "pi-compression-proxy"
     },
     "name": "pi-compression-proxy",
     "outputs": {
-      "out": "/nix/store/2k00l5xqqw6d8kf8sidxa952jkv4ii98-pi-compression-proxy-0.1.0"
+      "out": "/nix/store/54mjk3064ijvn9lzqnzprgj9s8mf62ns-pi-compression-proxy-0.1.0"
     },
     "pname": "pi-compression-proxy",
     "repo": "RogerNavelsaker/nixpkg-pi-compression-proxy",
-    "rev": "647be2ec586783e92a095052fd5fcd2d0aace83e",
+    "rev": "f95292d62bb18d1b8e366bb7b81a714f4e9fe1d7",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -738,15 +738,15 @@
   },
   "postgresql": {
     "attr": "default",
-    "built_at": 1796170702,
+    "built_at": 1796241624,
     "meta": {},
     "name": "postgresql",
     "outputs": {
-      "out": "/nix/store/h42dpwalrad890ybyiwarpxydl3nb1zh-postgresql.tar.gz"
+      "out": "/nix/store/fxcl03i5kr6diwgvahcwvi7019a0j8j4-postgresql.tar.gz"
     },
     "pname": "postgresql",
     "repo": "RogerNavelsaker/nixpkg-postgresql",
-    "rev": "64a1f835927a9784ea42dc2f24750d1c1b63cab3",
+    "rev": "e9047300c17991d34dc6abe3a47b7b3899831768",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -768,15 +768,15 @@
   },
   "searxng": {
     "attr": "default",
-    "built_at": 1796170743,
+    "built_at": 1796241704,
     "meta": {},
     "name": "searxng",
     "outputs": {
-      "out": "/nix/store/xy1b2s4pjwymqmkaz614g8q4w33466ry-searxng.tar.gz"
+      "out": "/nix/store/qmbpp62xzdcxvybh3i5a7kihx0z0pdqs-searxng.tar.gz"
     },
     "pname": "searxng",
     "repo": "RogerNavelsaker/nixpkg-searxng",
-    "rev": "dc2fe0e786155b43450f8d08ea7c52ac2c77b3af",
+    "rev": "962c8fac23b375583b5769542392bc82854b51cc",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -798,15 +798,15 @@
   },
   "smallstep-ca": {
     "attr": "default",
-    "built_at": 1796170711,
+    "built_at": 1796241125,
     "meta": {},
     "name": "smallstep-ca",
     "outputs": {
-      "out": "/nix/store/v1a83hfnagsadfd9b7qhnl14c0byd5hx-smallstep-ca.tar.gz"
+      "out": "/nix/store/jpppyhm4n96hvch1bdarvjd60dgf0rv0-smallstep-ca.tar.gz"
     },
     "pname": "smallstep-ca",
     "repo": "RogerNavelsaker/nixpkg-smallstep-ca",
-    "rev": "9a795773b17c2a563f0742e34e0ed03c9d5b6576",
+    "rev": "7179820554e39108a8863fb474ee96ea87dbdfde",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -895,29 +895,29 @@
   },
   "valkey": {
     "attr": "default",
-    "built_at": 1796170656,
+    "built_at": 1796241619,
     "meta": {},
     "name": "valkey",
     "outputs": {
-      "out": "/nix/store/8nlapzv7m7fwwibzqc17rikvmzyvpsfp-valkey.tar.gz"
+      "out": "/nix/store/8bl97n7032n4fw5q2vyyz9v6xwyyvl6w-valkey.tar.gz"
     },
     "pname": "valkey",
     "repo": "RogerNavelsaker/nixpkg-valkey",
-    "rev": "72988f36ac3b67c37bfeaf7c15c3127ce8fcdd38",
+    "rev": "5b2c720fd2fbd4f892690d980cd4a26c2d42ea54",
     "system": "x86_64-linux",
     "version": ""
   },
   "vaultwarden": {
     "attr": "default",
-    "built_at": 1796170727,
+    "built_at": 1796241612,
     "meta": {},
     "name": "vaultwarden",
     "outputs": {
-      "out": "/nix/store/1ly279ci7rc6qkvcjncjkckjv8764py8-vaultwarden.tar.gz"
+      "out": "/nix/store/wjzcpfck2pn3wvv9chpyn83y7klxz68g-vaultwarden.tar.gz"
     },
     "pname": "vaultwarden",
     "repo": "RogerNavelsaker/nixpkg-vaultwarden",
-    "rev": "9beb35dc11d5a3147c6d961c4692868dc2be6bae",
+    "rev": "cf325bdc55d5960c14e186af6a02f64c9da8b273",
     "system": "x86_64-linux",
     "version": ""
   },
