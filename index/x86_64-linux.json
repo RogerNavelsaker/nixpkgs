@@ -75,6 +75,23 @@
     "system": "x86_64-linux",
     "version": ""
   },
+  "browser-cli": {
+    "attr": "default",
+    "built_at": 1796170065,
+    "meta": {
+      "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
+      "mainProgram": "browser-cli"
+    },
+    "name": "browser-cli",
+    "outputs": {
+      "out": "/nix/store/v0ah8b4jf998rsmi97ym1y41vlhwbkwf-browser-cli-with-extension-0.4.0"
+    },
+    "pname": "browser-cli",
+    "repo": "RogerNavelsaker/nixpkg-browser-cli",
+    "rev": "1dc38b50f4eee3003ca9a8b0b876c9f10ed84b4c",
+    "system": "x86_64-linux",
+    "version": ""
+  },
   "burrow": {
     "attr": "default",
     "built_at": 1796168528,
@@ -140,20 +157,20 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796167681,
+    "built_at": 1796170043,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/h7kpnakisxwpm1q09wqbsr7z5kx9x59k-claude-2.1.333"
+      "out": "/nix/store/g7sxjs27hz9777cx7cj8vjqd609xx2zw-claude-2.1.334"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "ce7ec82256f183ae01e838522efab6923068d790",
+    "rev": "a153302b870556e9757d87cef0253f3ba6e1c051",
     "system": "x86_64-linux",
-    "version": "2.1.333"
+    "version": "2.1.334"
   },
   "cloudflare-cli": {
     "attr": "default",
@@ -256,15 +273,15 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1796167814,
+    "built_at": 1796170053,
     "meta": {},
     "name": "docling",
     "outputs": {
-      "out": "/nix/store/73zld39wqbzd7ylxjvx42c6gd72ihb15-docling-serve.tar.gz"
+      "out": "/nix/store/zkm2g5i8bwrhw25680ivpvdbq603856x-docling-serve.tar.gz"
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "3facd9c4724acc692584ff2c4fb4f89eecc44d5e",
+    "rev": "7e28a524b8e1c686e615d8bee41063f01523cb58",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -419,6 +436,23 @@
     "rev": "152149bdc98e14befb100963e60cf7779f9802be",
     "system": "x86_64-linux",
     "version": "0.9.5"
+  },
+  "knip": {
+    "attr": "default",
+    "built_at": 1796170049,
+    "meta": {
+      "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
+      "mainProgram": "knip"
+    },
+    "name": "knip",
+    "outputs": {
+      "out": "/nix/store/id112ch2a2b08nv8zzlmksggyb7kq4m2-knip-6.50.0"
+    },
+    "pname": "knip",
+    "repo": "RogerNavelsaker/nixpkg-knip",
+    "rev": "8877fc70e621381632c6f5c35425428b42ea6389",
+    "system": "x86_64-linux",
+    "version": "6.50.0"
   },
   "lean-ctl": {
     "attr": "default",
@@ -587,6 +621,23 @@
     "rev": "c5e5a61c3f0e114c0905f1bcc36d70685c46009e",
     "system": "x86_64-linux",
     "version": ""
+  },
+  "pdfcraft": {
+    "attr": "default",
+    "built_at": 1796170068,
+    "meta": {
+      "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
+      "mainProgram": "pdfcraft"
+    },
+    "name": "pdfcraft",
+    "outputs": {
+      "out": "/nix/store/32rryx9r1pzfvsizhnyhsamb7lrlyamx-pdfcraft-0.23.1"
+    },
+    "pname": "pdfcraft",
+    "repo": "RogerNavelsaker/nixpkg-pdfcraft",
+    "rev": "1f4894444b1ba02c789fd05834c05e06af0a5c66",
+    "system": "x86_64-linux",
+    "version": "0.23.1"
   },
   "photocraft": {
     "attr": "default",
@@ -872,6 +923,22 @@
     "rev": "61053a8d06a3a1eb7f6ba9c7df7114442dc7c1a8",
     "system": "x86_64-linux",
     "version": "0.25.1"
+  },
+  "warren": {
+    "attr": "default",
+    "built_at": 1796170121,
+    "meta": {
+      "mainProgram": "warren"
+    },
+    "name": "warren",
+    "outputs": {
+      "out": "/nix/store/299hwvb37ra1p6hv2y0qfphw4gajbsy2-warren-0.19.3-r7"
+    },
+    "pname": "warren",
+    "repo": "RogerNavelsaker/nixpkg-warren",
+    "rev": "c3dfc2c28220457ce7771400dc4bd27027602579",
+    "system": "x86_64-linux",
+    "version": "0.19.3-r7"
   },
   "wordcraft": {
     "attr": "default",
