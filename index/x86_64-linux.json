@@ -1,7 +1,7 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1796168487,
+    "built_at": 1796170602,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
@@ -18,7 +18,7 @@
   },
   "authelia": {
     "attr": "default",
-    "built_at": 1796168628,
+    "built_at": 1796170658,
     "meta": {},
     "name": "authelia",
     "outputs": {
@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1796168700,
+    "built_at": 1796170683,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -46,7 +46,7 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1796168617,
+    "built_at": 1796170605,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
@@ -63,7 +63,7 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1796168862,
+    "built_at": 1796170746,
     "meta": {},
     "name": "bifrost",
     "outputs": {
@@ -77,7 +77,7 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1796170065,
+    "built_at": 1796170677,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
@@ -94,7 +94,7 @@
   },
   "burrow": {
     "attr": "default",
-    "built_at": 1796168528,
+    "built_at": 1796170696,
     "meta": {
       "mainProgram": "burrow"
     },
@@ -110,7 +110,7 @@
   },
   "cadcraft": {
     "attr": "default",
-    "built_at": 1796168654,
+    "built_at": 1796170654,
     "meta": {
       "description": "CADCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "cadcraft"
@@ -127,7 +127,7 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1796168602,
+    "built_at": 1796170604,
     "meta": {
       "mainProgram": "canopy"
     },
@@ -143,7 +143,7 @@
   },
   "caveman": {
     "attr": "default",
-    "built_at": 1796168597,
+    "built_at": 1796170739,
     "meta": {},
     "name": "caveman",
     "outputs": {
@@ -157,7 +157,7 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796170043,
+    "built_at": 1796170603,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -174,7 +174,7 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1796168487,
+    "built_at": 1796170604,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
@@ -191,7 +191,7 @@
   },
   "codex": {
     "attr": "default",
-    "built_at": 1796168476,
+    "built_at": 1796170609,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
@@ -208,7 +208,7 @@
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1796168771,
+    "built_at": 1796170685,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
@@ -222,7 +222,7 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1796168671,
+    "built_at": 1796170725,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
@@ -239,7 +239,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1796168649,
+    "built_at": 1796170697,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -256,7 +256,7 @@
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1796168663,
+    "built_at": 1796170710,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
@@ -273,7 +273,7 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1796170053,
+    "built_at": 1796170627,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -287,7 +287,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1796168524,
+    "built_at": 1796170653,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -304,7 +304,7 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1796168588,
+    "built_at": 1796170711,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
@@ -321,7 +321,7 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1796168519,
+    "built_at": 1796170690,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
@@ -338,7 +338,7 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1796168740,
+    "built_at": 1796170648,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -355,7 +355,7 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1796168626,
+    "built_at": 1796170605,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1796168596,
+    "built_at": 1796170635,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -388,7 +388,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1796168527,
+    "built_at": 1796170707,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -405,7 +405,7 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1796168644,
+    "built_at": 1796170662,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
@@ -422,7 +422,7 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1796168625,
+    "built_at": 1796170672,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
@@ -439,7 +439,7 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1796170049,
+    "built_at": 1796170653,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
@@ -456,7 +456,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1796168587,
+    "built_at": 1796170606,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -473,7 +473,7 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1796168563,
+    "built_at": 1796170608,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
@@ -490,7 +490,7 @@
   },
   "lightcraft": {
     "attr": "default",
-    "built_at": 1796168582,
+    "built_at": 1796170725,
     "meta": {
       "description": "LightCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "lightcraft"
@@ -507,7 +507,7 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1796168602,
+    "built_at": 1796170599,
     "meta": {},
     "name": "linehash",
     "outputs": {
@@ -519,9 +519,23 @@
     "system": "x86_64-linux",
     "version": "0.1.0-21c43c9"
   },
+  "litellm": {
+    "attr": "default",
+    "built_at": 1796173228,
+    "meta": {},
+    "name": "litellm",
+    "outputs": {
+      "out": "/nix/store/w1vsr79w1s51mqjmj204vcv7r397dh9n-litellm.tar.gz"
+    },
+    "pname": "litellm",
+    "repo": "RogerNavelsaker/nixpkg-litellm",
+    "rev": "c2dd95fdf119e73c5c9b413be5d7a8c6a918d0b4",
+    "system": "x86_64-linux",
+    "version": ""
+  },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1796168597,
+    "built_at": 1796170663,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
@@ -538,7 +552,7 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1796168472,
+    "built_at": 1796170536,
     "meta": {
       "mainProgram": "mulch"
     },
@@ -554,7 +568,7 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1796168671,
+    "built_at": 1796170705,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
@@ -568,7 +582,7 @@
   },
   "nebula-gateway": {
     "attr": "default",
-    "built_at": 1796168671,
+    "built_at": 1796170692,
     "meta": {},
     "name": "nebula-gateway",
     "outputs": {
@@ -582,7 +596,7 @@
   },
   "nebula-lighthouse": {
     "attr": "default",
-    "built_at": 1796168589,
+    "built_at": 1796170648,
     "meta": {},
     "name": "nebula-lighthouse",
     "outputs": {
@@ -596,7 +610,7 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1796168536,
+    "built_at": 1796170700,
     "meta": {},
     "name": "officeparser",
     "outputs": {
@@ -610,7 +624,7 @@
   },
   "openbao": {
     "attr": "default",
-    "built_at": 1796168695,
+    "built_at": 1796170666,
     "meta": {},
     "name": "openbao",
     "outputs": {
@@ -624,7 +638,7 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1796170068,
+    "built_at": 1796170699,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -641,7 +655,7 @@
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1796168547,
+    "built_at": 1796170702,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
@@ -658,7 +672,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1796168560,
+    "built_at": 1796170693,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -675,7 +689,7 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1796168518,
+    "built_at": 1796170613,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
@@ -691,7 +705,7 @@
   },
   "pi-compression-proxy": {
     "attr": "default",
-    "built_at": 1796168555,
+    "built_at": 1796170714,
     "meta": {
       "description": "Pi client router for existing Headroom and Caveman proxies",
       "mainProgram": "pi-compression-proxy"
@@ -708,7 +722,7 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1796168490,
+    "built_at": 1796170613,
     "meta": {
       "mainProgram": "plot"
     },
@@ -724,7 +738,7 @@
   },
   "postgresql": {
     "attr": "default",
-    "built_at": 1796168533,
+    "built_at": 1796170702,
     "meta": {},
     "name": "postgresql",
     "outputs": {
@@ -738,7 +752,7 @@
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1796168576,
+    "built_at": 1796170615,
     "meta": {
       "mainProgram": "sapling"
     },
@@ -754,7 +768,7 @@
   },
   "searxng": {
     "attr": "default",
-    "built_at": 1796168652,
+    "built_at": 1796170743,
     "meta": {},
     "name": "searxng",
     "outputs": {
@@ -768,7 +782,7 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1796168503,
+    "built_at": 1796170615,
     "meta": {
       "mainProgram": "seeds"
     },
@@ -784,7 +798,7 @@
   },
   "smallstep-ca": {
     "attr": "default",
-    "built_at": 1796168635,
+    "built_at": 1796170711,
     "meta": {},
     "name": "smallstep-ca",
     "outputs": {
@@ -798,7 +812,7 @@
   },
   "soundcraft": {
     "attr": "default",
-    "built_at": 1796168577,
+    "built_at": 1796170648,
     "meta": {
       "description": "SoundCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "soundcraft"
@@ -815,7 +829,7 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1796168492,
+    "built_at": 1796170605,
     "meta": {
       "mainProgram": "terrarium"
     },
@@ -831,7 +845,7 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1796168544,
+    "built_at": 1796170607,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
@@ -848,7 +862,7 @@
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1796168579,
+    "built_at": 1796170605,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
@@ -865,7 +879,7 @@
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1796168540,
+    "built_at": 1796170602,
     "meta": {
       "mainProgram": "trellis"
     },
@@ -881,7 +895,7 @@
   },
   "valkey": {
     "attr": "default",
-    "built_at": 1796168639,
+    "built_at": 1796170656,
     "meta": {},
     "name": "valkey",
     "outputs": {
@@ -895,7 +909,7 @@
   },
   "vaultwarden": {
     "attr": "default",
-    "built_at": 1796168625,
+    "built_at": 1796170727,
     "meta": {},
     "name": "vaultwarden",
     "outputs": {
@@ -909,7 +923,7 @@
   },
   "vectorcraft": {
     "attr": "default",
-    "built_at": 1796168624,
+    "built_at": 1796170654,
     "meta": {
       "description": "VectorCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "vectorcraft"
@@ -926,7 +940,7 @@
   },
   "warren": {
     "attr": "default",
-    "built_at": 1796170121,
+    "built_at": 1796170671,
     "meta": {
       "mainProgram": "warren"
     },
@@ -942,7 +956,7 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1796168649,
+    "built_at": 1796170665,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -959,7 +973,7 @@
   },
   "xberg": {
     "attr": "default",
-    "built_at": 1796168556,
+    "built_at": 1796170653,
     "meta": {
       "description": "Xberg document intelligence CLI",
       "mainProgram": "xberg"
