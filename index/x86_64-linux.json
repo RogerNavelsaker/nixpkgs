@@ -46,20 +46,20 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1796170605,
+    "built_at": 1796243343,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
     },
     "name": "beeper-desktop-cli",
     "outputs": {
-      "out": "/nix/store/2dlcyx2dr8yzirkl3fzmbr76zvhx8sjr-beeper-desktop-cli-0.6.4"
+      "out": "/nix/store/6x0fkxwyp9bgf2jiy803394wnpj65gfx-beeper-desktop-cli-0.6.5"
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "f5bc713380dfff377e834614d25429dba7b2c058",
+    "rev": "3458bf61ca9ebc502ca243ffbd8cdc6b84fa6bd7",
     "system": "x86_64-linux",
-    "version": "0.6.4"
+    "version": "0.6.5"
   },
   "bifrost": {
     "attr": "default",
@@ -174,7 +174,7 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1796242845,
+    "built_at": 1796243260,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
@@ -638,20 +638,20 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1796170699,
+    "built_at": 1796243355,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
     },
     "name": "pdfcraft",
     "outputs": {
-      "out": "/nix/store/32rryx9r1pzfvsizhnyhsamb7lrlyamx-pdfcraft-0.23.1"
+      "out": "/nix/store/bvvkiprzl7gfdkjdy6z64nfhb1hb30i6-pdfcraft-0.23.2"
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "1f4894444b1ba02c789fd05834c05e06af0a5c66",
+    "rev": "2041b5d48a4a3940ff8c007e6e1f759c71b238ee",
     "system": "x86_64-linux",
-    "version": "0.23.1"
+    "version": "0.23.2"
   },
   "photocraft": {
     "attr": "default",
@@ -845,7 +845,7 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1796242850,
+    "built_at": 1796243259,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
