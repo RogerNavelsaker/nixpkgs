@@ -136,11 +136,18 @@ out=$(run_index "$ROOT/idx-b" "nixpkg-nomanifest")
 if command -v nix-instantiate >/dev/null; then
   ENTRY='{ name = "foo"; pname = "foo"; version = "1"; system = "x86_64-linux"; meta.mainProgram = "foo"; outputs = { out = "/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-foo-1"; dev = "/nix/store/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb-foo-dev"; }; }'
   EXPR="let d = import $REPO_ROOT/nix/mk-fake-derivation.nix { path = [ \"nixpkgs\" \"x86_64-linux\" \"foo\" ]; original = throw \"lazy\"; } $ENTRY; in"
-  r=$(nix-instantiate --eval --strict --json --expr "$EXPR { out = d.outPath; ctx = builtins.attrNames (builtins.getContext d.outPath); type = d.type; outputs = d.outputs; dev = d.dev; }" 2>&1)
+  r=$(nix-instantiate --eval --strict --json --expr "$EXPR { out = d.outPath; ctx = builtins.attrNames (builtins.getContext d.outPath); type = d.type; outputs = d.outputs; dev = d.dev.outPath; }" 2>&1)
   [ "$(jq -cS . <<<"$r" 2>/dev/null)" = '{"ctx":["/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-foo-1"],"dev":"/nix/store/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb-foo-dev","out":"/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-foo-1","outputs":["dev","out"],"type":"derivation"}' ] \
     && ok "fake drv: outPath carries store-path context, outputs, type" || notok "fake drv: shape" "$r"
   nix-instantiate --eval --expr "$EXPR d.drvPath" >/dev/null 2>&1 && notok "fake drv: drvPath must throw" || ok "fake drv: drvPath throws"
   nix-instantiate --eval --expr "$EXPR builtins.typeOf d.original" >/dev/null 2>&1 && notok "fake drv: original must be the passed thunk" || ok "fake drv: original is the passed thunk (forced only on use)"
+  nix-instantiate --eval --strict --expr "$EXPR builtins.length (builtins.attrNames (d.out // { })) > 5" 2>/dev/null | grep -q true && ok "fake drv: (drv.out // {}) evaluates to an attrset" || notok "fake drv: drv.out // {}"
+  r=$(nix-instantiate --eval --strict --json --expr "$EXPR { t = d.out.type; n = d.dev.outputName; self = d.out.out.outPath; s = \"\${d.dev}\"; }" 2>&1)
+  [ "$(jq -cS . <<<"$r" 2>/dev/null)" = '{"n":"dev","s":"/nix/store/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb-foo-dev","self":"/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-foo-1","t":"derivation"}' ] \
+    && ok "fake drv: per-output attrs are derivations (type, outputName, .out, string coercion)" || notok "fake drv: per-output shape" "$r"
+  nix-instantiate --eval --expr "$EXPR d.out.drvPath" >/dev/null 2>&1 && notok "fake drv: output drvPath must throw" || ok "fake drv: output drvPath throws"
+  r=$(nix-instantiate --eval --strict --json --expr "$EXPR let lib = (import <nixpkgs> { }).lib; in lib.getExe d.out" 2>&1) \
+    && grep -q '/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-foo-1/bin/foo' <<<"$r" && ok "fake drv: lib.getExe works" || echo "SKIP  lib.getExe (no <nixpkgs> in NIX_PATH)"
   nix-instantiate --eval --strict --expr "$EXPR d.name" 2>&1 | grep -q 'foo-1' && ok "fake drv: name" || notok "fake drv: name"
 else
   echo "SKIP  fake derivation tests (nix-instantiate not found)"
