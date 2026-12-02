@@ -58,6 +58,23 @@ SHIM_OUTPUTS='{"out":"/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-pkg-1.2.3","de
 [ "$(jq -r '.outputs | keys | join(",")' "$ROOT/m1c.json" 2>/dev/null)" = "dev,out" ] && ok "manifest: multiple outputs" || notok "manifest: multiple outputs"
 grep -q 'TOKEN' "$ROOT/m1.err" && notok "manifest: log leaks token word" || ok "manifest: log has no token"
 
+# pinning: only with PIN_NAME + token; keep-revisions 1; failure non-fatal
+cat_shim cachix '#!/usr/bin/env bash
+echo "$*" >>"$SHIM_CACHIX_LOG"
+[ "$1" = pin ] && [ "${SHIM_PIN_FAIL:-0}" = 1 ] && exit 1
+exit 0'
+export SHIM_CACHIX_LOG="$ROOT/cachix.log"
+pinrun() { : >"$SHIM_CACHIX_LOG"; "$@" SYSTEM=x86_64-linux REPO=RogerNavelsaker/nixpkg-foo REV=abc OUT_FILE=$ROOT/mp.json bash "$HERE/store-manifest.sh" 2>"$ROOT/mp.err"; }
+pinrun env CACHIX_AUTH_TOKEN=t PIN_NAME=nixpkg-foo-x86_64-linux
+grep -qx 'pin rogernavelsaker nixpkg-foo-x86_64-linux /nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-pkg-1.2.3 --keep-revisions 1' "$SHIM_CACHIX_LOG" && ok "pin: primary output, keep-revisions 1" || notok "pin: command" "$(cat "$SHIM_CACHIX_LOG")"
+pinrun env CACHIX_AUTH_TOKEN=t
+grep -q '^pin' "$SHIM_CACHIX_LOG" && notok "pin: must not pin without PIN_NAME" || ok "pin: skipped without PIN_NAME (PR runs)"
+pinrun env PIN_NAME=nixpkg-foo-x86_64-linux
+grep -q '^pin' "$SHIM_CACHIX_LOG" && notok "pin: must not pin without token" || ok "pin: skipped without token"
+pinrun env CACHIX_AUTH_TOKEN=t PIN_NAME=n SHIM_PIN_FAIL=1; rc=$?
+{ [ "$rc" = 0 ] && [ -s "$ROOT/mp.json" ] && grep -q 'WARNING cachix pin' "$ROOT/mp.err"; } && ok "pin: failure is non-fatal, warns" || notok "pin: failure handling (rc=$rc)"
+rm -f "$ROOT/bin/cachix"
+
 # build failure writes nothing
 rm -f "$ROOT/m2.json"
 SHIM_BUILD_FAIL=1 SYSTEM=x86_64-linux REPO=RogerNavelsaker/nixpkg-foo REV=abc OUT_FILE=$ROOT/m2.json bash "$HERE/store-manifest.sh" 2>/dev/null; rc=$?

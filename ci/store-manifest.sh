@@ -41,6 +41,15 @@ for p in "${paths[@]}"; do
   [ "$ok" = 1 ] || die "output not found in $CACHE_URL: $p"
 done
 
+# Pin the primary output (closure is protected by Cachix GC); only when PIN_NAME is set
+# (default-branch runs), keeping the latest revision only. Failure is logged, not fatal.
+if [ -n "${PIN_NAME:-}" ] && [ -n "${CACHIX_AUTH_TOKEN:-}" ] && command -v cachix >/dev/null; then
+  primary=$(jq -r '.out // .[keys[0]]' <<<"$outputs")
+  cachix pin "$CACHE_NAME" "$PIN_NAME" "$primary" --keep-revisions 1 >&2 \
+    && echo "store-manifest: pinned $PIN_NAME -> $primary" >&2 \
+    || echo "store-manifest: WARNING cachix pin $PIN_NAME failed (token may lack pin permission)" >&2
+fi
+
 attr_eval() { nix eval --raw "$ATTR.$1" --accept-flake-config 2>/dev/null || true; }
 version=$(attr_eval version)
 pname=$(attr_eval pname)
