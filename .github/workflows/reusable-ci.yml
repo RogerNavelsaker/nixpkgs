@@ -102,6 +102,7 @@ jobs:
           REPO: ${{ github.repository }}
           REV: ${{ github.sha }}
           CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+          PIN_NAME: ${{ github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && format('{0}-{1}', github.event.repository.name, matrix.system) || '' }}
         run: |
           OUT_FILE="$RUNNER_TEMP/store-index-$SYSTEM.json" nix shell nixpkgs#jq -c bash "$RUNNER_TEMP/nixpkgs-ci/store-manifest.sh"
           echo "file=$RUNNER_TEMP/store-index-$SYSTEM.json" >> "$GITHUB_OUTPUT"
