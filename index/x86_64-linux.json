@@ -439,7 +439,7 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1796242704,
+    "built_at": 1796247361,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
@@ -450,7 +450,7 @@
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "a4f3544b21ca5c4f0c0b96f5c0f1d0073a1356c0",
+    "rev": "8b00892860b6b996482e22ae562671c9d595698b",
     "system": "x86_64-linux",
     "version": "6.50.0"
   },
@@ -568,43 +568,43 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1796242770,
+    "built_at": 1796247798,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
-      "out": "/nix/store/g2g5r1jy5fqi1avif1c74xl98pz7wvyj-nebula-commander-backend.tar.gz"
+      "out": "/nix/store/6zd4qfawr6yzyr47r4sb79h0ra5llvs9-nebula-commander-backend.tar.gz"
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "0cc5a970b685d1f621d1c3dd89b2476d843f39df",
+    "rev": "81e784b8afd5317b659ed17c38f730c2c7cf38bf",
     "system": "x86_64-linux",
     "version": ""
   },
   "nebula-gateway": {
     "attr": "default",
-    "built_at": 1796170692,
+    "built_at": 1796247722,
     "meta": {},
     "name": "nebula-gateway",
     "outputs": {
-      "out": "/nix/store/dmpg7rikpfyyvmhm209940df5gy94dig-nebula-gateway.tar.gz"
+      "out": "/nix/store/nzz46zzyxdhs970vi2jaxx1q0dmsv30f-nebula-gateway.tar.gz"
     },
     "pname": "nebula-gateway",
     "repo": "RogerNavelsaker/nixpkg-nebula-gateway",
-    "rev": "2d1bb0727975dfd057dff65305fcb15e65d849a2",
+    "rev": "4cb20a5638e860f55b7e705c66e650deb9a1dec7",
     "system": "x86_64-linux",
     "version": ""
   },
   "nebula-lighthouse": {
     "attr": "default",
-    "built_at": 1796170648,
+    "built_at": 1796247704,
     "meta": {},
     "name": "nebula-lighthouse",
     "outputs": {
-      "out": "/nix/store/h22488sb86jm5zd5zxa98xxw19mdr94v-nebula-lighthouse.tar.gz"
+      "out": "/nix/store/lnp762y2krrv4sa9h9hkazwjxqrqq745-nebula-lighthouse.tar.gz"
     },
     "pname": "nebula-lighthouse",
     "repo": "RogerNavelsaker/nixpkg-nebula-lighthouse",
-    "rev": "d153099e8a63715b67d127eedc53caa1cec07db5",
+    "rev": "f752396f3d593ab864ccc74c52a539ce5613d1cb",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -624,15 +624,15 @@
   },
   "openbao": {
     "attr": "default",
-    "built_at": 1796170666,
+    "built_at": 1796247712,
     "meta": {},
     "name": "openbao",
     "outputs": {
-      "out": "/nix/store/4ghjz5702jya5l21x8fmkj0v28a3d2pg-openbao.tar.gz"
+      "out": "/nix/store/k0nd7fy7vhbrw1bgxf7f1s0ny6ckayx2-openbao.tar.gz"
     },
     "pname": "openbao",
     "repo": "RogerNavelsaker/nixpkg-openbao",
-    "rev": "c5e5a61c3f0e114c0905f1bcc36d70685c46009e",
+    "rev": "50034645b0e803744de10a2f9b60af679285384a",
     "system": "x86_64-linux",
     "version": ""
   },
