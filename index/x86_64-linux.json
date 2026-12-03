@@ -338,7 +338,7 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1796242134,
+    "built_at": 1796285268,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -349,7 +349,7 @@
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "45066d4eec64c009a6dffebb5cabd8592cfdb331",
+    "rev": "392ba50db299fe6a73e4f1b5dcd006a023d4c9ac",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
