@@ -388,7 +388,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1796242130,
+    "built_at": 1796285502,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -399,7 +399,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "a247d5193009e9240f525dc9efea8fe39ae5e41f",
+    "rev": "5bc491ccdef168478bd36ba2d0225baf61185715",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -672,7 +672,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1796242124,
+    "built_at": 1796285809,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -683,7 +683,7 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "3397d53248c22df593319aef4be578aa14f62180",
+    "rev": "dff47565f7a90ebc88384372c1ba4d3c524190d0",
     "system": "x86_64-linux",
     "version": "1.4.0"
   },
