@@ -521,15 +521,15 @@
   },
   "litellm": {
     "attr": "default",
-    "built_at": 1796244481,
+    "built_at": 1796285893,
     "meta": {},
     "name": "litellm",
     "outputs": {
-      "out": "/nix/store/xgqldykgi047rcsdlma4kdmh60z2swha-litellm.tar.gz"
+      "out": "/nix/store/sh3810nq74yakn3bkr9j0y4ak66hr0v7-litellm.tar.gz"
     },
     "pname": "litellm",
     "repo": "RogerNavelsaker/nixpkg-litellm",
-    "rev": "7df2de2af769035dd75c04f12b3734dfa212c03a",
+    "rev": "8489506a64d7267429937ac406d8fc45826f5b39",
     "system": "x86_64-linux",
     "version": ""
   },
