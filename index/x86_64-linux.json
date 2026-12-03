@@ -110,7 +110,7 @@
   },
   "cadcraft": {
     "attr": "default",
-    "built_at": 1796242203,
+    "built_at": 1796284826,
     "meta": {
       "description": "CADCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "cadcraft"
@@ -121,7 +121,7 @@
     },
     "pname": "cadcraft",
     "repo": "RogerNavelsaker/nixpkg-cadcraft",
-    "rev": "9f713d085f397ff12378520d8a0df0e1699f4cce",
+    "rev": "161df460741a978bc644db2f30e1e6b37215d981",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -956,7 +956,7 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1796242192,
+    "built_at": 1796285216,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -967,7 +967,7 @@
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "a75e34db7a0f673cab03f19a7608d0a197782787",
+    "rev": "c56a0b62ee3c1aff8bd2c0556a87ca63d3f9d468",
     "system": "x86_64-linux",
     "version": "0.19.1"
   },
