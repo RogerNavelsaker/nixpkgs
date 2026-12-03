@@ -752,17 +752,17 @@
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1796242062,
+    "built_at": 1796286109,
     "meta": {
       "mainProgram": "sapling"
     },
     "name": "sapling",
     "outputs": {
-      "out": "/nix/store/zj20y7gzzynvh5h71ivm1z3l9k5ridlp-sapling-0.3.2-r1"
+      "out": "/nix/store/1ima6mxqzshg7px0na9gmgnc71ydyd5h-sapling-0.3.2-r1"
     },
     "pname": "sapling",
     "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "a901c35689f58eb83b6ddb88373122c6130895a6",
+    "rev": "ea65317b8a4e636e2d1e48c5a818c335642c7752",
     "system": "x86_64-linux",
     "version": "0.3.2-r1"
   },
