@@ -127,17 +127,17 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1796242382,
+    "built_at": 1796283898,
     "meta": {
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/wiq20wkmx61frs38zg9ajlcjs0q5zqlx-canopy-0.2.6-r1"
+      "out": "/nix/store/3n2k5xjapxiw6zypr9l6x9b6pv8icv13-canopy-0.2.6-r1"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "fd5f36f8d5e9b1e9c9474467047cf830eaef90ea",
+    "rev": "745d840d7cfc34da62b398fa0885134aae05f72a",
     "system": "x86_64-linux",
     "version": "0.2.6-r1"
   },
@@ -304,7 +304,7 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1796242370,
+    "built_at": 1796284006,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
@@ -315,7 +315,7 @@
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "3df4e7ad4db5338c5b06e55c4475ddf2422e7e04",
+    "rev": "1f31244829ee101b0189ccc90813818d84697c1b",
     "system": "x86_64-linux",
     "version": "3.7.2"
   },
@@ -782,17 +782,17 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1796242289,
+    "built_at": 1796284027,
     "meta": {
       "mainProgram": "seeds"
     },
     "name": "seeds",
     "outputs": {
-      "out": "/nix/store/pbyy6ivqyf9kl12wq2wc8k29mbs0yn1n-seeds-0.7.0-r1"
+      "out": "/nix/store/y9adw0xm40i8gp6ndfdfpnjxnxz49g1s-seeds-0.7.0-r1"
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "84b137175c54ac59fdb65325271d2809e640a164",
+    "rev": "a3378a205fb2c8d02c6630587fe7b53c2c535ff9",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
