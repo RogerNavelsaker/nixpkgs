@@ -63,15 +63,15 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1796242459,
+    "built_at": 1796284230,
     "meta": {},
     "name": "bifrost",
     "outputs": {
-      "out": "/nix/store/mv9518074lr8nmsg4cnanpcrz2zg6fp1-bifrost.tar.gz"
+      "out": "/nix/store/lrq4hbfqdz7rialqk1x3w9vd1lfd4xk4-bifrost.tar.gz"
     },
     "pname": "bifrost",
     "repo": "RogerNavelsaker/nixpkg-bifrost",
-    "rev": "69274cd23978f94f2466b927bb673f88e205c8fe",
+    "rev": "02b24da0f8dd47013c58d8647736b09036fd34ab",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1796242007,
+    "built_at": 1796284188,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,7 +382,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "a39f19b0b92e37fc57c5c0c193ea524aaf3c423a",
+    "rev": "a0132eef2a7cd3fc9447b27bf08395d17232e84f",
     "system": "x86_64-linux",
     "version": "0.72.0"
   },
@@ -610,15 +610,15 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1796242280,
+    "built_at": 1796284218,
     "meta": {},
     "name": "officeparser",
     "outputs": {
-      "out": "/nix/store/lldbl6y886fl7984w33m43jjznbawim1-officeparser-8.9.0-r1"
+      "out": "/nix/store/7yc25c722fmhdpbiwpm1c6jvk552q1iw-officeparser-8.9.0-r1"
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "ab40d07dceb046be9cf73390ad9c92fab2884434",
+    "rev": "f8ada3866c6407fd859f28616d2d40a607de47a4",
     "system": "x86_64-linux",
     "version": "8.9.0-r1"
   },
