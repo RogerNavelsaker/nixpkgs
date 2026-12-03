@@ -59,9 +59,8 @@ jobs:
       - name: Build with refreshed lock
         if: steps.lock.outputs.lock_changed == 'true'
         run: |
-          for t in .#default ${{ inputs.build_targets }}; do
-            nix build "$t" --accept-flake-config --no-link
-          done
+          # Rewrites stale dependency hashes (bun deps, vendorHash, ...) in flake.nix; fails the run (no push) otherwise.
+          bash "$RUNNER_TEMP/nixpkgs-ci/fix-stale-hashes.sh" .#default ${{ inputs.build_targets }}
 
       - name: Commit and trigger CI
         if: steps.lock.outputs.lock_changed == 'true'
@@ -70,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add flake.lock
+          git add flake.lock flake.nix
           git commit -m "chore: refresh flake.lock"
           git push
           # GITHUB_TOKEN pushes do not trigger push workflows; dispatch CI so the store index follows main HEAD.

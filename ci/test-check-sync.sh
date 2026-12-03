@@ -41,6 +41,18 @@ mk b-nobump git-tag; (cd "$ROOT/b-nobump" && git checkout -qb pr && mkdir vendor
 out=$(cd "$ROOT/b-nobump" && BASE_REF=main bash "$HERE/check-sync.sh" 2>&1); grep -q 'FAIL  pinned source changed' <<<"$out" && echo "ok    induced: no version bump on pinned change" || { echo "NOTOK bump"; nfail=1; }
 (cd "$ROOT/b-nobump" && echo '{"package":{"version":"1.2.4"}}' > nix/package-manifest.json && git commit -qam bump)
 out=$(cd "$ROOT/b-nobump" && BASE_REF=main bash "$HERE/check-sync.sh" 2>&1); grep -q 'PASS  version bump on pinned-source change (1.2.3 -> 1.2.4' <<<"$out" && echo "ok    bump accepted" || { echo "NOTOK bump2"; nfail=1; }
+# dependency-hash drift: allowed only with a flake.lock change; src hash/rev changes still need a version bump
+mkh() { # mkh <name> -> fixture whose flake.nix pins a src hash and a dependency outputHash
+  mk "$1" git-tag; (cd "$ROOT/$1" && jq '.pinned_flake_regex="outputHash|hash = "' .nixpkg-sync.json > x && mv x .nixpkg-sync.json \
+    && printf '%s\n' '{ nixConfig.extra-substituters = ["https://rogernavelsaker.cachix.org"];' '  src = { hash = "sha256-AAA"; };' '  outputHash = "sha256-BBB"; }' > flake.nix && echo '{"v":1}' > flake.lock && git add -A && git commit -qm pins && git checkout -qb pr)
+}
+bumpcheck() { (cd "$ROOT/$1" && BASE_REF=main bash "$HERE/check-sync.sh" 2>&1); }
+mkh h-ok; (cd "$ROOT/h-ok" && sed -i 's/sha256-BBB/sha256-CCC/' flake.nix && echo '{"v":2}' > flake.lock && git commit -qam drift)
+out=$(bumpcheck h-ok); grep -q 'PASS  version bump on pinned-source change (no pinned source change' <<<"$out" && echo "ok    dep-hash drift with flake.lock change allowed" || { echo "NOTOK dephash allowed"; echo "$out"; nfail=1; }
+mkh h-nolock; (cd "$ROOT/h-nolock" && sed -i 's/sha256-BBB/sha256-CCC/' flake.nix && git commit -qam drift)
+out=$(bumpcheck h-nolock); grep -q 'FAIL  pinned source changed (flake.nix dependency hashes without flake.lock change)' <<<"$out" && echo "ok    dep-hash drift without flake.lock change rejected" || { echo "NOTOK dephash nolock"; echo "$out"; nfail=1; }
+mkh h-src; (cd "$ROOT/h-src" && sed -i 's/sha256-AAA/sha256-ZZZ/' flake.nix && echo '{"v":2}' > flake.lock && git commit -qam src)
+out=$(bumpcheck h-src); grep -q 'FAIL  pinned source changed (flake.nix pins)' <<<"$out" && echo "ok    src hash change with same version rejected" || { echo "NOTOK src same version"; echo "$out"; nfail=1; }
 # migrate idempotent
 mkdir -p "$ROOT/m" && (cd "$ROOT/m" && git init -q) && bash "$HERE/migrate-repo.sh" "$ROOT/m" >/dev/null && cp -r "$ROOT/m" "$ROOT/m1" && bash "$HERE/migrate-repo.sh" "$ROOT/m" >/dev/null && diff -r -x .git "$ROOT/m" "$ROOT/m1" >/dev/null && echo "ok    migrate-repo idempotent" || { echo "NOTOK migrate"; nfail=1; }
 # cron minute hashes the origin repo name, not the checkout dir name
