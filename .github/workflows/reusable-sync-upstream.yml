@@ -68,10 +68,12 @@ jobs:
       - name: Build default package (before commit)
         id: build
         run: |
-          if nix build .#default --accept-flake-config --no-link; then exit 0; fi
+          cp flake.nix "$RUNNER_TEMP/flake.nix.pre"
+          if bash "$RUNNER_TEMP/nixpkgs-ci/fix-stale-hashes.sh" .#default; then cp flake.nix "$RUNNER_TEMP/flake.nix.new"; exit 0; fi
           if [ "${{ steps.lock.outputs.lock_changed }}" != true ]; then exit 1; fi
           echo "::error::build failed with refreshed flake.lock; reverting lock refresh, keeping upstream sync"
           cp "$RUNNER_TEMP/flake.lock.pre" flake.lock
+          cp "$RUNNER_TEMP/flake.nix.pre" flake.nix
           echo "lock_reverted=true" >> "$GITHUB_OUTPUT"
           nix build .#default --accept-flake-config --no-link
 
@@ -84,6 +86,7 @@ jobs:
           if [ "${{ steps.lock.outputs.lock_changed }}" = true ] && [ "${{ steps.build.outputs.lock_reverted }}" != true ]; then
             lock_commit=true
             cp "$RUNNER_TEMP/flake.lock.pre" flake.lock   # sync commit carries the pre-refresh lock
+            cp "$RUNNER_TEMP/flake.nix.pre" flake.nix     # ... and the pre-refresh dependency hashes
           fi
           git add -A
           committed=false
@@ -93,7 +96,8 @@ jobs:
           fi
           if [ "$lock_commit" = true ]; then
             cp "$RUNNER_TEMP/flake.lock.new" flake.lock
-            git add flake.lock
+            cp "$RUNNER_TEMP/flake.nix.new" flake.nix
+            git add flake.lock flake.nix
             if ! git diff --cached --quiet; then git commit -m "chore: refresh flake.lock"; committed=true; fi
           fi
           if [ "$committed" = true ]; then git push; fi

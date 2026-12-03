@@ -113,10 +113,16 @@ else
   base=$(git merge-base "$BASE_REF" HEAD 2>/dev/null || git rev-parse "$BASE_REF")
   changed=""
   if [ "${#PINNED_PATHS[@]}" -gt 0 ] && [ -n "$(git diff --name-only "$base" -- "${PINNED_PATHS[@]}")" ]; then changed="${PINNED_PATHS[*]}"; fi
-  if [ -z "$changed" ] && [ -n "$PINNED_FLAKE_REGEX" ] && git diff -U0 "$base" -- flake.nix | grep -E '^[+-][^+-]' | grep -qE "$PINNED_FLAKE_REGEX"; then
-    changed="flake.nix pins"
+  # Dependency-hash lines (outputHash, npmDepsHash, vendorHash, ...) derive from the toolchain, not the source:
+  # they may drift without a version bump, but only alongside a flake.lock change (nixpkgs/bun2nix moved).
+  DEPHASH_LINE='^[+-][[:space:]]*(outputHash|npmDepsHash|vendorHash|cargoHash|pnpmDepsHash|yarnOfflineCacheHash)[[:space:]]*='
+  lock_moved=0; git diff --quiet "$base" -- flake.lock || lock_moved=1
+  if [ -z "$changed" ] && [ -n "$PINNED_FLAKE_REGEX" ]; then
+    flake_lines=$(git diff -U0 "$base" -- flake.nix | grep -E '^[+-][^+-]' | grep -E "$PINNED_FLAKE_REGEX")
+    if grep -qvE "$DEPHASH_LINE" <<<"$flake_lines" && [ -n "$flake_lines" ]; then changed="flake.nix pins"
+    elif [ -n "$flake_lines" ] && [ "$lock_moved" = 0 ]; then changed="flake.nix dependency hashes without flake.lock change"; fi
   fi
-  if [ -z "$changed" ] && git diff -U0 "$base" -- "$VERSION_FILE" | grep -E '^[+-][^+-]' | grep -vE '"version"' | grep -qE '(rev|hash|sha|tag)'; then
+  if [ -z "$changed" ] && git diff -U0 "$base" -- "$VERSION_FILE" | grep -E '^[+-][^+-]' | grep -vE '"version"' | grep -vE "$DEPHASH_LINE" | grep -qE '(rev|hash|sha|tag)'; then
     changed="$VERSION_FILE source rev/hash"
   fi
   if [ -z "$changed" ]; then
