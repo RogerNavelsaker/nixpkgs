@@ -355,7 +355,7 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1796242269,
+    "built_at": 1796284092,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
@@ -365,7 +365,7 @@
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "8ee57095fc42aab35de577fcfdc7af58309ed27a",
+    "rev": "4ddc9c676ba3ee8566459e1d4d45a6f959ad7155",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
