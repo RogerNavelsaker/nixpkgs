@@ -157,20 +157,20 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796241952,
+    "built_at": 1796282721,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/fzkps8wx4nw663nxh6wzgrg782s2yagr-claude-2.1.334"
+      "out": "/nix/store/jrx3jzl30s75d0rxsi0hnihp325sdaw0-claude-2.1.335"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "488e3de6f9e1603c72c8368c716316decaeefd46",
+    "rev": "1b9f9f0bbe6d5423528d2282623ceb5e6d23f20e",
     "system": "x86_64-linux",
-    "version": "2.1.334"
+    "version": "2.1.335"
   },
   "cloudflare-cli": {
     "attr": "default",
@@ -862,18 +862,18 @@
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1796242525,
+    "built_at": 1796282708,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
     },
     "name": "toolflow-mcp",
     "outputs": {
-      "out": "/nix/store/d050dj5nfhia3x33lbaqi0y03plqsax1-toolflow-0.4.0-r1"
+      "out": "/nix/store/irvc6px0rg8k9gmcyd4nf0kp3r8nqf87-toolflow-0.4.0-r1"
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "1808e68ef0491d90b250ac43da97beb3c81d4ad2",
+    "rev": "0134d82fc4a641eb59ffb0d9a833ab68107c4559",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
@@ -940,17 +940,17 @@
   },
   "warren": {
     "attr": "default",
-    "built_at": 1796242713,
+    "built_at": 1796282713,
     "meta": {
       "mainProgram": "warren"
     },
     "name": "warren",
     "outputs": {
-      "out": "/nix/store/hpa36vnh1jxy9xhchjarkarkw2zmjv2y-warren-0.19.3-r7"
+      "out": "/nix/store/wnb3i8ybm4wznsgkv4ap9fb1gyqbb1pr-warren-0.19.3-r7"
     },
     "pname": "warren",
     "repo": "RogerNavelsaker/nixpkg-warren",
-    "rev": "51ed0632f2ec6dd0a4d90ec147c1c8cd1ad33c69",
+    "rev": "b103fdeb2b161887d2cecda703d02faf539f815b",
     "system": "x86_64-linux",
     "version": "0.19.3-r7"
   },
