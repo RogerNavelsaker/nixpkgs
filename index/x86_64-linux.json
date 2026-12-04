@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1796371467,
+    "built_at": 1796418119,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,7 +382,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "fccfdb9d8f4367f7aae9225888c1dd3f273f78a2",
+    "rev": "e7ec6099d1bb70297dae0e0ed5dff3fe99f1a14e",
     "system": "x86_64-linux",
     "version": "0.72.0"
   },
@@ -956,20 +956,20 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1796285216,
+    "built_at": 1796418540,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
     },
     "name": "wordcraft",
     "outputs": {
-      "out": "/nix/store/bhp9akyw22yxl224ww69a6gdqby0g0xj-wordcraft-0.19.1"
+      "out": "/nix/store/x6x1q1n561yk0m2jrjgm9sljx5d1d10y-wordcraft-0.20.1"
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "c56a0b62ee3c1aff8bd2c0556a87ca63d3f9d468",
+    "rev": "5f1ce65d564935e8696dc5efac28dba209d87cd5",
     "system": "x86_64-linux",
-    "version": "0.19.1"
+    "version": "0.20.1"
   },
   "xberg": {
     "attr": "default",
