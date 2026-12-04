@@ -14,7 +14,7 @@ fetching or evaluating 60+ package flakes.
 2. `ci/publish-store-index.sh`: upload as asset `<system>.json` on release tag `store-index`
    (overwrite). Runs only after a successful manifest step, and (`publish: auto`) only on default-branch
    non-PR runs. A failed run publishes nothing, so the previous manifest stays.
-3. `sync-meta-flake.yml` (every 6h, `workflow_dispatch`, `repository_dispatch: nixpkg-updated`):
+3. `sync-meta-flake.yml` (every 6h cron, `workflow_dispatch`, `repository_dispatch: nixpkg-updated`; `reusable-sync-upstream.yml` sends the dispatch after a sync commit, and the cron is the fallback):
    `scripts/build-store-index.sh` fetches each active repo's assets and writes `index/<system>.json`
    (sorted keys; rewritten only if changed; failed/invalid fetch keeps the previous entry; repos no longer
    active are dropped). One batched commit per run.
