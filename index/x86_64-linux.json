@@ -1,20 +1,20 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1796283508,
+    "built_at": 1796371228,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
     },
     "name": "antigravity",
     "outputs": {
-      "out": "/nix/store/0gvdjqxjpm1fxhjb2mpsqk8zsm0fsp30-antigravity-cli-1.5.23"
+      "out": "/nix/store/p9kp8lz0zzcv7mscxq86qwhdqz6gjzpg-antigravity-cli-1.5.24"
     },
     "pname": "antigravity-cli",
     "repo": "RogerNavelsaker/nixpkg-antigravity",
-    "rev": "824ed4cf0db32651a497352944de3da78fae36e5",
+    "rev": "f04195ccde43f508de8ab8fe5a2840c03e3a48ad",
     "system": "x86_64-linux",
-    "version": "1.5.23"
+    "version": "1.5.24"
   },
   "authelia": {
     "attr": "default",
