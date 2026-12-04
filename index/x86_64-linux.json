@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1796284188,
+    "built_at": 1796371467,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,7 +382,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "a0132eef2a7cd3fc9447b27bf08395d17232e84f",
+    "rev": "fccfdb9d8f4367f7aae9225888c1dd3f273f78a2",
     "system": "x86_64-linux",
     "version": "0.72.0"
   },
@@ -439,20 +439,20 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1796346536,
+    "built_at": 1796396019,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
     },
     "name": "knip",
     "outputs": {
-      "out": "/nix/store/q53l2m9sk6pd22315p7gg76nfm2cp7kz-knip-6.51.0"
+      "out": "/nix/store/1p5qmvqbm75mvyg7m4bszxafycq94dn7-knip-6.51.1"
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "49941ed0985bbf63cce5eafb2b402f1ab88b9368",
+    "rev": "078a0100acc3e9015e5299ff09f797dfd9fbbf45",
     "system": "x86_64-linux",
-    "version": "6.51.0"
+    "version": "6.51.1"
   },
   "lean-ctl": {
     "attr": "default",
