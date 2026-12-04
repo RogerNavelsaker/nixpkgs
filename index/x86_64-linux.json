@@ -689,19 +689,19 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1796281469,
+    "built_at": 1796370778,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
     "name": "pi-coding-agent",
     "outputs": {
-      "out": "/nix/store/cyw2saxg7zc09yaf3fg61bkjwnp63yh3-pi-coding-agent-1.7.0-r4"
+      "out": "/nix/store/vsx9rxap8y8543svqb50dl6b65ijhdsp-pi-coding-agent-1.8.0-r4"
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "a2cfd327d290d66baddf1f4fea983f401e6e5517",
+    "rev": "d62ebdd84b598095b5b05a72a421a6e14c401701",
     "system": "x86_64-linux",
-    "version": "1.7.0-r4"
+    "version": "1.8.0-r4"
   },
   "pi-compression-proxy": {
     "attr": "default",
