@@ -284,7 +284,7 @@ Confirmed local git clones from the workspace inventory:
 
 ## Meta-flake sync
 
-`flake.nix` carries remote `github:RogerNavelsaker/nixpkg-*` inputs only (no `path:` inputs, no tracked symlinks to local clones). Edit inputs through `scripts/sync-meta-flake.sh`; verify with `scripts/check-meta-flake.sh` and `nix flake check --accept-flake-config`. Package repos notify via `repository_dispatch` type `nixpkg-updated` (see README; secret `META_FLAKE_DISPATCH_TOKEN` is a per-repo rollout follow-up).
+`flake.nix` carries remote `github:RogerNavelsaker/nixpkg-*` inputs only (no `path:` inputs, no tracked symlinks to local clones). Edit inputs through `scripts/sync-meta-flake.sh`; verify with `scripts/check-meta-flake.sh` and `nix flake check --accept-flake-config`. Package repos notify via `repository_dispatch` type `nixpkg-updated`: `reusable-sync-upstream.yml` sends it after a sync commit. Secret `META_FLAKE_DISPATCH_TOKEN` is set on all 62 `nixpkg-*` repos and dispatch is live. Cron (`17 */6 * * *` in `sync-meta-flake.yml`) is the fallback. See README "Remote-only sync".
 
 ## Central CI framework
 

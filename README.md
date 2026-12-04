@@ -51,12 +51,14 @@ Inputs are `github:RogerNavelsaker/nixpkg-*` only: no `path:` inputs and no trac
 
 - `scripts/sync-meta-flake.sh` lists public, non-archived remote `nixpkg-*` repos (`gh repo list`), adds missing inputs, drops stale ones, and runs `nix flake update` for those inputs only. The root `nixpkgs` pin stays untouched.
 - `scripts/check-meta-flake.sh` fails on missing/stale inputs, `path:` inputs, tracked symlinks, or lock revs older than the remote HEAD by more than `CHECK_WINDOW_HOURS` (default 24). `CHECK_OFFLINE=1` skips the remote checks.
-- `.github/workflows/sync-meta-flake.yml` runs hourly (`17 * * * *`), on `workflow_dispatch`, and on `repository_dispatch` type `nixpkg-updated`; it commits `flake.nix`/`flake.lock` to the default branch. Secret needed: `CACHIX_AUTH_TOKEN`.
+- `.github/workflows/sync-meta-flake.yml` runs every 6 hours (`17 */6 * * *`), on `workflow_dispatch`, and on `repository_dispatch` type `nixpkg-updated`; it commits `flake.nix`/`flake.lock`/`index/*.json` to the default branch. Secret needed: `CACHIX_AUTH_TOKEN`.
 - `.github/workflows/ci.yml` runs the check script and `nix flake check` on push and PR.
 
-### Notifying this repo from a nixpkg-* repo (follow-up rollout)
+### Notifying this repo from a nixpkg-* repo
 
-Add as the last step of each package repo's sync workflow. Needs secret `META_FLAKE_DISPATCH_TOKEN` (PAT with `contents: write` on `RogerNavelsaker/nixpkgs`) in that repo:
+`reusable-sync-upstream.yml` dispatches `nixpkg-updated` here after each sync commit, when the caller has `META_FLAKE_DISPATCH_TOKEN`; otherwise it skips the dispatch. The secret (PAT with `contents: write` on `RogerNavelsaker/nixpkgs`) is set on all 62 `nixpkg-*` repos, and dispatch is live. The 6-hour cron is the fallback.
+
+A repo that does not call the reusable workflow can add this as the last step of its own sync workflow:
 
 ```yaml
       - uses: peter-evans/repository-dispatch@v3
@@ -67,7 +69,19 @@ Add as the last step of each package repo's sync workflow. Needs secret `META_FL
           client-payload: '{"repo": "${{ github.event.repository.name }}"}'
 ```
 
-Until a repo adopts this, the hourly schedule picks up its updates.
+The cron schedule picks up any update a dispatch misses, within six hours.
+
+## Consuming the meta-flake
+
+Add the aggregate as a devenv input in the consumer's `devenv.yaml`:
+
+```yaml
+inputs:
+  roger-navelsaker:
+    url: github:RogerNavelsaker/nixpkgs
+```
+
+Select a package as `inputs.roger-navelsaker.nixpkgs.${system}` (for example `inputs.roger-navelsaker.nixpkgs.${system}.browser-cli`). Refresh the locked revision with `devenv update roger-navelsaker`.
 
 ## Central CI and sync framework
 
