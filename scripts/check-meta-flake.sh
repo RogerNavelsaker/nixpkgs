@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Verify flake.nix/flake.lock mirror the remote RogerNavelsaker/nixpkg-* repos.
-# Env: OWNER, CHECK_WINDOW_HOURS (default 24), CHECK_OFFLINE=1 (run local checks only; skip remote list + staleness),
+# Env: OWNER, CHECK_WINDOW_HOURS (default 8: 6h sync cron + build slack), CHECK_OFFLINE=1 (run local checks only; skip remote list + staleness),
 #      INCLUDE_PRIVATE=1 (count private repos).
 set -uo pipefail
 cd "$(dirname "$0")/.."
 
 OWNER="${OWNER:-RogerNavelsaker}"
-WINDOW_SECONDS=$(( ${CHECK_WINDOW_HOURS:-24} * 3600 ))
+WINDOW_SECONDS=$(( ${CHECK_WINDOW_HOURS:-8} * 3600 ))
 fail=0
 bad() { echo "FAIL: $*" >&2; fail=1; }
 
@@ -46,20 +46,20 @@ stale=$(comm -23 <(echo "$inputs") <(echo "$remote"))
 [ -z "$missing" ] || bad "remote repos without input: $(echo "$missing" | paste -sd' ')"
 [ -z "$stale" ] || bad "inputs pointing to missing/archived repos: $(echo "$stale" | paste -sd' ')"
 
-# staleness (store-index built_at, else flake.lock): tracked rev older than remote default-branch HEAD by more than the window
+# staleness: tracked rev (store index, else flake.lock) differs from remote default-branch HEAD and HEAD is older than the window (HEAD had time to be built, published and synced)
 for n in $(comm -12 <(echo "$inputs") <(echo "$remote")); do
   echo "$n"
 done | xargs -P 8 -I{} bash -c '
   n={}
   locked=$(jq -r --arg k "${n#nixpkg-}" "select(.[\$k]) | \"\(.[\$k].rev) \(.[\$k].built_at // 0)\"" index/*.json 2>/dev/null | head -n1)
   [ -n "$locked" ] || locked=$(jq -r --arg n "$n" ".nodes[\$n] | \"\(.locked.rev) \(.locked.lastModified)\"" flake.lock)
-  rev=${locked% *}; lm=${locked#* }
+  rev=${locked% *}
   head=$(gh api "repos/'"$OWNER"'/$n/commits/HEAD" --jq "\"\(.sha) \(.commit.committer.date)\"" 2>/dev/null) || { echo "FAIL: cannot read HEAD of $n" >&2; exit 0; }
   sha=${head% *}; hd=$(date -d "${head#* }" +%s)
   [ "$sha" = "$rev" ] && exit 0
-  age=$(( hd - lm ))
-  [ "$age" -le '"$WINDOW_SECONDS"' ] || echo "FAIL: $n tracked rev is $(( age / 3600 ))h behind remote HEAD (${rev:0:7} -> ${sha:0:7})" >&2
+  age=$(( $(date +%s) - hd ))
+  [ "$age" -le '"$WINDOW_SECONDS"' ] || echo "FAIL: $n tracked rev lags remote HEAD, which is $(( age / 3600 ))h old and not tracked (${rev:0:7} -> ${sha:0:7})" >&2
 ' 2>&1 | tee /dev/stderr | grep -q '^FAIL' && fail=1
 
-[ "$fail" = 0 ] && echo "OK: ${inputs:+$(echo "$inputs" | wc -l)} nixpkg-* inputs match remote, no path/symlink, locks within ${CHECK_WINDOW_HOURS:-24}h"
+[ "$fail" = 0 ] && echo "OK: ${inputs:+$(echo "$inputs" | wc -l)} nixpkg-* inputs match remote, no path/symlink, locks within ${CHECK_WINDOW_HOURS:-8}h"
 exit "$fail"
