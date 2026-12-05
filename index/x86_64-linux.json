@@ -439,20 +439,20 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1796396019,
+    "built_at": 1796485188,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
     },
     "name": "knip",
     "outputs": {
-      "out": "/nix/store/1p5qmvqbm75mvyg7m4bszxafycq94dn7-knip-6.51.1"
+      "out": "/nix/store/chf3z4kxsc9169cb4zs2w2qalrbr09rx-knip-6.52.0"
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "078a0100acc3e9015e5299ff09f797dfd9fbbf45",
+    "rev": "57a37a877d257f7290f18754d8de814f1bb22c1b",
     "system": "x86_64-linux",
-    "version": "6.51.1"
+    "version": "6.52.0"
   },
   "lean-ctl": {
     "attr": "default",
@@ -521,15 +521,15 @@
   },
   "litellm": {
     "attr": "default",
-    "built_at": 1796285893,
+    "built_at": 1796459424,
     "meta": {},
     "name": "litellm",
     "outputs": {
-      "out": "/nix/store/sh3810nq74yakn3bkr9j0y4ak66hr0v7-litellm.tar.gz"
+      "out": "/nix/store/fh454bfsdqkykrka12rhyy2arb16vsiw-litellm.tar.gz"
     },
     "pname": "litellm",
     "repo": "RogerNavelsaker/nixpkg-litellm",
-    "rev": "8489506a64d7267429937ac406d8fc45826f5b39",
+    "rev": "c1d05739c8a6b29ddb42dfde4076f2c14eb0211d",
     "system": "x86_64-linux",
     "version": ""
   },
