@@ -422,18 +422,18 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1796242279,
+    "built_at": 1796502803,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
     },
     "name": "herdr",
     "outputs": {
-      "out": "/nix/store/w0sprvkc63dbl2c0v23nihvajhmmczlx-herdr-0.9.5"
+      "out": "/nix/store/bdm7isyq953hk7gnihz5yhsp79vdv66i-herdr-0.9.5"
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "191e20a9405183abef3405cc712acd35c99d579d",
+    "rev": "306e9680c84a6b317ce33cad6385912cef825067",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
@@ -655,20 +655,20 @@
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1796284414,
+    "built_at": 1796503445,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
     },
     "name": "photocraft",
     "outputs": {
-      "out": "/nix/store/7kzyj9hpmw6nf5hnn26rrryx5njsyirh-photocraft-0.23.1"
+      "out": "/nix/store/wd1wqym4d8mrg3xz7jd5nhqram0kqzq9-photocraft-0.24.0"
     },
     "pname": "photocraft",
     "repo": "RogerNavelsaker/nixpkg-photocraft",
-    "rev": "cffe1a069dfd1568ac4ca2e16ed79e2eab82bcb3",
+    "rev": "22778f06794c31f69908e0bbcf1e47824ff1ab28",
     "system": "x86_64-linux",
-    "version": "0.23.1"
+    "version": "0.24.0"
   },
   "pi-bolt": {
     "attr": "default",
