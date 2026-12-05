@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1796418119,
+    "built_at": 1796457793,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,7 +382,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "e7ec6099d1bb70297dae0e0ed5dff3fe99f1a14e",
+    "rev": "fff45426a162123fd6b990dceef9418391f72746",
     "system": "x86_64-linux",
     "version": "0.72.0"
   },
@@ -473,20 +473,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1796419135,
+    "built_at": 1796458983,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/8m6d6wmv5jqdhz3ab31i4j9m5gafq93h-lean-ctx-3.12.12"
+      "out": "/nix/store/4znsd2s3vw2hsjw4ifqikzvbsxsvh635-lean-ctx-3.12.13"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "7f41e8de1fd6d010e25ad2d9dbe00d064c2f81ba",
+    "rev": "cf0d5fdbecc7e59a5094f8848579b141d5cc813d",
     "system": "x86_64-linux",
-    "version": "3.12.12"
+    "version": "3.12.13"
   },
   "lightcraft": {
     "attr": "default",
