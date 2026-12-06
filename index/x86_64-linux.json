@@ -422,18 +422,18 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1796502803,
+    "built_at": 1796542454,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
     },
     "name": "herdr",
     "outputs": {
-      "out": "/nix/store/bdm7isyq953hk7gnihz5yhsp79vdv66i-herdr-0.9.5"
+      "out": "/nix/store/cpjfy19hv83qd4kn4zxqably2pmny13b-herdr-0.9.5"
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "306e9680c84a6b317ce33cad6385912cef825067",
+    "rev": "ab95a530bd3a386105c38a449d234caf43a52709",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
