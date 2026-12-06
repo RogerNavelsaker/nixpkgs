@@ -321,20 +321,20 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1796286180,
+    "built_at": 1796590770,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
     },
     "name": "figcraft",
     "outputs": {
-      "out": "/nix/store/44kd2w3r8sx5p27w3kz24aiqm4kbpcif-figcraft-0.19.0"
+      "out": "/nix/store/z0xcbak9jb3xdv9dfnrxvv5n86gky626-figcraft-0.20.0"
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "4c6d3574bfa4f18a5000bd1cca565e3a60d1fc60",
+    "rev": "ed6ab77806f2c3f1101d7b8780c0a6dc3d6cbb92",
     "system": "x86_64-linux",
-    "version": "0.19.0"
+    "version": "0.20.0"
   },
   "filmcraft": {
     "attr": "default",
@@ -473,20 +473,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1796458983,
+    "built_at": 1796590625,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/4znsd2s3vw2hsjw4ifqikzvbsxsvh635-lean-ctx-3.12.13"
+      "out": "/nix/store/3x9q2nh23gkmcng47mvglhlzjgpv4y96-lean-ctx-3.12.14"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "cf0d5fdbecc7e59a5094f8848579b141d5cc813d",
+    "rev": "f7df0c48d41269f35318e59ab5564deaaac9311a",
     "system": "x86_64-linux",
-    "version": "3.12.13"
+    "version": "3.12.14"
   },
   "lightcraft": {
     "attr": "default",
