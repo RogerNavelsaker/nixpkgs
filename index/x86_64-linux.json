@@ -956,20 +956,20 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1796418540,
+    "built_at": 1796633434,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
     },
     "name": "wordcraft",
     "outputs": {
-      "out": "/nix/store/x6x1q1n561yk0m2jrjgm9sljx5d1d10y-wordcraft-0.20.1"
+      "out": "/nix/store/1ki5y8giwv81slnm4agsigdqrc4ck3ax-wordcraft-0.20.2"
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "5f1ce65d564935e8696dc5efac28dba209d87cd5",
+    "rev": "0e694b9ad1a0a7d2e8a165e8bb8657bb3b1adb6b",
     "system": "x86_64-linux",
-    "version": "0.20.1"
+    "version": "0.20.2"
   },
   "xberg": {
     "attr": "default",
