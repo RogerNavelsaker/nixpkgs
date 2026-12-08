@@ -174,20 +174,20 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1796243260,
+    "built_at": 1796695097,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
     },
     "name": "cloudflare-cli",
     "outputs": {
-      "out": "/nix/store/c38hvglb4bygzc16s5x4lr1ykgrnc07m-cf-1.0.0-rc.7"
+      "out": "/nix/store/zzfhsdznh3947khvj2iavdvw6g5iqi2z-cf-1.0.0-rc.9"
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "fd3ec6eb1229807077536644b0312421bd672b1f",
+    "rev": "9c6ae36753daa949db3519cc32e7bd561d2906d1",
     "system": "x86_64-linux",
-    "version": "1.0.0-rc.7"
+    "version": "1.0.0-rc.9"
   },
   "codex": {
     "attr": "default",
