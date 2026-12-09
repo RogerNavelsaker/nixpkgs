@@ -287,7 +287,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1796283136,
+    "built_at": 1796815905,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -298,7 +298,7 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "ec01a7841adb7271c7684c33de87b101217247a1",
+    "rev": "7500102798b30d59465833163113cf096af9a54a",
     "system": "x86_64-linux",
     "version": "0.26.0"
   },
@@ -507,7 +507,7 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1796283037,
+    "built_at": 1796815854,
     "meta": {},
     "name": "linehash",
     "outputs": {
@@ -515,7 +515,7 @@
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "ee22124b48fff88d952f041bc00a974d6dda614a",
+    "rev": "efd4ea8bc71f69dabadc7439937fe63df0532cc4",
     "system": "x86_64-linux",
     "version": "0.1.0-21c43c9"
   },
@@ -552,7 +552,7 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1796283026,
+    "built_at": 1796815824,
     "meta": {
       "mainProgram": "mulch"
     },
@@ -562,7 +562,7 @@
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "b31a06aa3933413c073dbfe266f64c2724815106",
+    "rev": "e42b0308505de9ed90f2c3e6876814f99c9b66de",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
