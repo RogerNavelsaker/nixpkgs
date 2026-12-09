@@ -77,7 +77,7 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1796244971,
+    "built_at": 1796814990,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
@@ -88,7 +88,7 @@
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "8efa8d154d3a15663e4c1882a9ec4b35d42deb0d",
+    "rev": "effe5a3b80730eb0dc3fa76cfd07a2d1b7bffda5",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -174,37 +174,37 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1796695097,
+    "built_at": 1796814967,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
     },
     "name": "cloudflare-cli",
     "outputs": {
-      "out": "/nix/store/zzfhsdznh3947khvj2iavdvw6g5iqi2z-cf-1.0.0-rc.9"
+      "out": "/nix/store/7cizfgwd0a4z72ydzq17ff1pg6b5pcgn-cf-1.0.0"
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "9c6ae36753daa949db3519cc32e7bd561d2906d1",
+    "rev": "fe97bb9186819fb36e9849de4347dfa24f70ac77",
     "system": "x86_64-linux",
-    "version": "1.0.0-rc.9"
+    "version": "1.0.0"
   },
   "codex": {
     "attr": "default",
-    "built_at": 1796370863,
+    "built_at": 1796814956,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
     },
     "name": "codex",
     "outputs": {
-      "out": "/nix/store/7cmmcq1l055ld8c42fmhl3v7a63fj3mv-codex-0.174.0"
+      "out": "/nix/store/jpdda8l00pgzdm3hg9a018ngw2sdhpqz-codex-0.175.0"
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "0a7b9e854391061d58f6b40102d8a6137f3e2d2e",
+    "rev": "eccc04ad0c4b1d314e9471c1cbc733f9139f1a69",
     "system": "x86_64-linux",
-    "version": "0.174.0"
+    "version": "0.175.0"
   },
   "crawl4ai": {
     "attr": "default",
@@ -422,7 +422,7 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1796542454,
+    "built_at": 1796814980,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
@@ -433,7 +433,7 @@
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "ab95a530bd3a386105c38a449d234caf43a52709",
+    "rev": "3d76a6ddcd3f4cd5fd1990e29fcfe1298393b03a",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
@@ -845,7 +845,7 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1796243259,
+    "built_at": 1796815066,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
@@ -856,7 +856,7 @@
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "f7f50177a65672fb893c34b5c7eb6d5031062cde",
+    "rev": "16747a3c02d4944f5b1648a32c0a03339d7967ab",
     "system": "x86_64-linux",
     "version": "4.0.5"
   },
