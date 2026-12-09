@@ -722,7 +722,7 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1796282479,
+    "built_at": 1796815366,
     "meta": {
       "mainProgram": "plot"
     },
@@ -732,7 +732,7 @@
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "7576ba2bdd3d8548b4773626f136594c16975ad5",
+    "rev": "74ec82a04375034c9e93b14c3baff2ec158278d2",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
