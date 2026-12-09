@@ -304,7 +304,7 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1796284006,
+    "built_at": 1796816417,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
@@ -315,7 +315,7 @@
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "1f31244829ee101b0189ccc90813818d84697c1b",
+    "rev": "8f7c68ecf314988dce0e3aeca577ea8182c27393",
     "system": "x86_64-linux",
     "version": "3.7.2"
   },
@@ -355,7 +355,7 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1796284092,
+    "built_at": 1796816472,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
@@ -365,7 +365,7 @@
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "4ddc9c676ba3ee8566459e1d4d45a6f959ad7155",
+    "rev": "807de0734f28702e73857bd9e018ffc7f6e1ca69",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
@@ -782,7 +782,7 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1796284027,
+    "built_at": 1796816450,
     "meta": {
       "mainProgram": "seeds"
     },
@@ -792,7 +792,7 @@
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "a3378a205fb2c8d02c6630587fe7b53c2c535ff9",
+    "rev": "88b083bee14f6abd3f34b8a76af2b57bc693140c",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
