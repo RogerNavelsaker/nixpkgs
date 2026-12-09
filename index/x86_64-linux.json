@@ -46,7 +46,7 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1796243343,
+    "built_at": 1796816353,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
@@ -57,7 +57,7 @@
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "3458bf61ca9ebc502ca243ffbd8cdc6b84fa6bd7",
+    "rev": "0769df4b9f94250a5ab0fe6d7ed7e5cb9b7482cc",
     "system": "x86_64-linux",
     "version": "0.6.5"
   },
@@ -127,7 +127,7 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1796283898,
+    "built_at": 1796816349,
     "meta": {
       "mainProgram": "canopy"
     },
@@ -137,7 +137,7 @@
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "745d840d7cfc34da62b398fa0885134aae05f72a",
+    "rev": "087b9dc5a8f3c039249e448e5115266a20e52f7f",
     "system": "x86_64-linux",
     "version": "0.2.6-r1"
   },
