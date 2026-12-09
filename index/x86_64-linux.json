@@ -568,7 +568,7 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1796293036,
+    "built_at": 1796814256,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
@@ -576,7 +576,7 @@
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "293086c6ef338143abb7bb195565195e7b51cf21",
+    "rev": "d586b8945771767da282fc26e99df81d71ed5f49",
     "system": "x86_64-linux",
     "version": ""
   },
