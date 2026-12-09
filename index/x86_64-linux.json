@@ -157,7 +157,7 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796417617,
+    "built_at": 1796815563,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -168,7 +168,7 @@
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "7f1e92f17acb34c6c479e7f1d10da15aafca06da",
+    "rev": "3212a7643d0fc5dbca03ed2a10aa9a652d8ff4c0",
     "system": "x86_64-linux",
     "version": "2.1.337"
   },
@@ -222,7 +222,7 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1796282732,
+    "built_at": 1796815610,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
@@ -233,7 +233,7 @@
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "7939034b31b5e73ef4a2feafff794f3ed8bbc0cc",
+    "rev": "9b7d00b4a9454a4caa8f9e94ae3cfb1ca073ed14",
     "system": "x86_64-linux",
     "version": "1.13.7"
   },
@@ -940,7 +940,7 @@
   },
   "warren": {
     "attr": "default",
-    "built_at": 1796282713,
+    "built_at": 1796815574,
     "meta": {
       "mainProgram": "warren"
     },
@@ -950,7 +950,7 @@
     },
     "pname": "warren",
     "repo": "RogerNavelsaker/nixpkg-warren",
-    "rev": "b103fdeb2b161887d2cecda703d02faf539f815b",
+    "rev": "e34482d077938863a337b18543d056c0475deac5",
     "system": "x86_64-linux",
     "version": "0.19.3-r7"
   },
