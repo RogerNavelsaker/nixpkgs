@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1796286229,
+    "built_at": 1796817896,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,7 +40,7 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "b50d462a7afb92fb3f9d871fc5314db6268abe88",
+    "rev": "3c0338063bbb6e7719fa3498b52523949221fe7f",
     "system": "x86_64-linux",
     "version": "unstable-2026-11-29"
   },
