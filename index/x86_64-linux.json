@@ -655,20 +655,20 @@
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1796696501,
+    "built_at": 1796816678,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
     },
     "name": "photocraft",
     "outputs": {
-      "out": "/nix/store/6mqad32cymalgw135jl368xjxvi7jh63-photocraft-0.24.3"
+      "out": "/nix/store/d9dmyqqpzd8xb4szdp4c4y7dm8kn0qvv-photocraft-0.24.4"
     },
     "pname": "photocraft",
     "repo": "RogerNavelsaker/nixpkg-photocraft",
-    "rev": "7bd51cb2ee539951033bab9d184e66efcc1dc2e3",
+    "rev": "7e26ffed97bd0b890221f0a6b2487e8b244507be",
     "system": "x86_64-linux",
-    "version": "0.24.3"
+    "version": "0.24.4"
   },
   "pi-bolt": {
     "attr": "default",
