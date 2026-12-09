@@ -456,7 +456,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1796282872,
+    "built_at": 1796815721,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -467,7 +467,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "855f6a9cbe8cf94fd258da539e5799b987f9cb44",
+    "rev": "d6c00d3bae8faec829508b2cf05b1a06edbb3a2f",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
