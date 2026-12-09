@@ -110,7 +110,7 @@
   },
   "cadcraft": {
     "attr": "default",
-    "built_at": 1796284826,
+    "built_at": 1796816977,
     "meta": {
       "description": "CADCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "cadcraft"
@@ -121,7 +121,7 @@
     },
     "pname": "cadcraft",
     "repo": "RogerNavelsaker/nixpkg-cadcraft",
-    "rev": "161df460741a978bc644db2f30e1e6b37215d981",
+    "rev": "90cabd3d52b61e4c4416921a9fa196ab0e948af6",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -208,7 +208,7 @@
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1796242782,
+    "built_at": 1796817203,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
@@ -216,7 +216,7 @@
     },
     "pname": "crawl4ai",
     "repo": "RogerNavelsaker/nixpkg-crawl4ai",
-    "rev": "3ea6147322066ae8432a19f3dcb0a57f95f3f2ce",
+    "rev": "5774a694b4f44a38175ba729b04660dfda064630",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -338,7 +338,7 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1796633524,
+    "built_at": 1796817369,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -349,7 +349,7 @@
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "087d83e5afff0ef30125b596218c8ee1f05176a3",
+    "rev": "0fd42cb6acff6ed402c81e2764c6b3f18a6829aa",
     "system": "x86_64-linux",
     "version": "0.21.1"
   },
@@ -388,7 +388,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1796285502,
+    "built_at": 1796817454,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -399,7 +399,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "5bc491ccdef168478bd36ba2d0225baf61185715",
+    "rev": "995b43654cd4375c006a6be088925f503d4827cc",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -473,20 +473,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1796756369,
+    "built_at": 1796817411,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/afdcbmy8dglil3dnf5949cq6z4vkjhhr-lean-ctx-3.12.15"
+      "out": "/nix/store/xdjjx5hzk5gyhvx4l92slsxijldv0dw1-lean-ctx-3.12.16"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "2603390d7a8c086b24507647b44879897b4df7a1",
+    "rev": "9a228465ee80a819b4a209c8825b8d22a79189bc",
     "system": "x86_64-linux",
-    "version": "3.12.15"
+    "version": "3.12.16"
   },
   "lightcraft": {
     "attr": "default",
@@ -672,7 +672,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1796285809,
+    "built_at": 1796817611,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -683,7 +683,7 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "dff47565f7a90ebc88384372c1ba4d3c524190d0",
+    "rev": "a6bf99941321f5e136fa24fd9e469e505fb65aed",
     "system": "x86_64-linux",
     "version": "1.4.0"
   },
@@ -956,7 +956,7 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1796633434,
+    "built_at": 1796817336,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -967,7 +967,7 @@
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "0e694b9ad1a0a7d2e8a165e8bb8657bb3b1adb6b",
+    "rev": "43870f51a28e22e8d87a4741348cf30a7ab42965",
     "system": "x86_64-linux",
     "version": "0.20.2"
   },
