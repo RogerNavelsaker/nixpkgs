@@ -439,20 +439,20 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1796589192,
+    "built_at": 1796815475,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
     },
     "name": "knip",
     "outputs": {
-      "out": "/nix/store/x2ch75ialagdhvzgz6xmwal8xzaxfiw0-knip-6.53.0"
+      "out": "/nix/store/ylx3xpal5gg5gd106m5bxaqhbb1qk4k6-knip-6.54.0"
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "cdb7000b8059966a2f7d14db6e314ebbc2544275",
+    "rev": "eab530818885601c6511bb32823d9019720ce7bd",
     "system": "x86_64-linux",
-    "version": "6.53.0"
+    "version": "6.54.0"
   },
   "lean-ctl": {
     "attr": "default",
@@ -638,7 +638,7 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1796243355,
+    "built_at": 1796815479,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -649,7 +649,7 @@
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "2041b5d48a4a3940ff8c007e6e1f759c71b238ee",
+    "rev": "1e5576941e2be8263579fcfee1271f86e32c4be6",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
@@ -829,7 +829,7 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1796282596,
+    "built_at": 1796815434,
     "meta": {
       "mainProgram": "terrarium"
     },
@@ -839,7 +839,7 @@
     },
     "pname": "terrarium",
     "repo": "RogerNavelsaker/nixpkg-terrarium",
-    "rev": "bc6dfed414949266774bd3f9de7d755cb57d5a96",
+    "rev": "3428f09a879880d429d99ea381e0c48cf9af0507",
     "system": "x86_64-linux",
     "version": "0.1.0-r1"
   },
@@ -862,7 +862,7 @@
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1796282708,
+    "built_at": 1796815501,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
@@ -873,13 +873,13 @@
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "0134d82fc4a641eb59ffb0d9a833ab68107c4559",
+    "rev": "0509dbd550085aa900b4d850d66367ea9f021018",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1796282542,
+    "built_at": 1796815407,
     "meta": {
       "mainProgram": "trellis"
     },
@@ -889,7 +889,7 @@
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "8d16d6b95f187deffb44a6ea807bf3bbc6390ed2",
+    "rev": "4d7cd8a05c64062549e5a50e72e00e4235007f5c",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
