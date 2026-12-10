@@ -222,20 +222,20 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1796815610,
+    "built_at": 1796871921,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
     },
     "name": "crawlberg",
     "outputs": {
-      "out": "/nix/store/ivgbhasjispwqls9dnbd713719c1azxv-crawlberg-1.13.7"
+      "out": "/nix/store/nyayrpn2kwwn015dndw519z85xxigr5l-crawlberg-2.0.0"
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "9b7d00b4a9454a4caa8f9e94ae3cfb1ca073ed14",
+    "rev": "2ac7937eb097bdd57cf266e66c8ef5ae761802f9",
     "system": "x86_64-linux",
-    "version": "1.13.7"
+    "version": "2.0.0"
   },
   "deckcraft": {
     "attr": "default",
