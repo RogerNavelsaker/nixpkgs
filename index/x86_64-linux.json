@@ -157,20 +157,20 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796815563,
+    "built_at": 1796942863,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/b080rwhlssnvlb0hd0ig15mhihkr85sv-claude-2.1.337"
+      "out": "/nix/store/j84j9hrrhvpmy7z1i0k25qxb6qjsbxg5-claude-2.1.341"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "3212a7643d0fc5dbca03ed2a10aa9a652d8ff4c0",
+    "rev": "13211107d6442dbfb437bf11a3a6a2743652b2bd",
     "system": "x86_64-linux",
-    "version": "2.1.337"
+    "version": "2.1.341"
   },
   "cloudflare-cli": {
     "attr": "default",
@@ -222,20 +222,20 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1796871921,
+    "built_at": 1796942905,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
     },
     "name": "crawlberg",
     "outputs": {
-      "out": "/nix/store/nyayrpn2kwwn015dndw519z85xxigr5l-crawlberg-2.0.0"
+      "out": "/nix/store/6hn3rc1xxb3myafdb7wn0y3zhfga1rxl-crawlberg-2.0.1"
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "2ac7937eb097bdd57cf266e66c8ef5ae761802f9",
+    "rev": "6b4db43bb26e47046180fad4bf5265fae6ddec19",
     "system": "x86_64-linux",
-    "version": "2.0.0"
+    "version": "2.0.1"
   },
   "deckcraft": {
     "attr": "default",
