@@ -439,20 +439,20 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1796815475,
+    "built_at": 1796871754,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
     },
     "name": "knip",
     "outputs": {
-      "out": "/nix/store/ylx3xpal5gg5gd106m5bxaqhbb1qk4k6-knip-6.54.0"
+      "out": "/nix/store/mqq9hwvky1sl90lmdjbv1c40w3iy18hv-knip-6.55.0"
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "eab530818885601c6511bb32823d9019720ce7bd",
+    "rev": "d803e0f5caa7f617a57bf143b228aee9bd809ecb",
     "system": "x86_64-linux",
-    "version": "6.54.0"
+    "version": "6.55.0"
   },
   "lean-ctl": {
     "attr": "default",
