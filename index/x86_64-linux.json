@@ -32,17 +32,17 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1796817896,
+    "built_at": 1796874504,
     "meta": {},
     "name": "aweb",
     "outputs": {
-      "out": "/nix/store/xqr4bvq3pz233hxf4lx8sj8mrx7s10aa-aw-unstable-2026-11-29"
+      "out": "/nix/store/v1z9pk9g1gp45iaw03ib7dbiivxwm6w7-aw-unstable-2026-12-09"
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "3c0338063bbb6e7719fa3498b52523949221fe7f",
+    "rev": "3ca1b4f2cbb810ed7f8a0aed7208a3234b4fb9aa",
     "system": "x86_64-linux",
-    "version": "unstable-2026-11-29"
+    "version": "unstable-2026-12-09"
   },
   "beeper-desktop-cli": {
     "attr": "default",
@@ -405,20 +405,20 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1796818177,
+    "built_at": 1796874775,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/ac13gc6bg3q5a9pghxm25v866w76a7kp-headroom-ai-0.45.0"
+      "out": "/nix/store/v0asqh99zddd5fp1p1520d2v7k0jj4yq-headroom-ai-0.46.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "4f484108827dc6623cfe31c543578a2b749b63e4",
+    "rev": "853de29c77aa53db8a8634f6cba2151649fe4e5a",
     "system": "x86_64-linux",
-    "version": "0.45.0"
+    "version": "0.46.0"
   },
   "herdr": {
     "attr": "default",
@@ -689,19 +689,19 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1796849188,
+    "built_at": 1796912671,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
     "name": "pi-coding-agent",
     "outputs": {
-      "out": "/nix/store/vsx9rxap8y8543svqb50dl6b65ijhdsp-pi-coding-agent-1.8.0-r4"
+      "out": "/nix/store/akqg4jsjc8hfmwkia95xbb8k5xmr8m8j-pi-coding-agent-1.9.0-r4"
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "8e833158c1cc179ffc5540cabbb73a35a699f4a9",
+    "rev": "440c41ad2377695551cf9e6aad65f656ddbd828f",
     "system": "x86_64-linux",
-    "version": "1.8.0-r4"
+    "version": "1.9.0-r4"
   },
   "pi-compression-proxy": {
     "attr": "default",
