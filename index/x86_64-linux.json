@@ -371,18 +371,18 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1796944062,
+    "built_at": 1797002757,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
     },
     "name": "gemini",
     "outputs": {
-      "out": "/nix/store/49j5xf0hcmy54ypz7n7iabqfpa3xrdyw-gemini-0.73.0"
+      "out": "/nix/store/glmka06v9lcw9alnr5yqjixbwg5xv1rf-gemini-0.73.0"
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "0953669219d872a2d9c89260b0b8d01f8f3683bb",
+    "rev": "54460e7d43f92ff5b5b6c4a5c020254bb7d40fce",
     "system": "x86_64-linux",
     "version": "0.73.0"
   },
@@ -610,15 +610,15 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1796816564,
+    "built_at": 1797002710,
     "meta": {},
     "name": "officeparser",
     "outputs": {
-      "out": "/nix/store/7yc25c722fmhdpbiwpm1c6jvk552q1iw-officeparser-8.9.0-r1"
+      "out": "/nix/store/sj873z4hf2hpw45prn2yxxrfvpn7n2vh-officeparser-8.9.0-r1"
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "beb944234f6a4a42a0a67485cf02105473bd9fe8",
+    "rev": "e4b4e2ec88edfc49c43462e039653264321a6c33",
     "system": "x86_64-linux",
     "version": "8.9.0-r1"
   },
