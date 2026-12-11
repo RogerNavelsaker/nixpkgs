@@ -157,7 +157,7 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1796942863,
+    "built_at": 1797001760,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -168,7 +168,7 @@
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "13211107d6442dbfb437bf11a3a6a2743652b2bd",
+    "rev": "722f1def0f971065813bdb154dc522c6356215a1",
     "system": "x86_64-linux",
     "version": "2.1.341"
   },
@@ -439,7 +439,7 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1796871754,
+    "built_at": 1797001669,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
@@ -450,7 +450,7 @@
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "d803e0f5caa7f617a57bf143b228aee9bd809ecb",
+    "rev": "6cd0227a612827c8c41bb8d440d4844b6d53a51a",
     "system": "x86_64-linux",
     "version": "6.55.0"
   },
@@ -638,7 +638,7 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1796815479,
+    "built_at": 1797001706,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -649,7 +649,7 @@
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "1e5576941e2be8263579fcfee1271f86e32c4be6",
+    "rev": "21e382540d3ff0be93b0d7d6e241e6c830302865",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
@@ -829,17 +829,17 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1796815434,
+    "built_at": 1797001693,
     "meta": {
       "mainProgram": "terrarium"
     },
     "name": "terrarium",
     "outputs": {
-      "out": "/nix/store/2pa0sqhq3dk66mcmxvg96g7w31jvniwy-terrarium-0.1.0-r1"
+      "out": "/nix/store/p17ai9w5wg3ck9hjw728b2dwbnvkhhvs-terrarium-0.1.0-r1"
     },
     "pname": "terrarium",
     "repo": "RogerNavelsaker/nixpkg-terrarium",
-    "rev": "3428f09a879880d429d99ea381e0c48cf9af0507",
+    "rev": "ba2c1ccbc542fc870f2977488bedaf1b42ea16f7",
     "system": "x86_64-linux",
     "version": "0.1.0-r1"
   },
@@ -862,18 +862,18 @@
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1796815501,
+    "built_at": 1797001748,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
     },
     "name": "toolflow-mcp",
     "outputs": {
-      "out": "/nix/store/irvc6px0rg8k9gmcyd4nf0kp3r8nqf87-toolflow-0.4.0-r1"
+      "out": "/nix/store/k75q6gvklh76szsxfal00rlhx4y38i2b-toolflow-0.4.0-r1"
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "0509dbd550085aa900b4d850d66367ea9f021018",
+    "rev": "9b69152acb17bbc4f7c1450bcd4b7ee48ff96a8e",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
