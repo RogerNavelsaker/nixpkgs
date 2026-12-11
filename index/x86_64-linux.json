@@ -490,7 +490,7 @@
   },
   "lightcraft": {
     "attr": "default",
-    "built_at": 1796806193,
+    "built_at": 1796994054,
     "meta": {
       "description": "LightCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "lightcraft"
@@ -501,7 +501,7 @@
     },
     "pname": "lightcraft",
     "repo": "RogerNavelsaker/nixpkg-lightcraft",
-    "rev": "d7318c5d23beb5f691b7104ae91af9dbceb6ec80",
+    "rev": "02bb45926cb42285ed08e6842ad927eaf84831cb",
     "system": "x86_64-linux",
     "version": "0.22.0"
   },
@@ -812,7 +812,7 @@
   },
   "soundcraft": {
     "attr": "default",
-    "built_at": 1796807341,
+    "built_at": 1796995092,
     "meta": {
       "description": "SoundCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "soundcraft"
@@ -823,7 +823,7 @@
     },
     "pname": "soundcraft",
     "repo": "RogerNavelsaker/nixpkg-soundcraft",
-    "rev": "572bf17aca49e6ffb4981beb81a7c114b86cd7e9",
+    "rev": "6a33165d4fffb2a28fe19b0f76b4a5e3922b8cc0",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
