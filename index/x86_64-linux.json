@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1796874504,
+    "built_at": 1797004464,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,7 +40,7 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "3ca1b4f2cbb810ed7f8a0aed7208a3234b4fb9aa",
+    "rev": "0905c09c1ec696d44ec9b84107bd27177f2e8be2",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
@@ -321,7 +321,7 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1796817832,
+    "built_at": 1797004426,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
@@ -332,7 +332,7 @@
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "4ff997cc8a0ef895e5889458791224381f3ff964",
+    "rev": "8ec259fed51efa6854640bfdb99c3f7452cd7ddd",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
