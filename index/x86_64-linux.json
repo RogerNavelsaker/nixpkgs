@@ -923,7 +923,7 @@
   },
   "vectorcraft": {
     "attr": "default",
-    "built_at": 1796814114,
+    "built_at": 1797000740,
     "meta": {
       "description": "VectorCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "vectorcraft"
@@ -934,7 +934,7 @@
     },
     "pname": "vectorcraft",
     "repo": "RogerNavelsaker/nixpkg-vectorcraft",
-    "rev": "3d33fa95bd7ef781e4b570a418d951805d27b63c",
+    "rev": "ac8dc677a9e174c4e39425c475b01cefb9d9ca92",
     "system": "x86_64-linux",
     "version": "0.25.3"
   },
