@@ -722,17 +722,17 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1796815366,
+    "built_at": 1797001649,
     "meta": {
       "mainProgram": "plot"
     },
     "name": "plot",
     "outputs": {
-      "out": "/nix/store/q9d5m72w4c5h0mlhwa4mpj77w9kvgwm0-plot-0.4.1-r1"
+      "out": "/nix/store/yvnf46yd71pl9r7w5ggqf40kg8ijrvdn-plot-0.4.1-r1"
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "74ec82a04375034c9e93b14c3baff2ec158278d2",
+    "rev": "7f33a7bd564f437dc28e125f5951b5521d40eae3",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
@@ -879,17 +879,17 @@
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1796815407,
+    "built_at": 1797001647,
     "meta": {
       "mainProgram": "trellis"
     },
     "name": "trellis",
     "outputs": {
-      "out": "/nix/store/qm88m0fj9y51lv9hndkvfjdi0iavp9ck-trellis-0.3.0-r2"
+      "out": "/nix/store/sbb29qflr464sk4ql7vb64q0p0jjp57z-trellis-0.3.0-r2"
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "4d7cd8a05c64062549e5a50e72e00e4235007f5c",
+    "rev": "e5ee5040ff8e7e9df46621d8280c6894dcb97694",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
