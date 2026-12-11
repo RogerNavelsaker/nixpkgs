@@ -63,15 +63,15 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1796816833,
+    "built_at": 1797002971,
     "meta": {},
     "name": "bifrost",
     "outputs": {
-      "out": "/nix/store/21msbs1z4jljsvb0y8bdrwfqjfhs3d1r-bifrost.tar.gz"
+      "out": "/nix/store/1949w1a8zbpxr1ymp9pns6230yb7frzn-bifrost.tar.gz"
     },
     "pname": "bifrost",
     "repo": "RogerNavelsaker/nixpkg-bifrost",
-    "rev": "21f59f861b1767d797e832c26d40ec565c611da4",
+    "rev": "d9ebc2b5b446edb47e15eef993921ead5406c83c",
     "system": "x86_64-linux",
     "version": ""
   },
