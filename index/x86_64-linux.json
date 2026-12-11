@@ -507,7 +507,7 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1796815854,
+    "built_at": 1797001994,
     "meta": {},
     "name": "linehash",
     "outputs": {
@@ -515,7 +515,7 @@
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "efd4ea8bc71f69dabadc7439937fe63df0532cc4",
+    "rev": "88db0b1b14451b2f24c4e5a1fc4026a0d38c5b91",
     "system": "x86_64-linux",
     "version": "0.1.0-21c43c9"
   },
@@ -552,17 +552,17 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1796815824,
+    "built_at": 1797001996,
     "meta": {
       "mainProgram": "mulch"
     },
     "name": "mulch",
     "outputs": {
-      "out": "/nix/store/ip8rv3f2pq0lm6ygzxdda4qmz6qkjch3-mulch-0.11.0-r1"
+      "out": "/nix/store/iz8xcbd3i60clh6rhy0sapwpvsnz2i1f-mulch-0.11.0-r1"
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "e42b0308505de9ed90f2c3e6876814f99c9b66de",
+    "rev": "92c8088c2da89ef43a43f3d5fee35bc4fd109730",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
