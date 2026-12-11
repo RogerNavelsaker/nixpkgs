@@ -110,7 +110,7 @@
   },
   "cadcraft": {
     "attr": "default",
-    "built_at": 1796816977,
+    "built_at": 1797003148,
     "meta": {
       "description": "CADCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "cadcraft"
@@ -121,7 +121,7 @@
     },
     "pname": "cadcraft",
     "repo": "RogerNavelsaker/nixpkg-cadcraft",
-    "rev": "90cabd3d52b61e4c4416921a9fa196ab0e948af6",
+    "rev": "313eccd4fa542a353ffaec0c1e7afb4cf40ec3f5",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -208,15 +208,15 @@
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1796817203,
+    "built_at": 1797003461,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
-      "out": "/nix/store/hk3z62cx1m5d7czn9394wbdmfasj6cd3-crawl4ai.tar.gz"
+      "out": "/nix/store/f8sda8hik6d7wlhd10mb1xnx6sh8smcs-crawl4ai.tar.gz"
     },
     "pname": "crawl4ai",
     "repo": "RogerNavelsaker/nixpkg-crawl4ai",
-    "rev": "5774a694b4f44a38175ba729b04660dfda064630",
+    "rev": "2b96d22fa65aad757c3ff553ee089bf229e72e9b",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -338,7 +338,7 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1796817369,
+    "built_at": 1797003706,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -349,7 +349,7 @@
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "0fd42cb6acff6ed402c81e2764c6b3f18a6829aa",
+    "rev": "23790088666fe101ba5225d60d9bfa0d417ee4c3",
     "system": "x86_64-linux",
     "version": "0.21.1"
   },
@@ -388,7 +388,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1796817454,
+    "built_at": 1797003866,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -399,7 +399,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "995b43654cd4375c006a6be088925f503d4827cc",
+    "rev": "041d0f82295859f617d18ee12577b8250d6d5893",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -672,7 +672,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1796945619,
+    "built_at": 1797004144,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -683,7 +683,7 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "f5b4785e6f9ff7309019eccaadbaa74b036aa02a",
+    "rev": "4deb4a7135dd8749879a14a3021a1d0cdc65fcf2",
     "system": "x86_64-linux",
     "version": "1.4.1"
   },
@@ -752,17 +752,17 @@
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1796817806,
+    "built_at": 1797004424,
     "meta": {
       "mainProgram": "sapling"
     },
     "name": "sapling",
     "outputs": {
-      "out": "/nix/store/1ima6mxqzshg7px0na9gmgnc71ydyd5h-sapling-0.3.2-r1"
+      "out": "/nix/store/mj5rkpkq637jrgkcjxdfd9rrv2y1w7sf-sapling-0.3.2-r1"
     },
     "pname": "sapling",
     "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "b288f2b7e0ccd6bcbb376c142f99530a96887118",
+    "rev": "89526c554945b0f9ad3106835ddfa0dc8d69aeda",
     "system": "x86_64-linux",
     "version": "0.3.2-r1"
   },
@@ -956,7 +956,7 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1796873543,
+    "built_at": 1797003616,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -967,7 +967,7 @@
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "000094c02c9103b85d0da5c94fabb9fd06e02b59",
+    "rev": "23654b9ec15b1d77cef12aec4fe1c80f53fbd3ae",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
