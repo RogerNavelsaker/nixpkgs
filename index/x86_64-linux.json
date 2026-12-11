@@ -239,7 +239,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1796818600,
+    "built_at": 1797004867,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -250,7 +250,7 @@
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "869e0e806c3f2c9beb5c95b99a513e4c852d3725",
+    "rev": "65111e1ce209b9d5addbc616772097d94434f3a4",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -405,18 +405,18 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1796874775,
+    "built_at": 1797004796,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/v0asqh99zddd5fp1p1520d2v7k0jj4yq-headroom-ai-0.46.0"
+      "out": "/nix/store/8fxyfsi26zd72m6whz9c8wyhqks7vyin-headroom-ai-0.46.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "853de29c77aa53db8a8634f6cba2151649fe4e5a",
+    "rev": "d1ed0d635f56bde0534608c6c18711e570ef18fb",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
