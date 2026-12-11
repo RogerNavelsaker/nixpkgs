@@ -256,7 +256,7 @@
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1796814017,
+    "built_at": 1797000624,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
@@ -267,7 +267,7 @@
     },
     "pname": "designcraft",
     "repo": "RogerNavelsaker/nixpkg-designcraft",
-    "rev": "9cbde25f6c36d9f04843d535aa040bf669a95a69",
+    "rev": "895ace0960c5975fc6014203aa593fb86eedb169",
     "system": "x86_64-linux",
     "version": "0.22.0"
   },
