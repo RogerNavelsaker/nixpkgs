@@ -222,7 +222,7 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1796942905,
+    "built_at": 1797001815,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
@@ -233,7 +233,7 @@
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "6b4db43bb26e47046180fad4bf5265fae6ddec19",
+    "rev": "0196ea6bfa1616b27fe1bb7bb3d33ec4b0efb305",
     "system": "x86_64-linux",
     "version": "2.0.1"
   },
@@ -456,7 +456,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1796815721,
+    "built_at": 1797001882,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -467,7 +467,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "d6c00d3bae8faec829508b2cf05b1a06edbb3a2f",
+    "rev": "3a39a2eccc22039aac7686186a7d2733fbe77565",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -940,17 +940,17 @@
   },
   "warren": {
     "attr": "default",
-    "built_at": 1796815574,
+    "built_at": 1797001825,
     "meta": {
       "mainProgram": "warren"
     },
     "name": "warren",
     "outputs": {
-      "out": "/nix/store/wnb3i8ybm4wznsgkv4ap9fb1gyqbb1pr-warren-0.19.3-r7"
+      "out": "/nix/store/h0bsvr8cdk606qmyx82176pq5ixc2l40-warren-0.19.3-r7"
     },
     "pname": "warren",
     "repo": "RogerNavelsaker/nixpkg-warren",
-    "rev": "e34482d077938863a337b18543d056c0475deac5",
+    "rev": "96cf569235e4782fd98946e3a1a7b013786fef8b",
     "system": "x86_64-linux",
     "version": "0.19.3-r7"
   },
