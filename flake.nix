@@ -17,7 +17,7 @@
   };
 
   inputs = {
-    nixpkg-grist-cli.url = "github:RogerNavelsaker/nixpkg-grist-cli/ac61d5168801a5faf2424a20371e6178c6d47ab0";
+    nixpkg-grist-cli.url = "github:RogerNavelsaker/nixpkg-grist-cli/e59299246f042256526dfc2ebe2e8e7fb9040c76";
 
   };
 
