@@ -18,7 +18,7 @@ EOF
 cat >"$ROOT/bin/gh" <<'EOF'
 #!/usr/bin/env bash
 case "$1" in
-  repo) echo 'nixpkg-xberg' ;;
+  repo) echo "$SHIM_REPOS" ;;
   api) case "$2" in */compare/*) echo "${SHIM_BEHIND_BY:-1}" ;; *) echo "$SHIM_HEAD" ;; esac ;;
   *) exit 2 ;;
 esac
@@ -27,6 +27,7 @@ chmod +x "$ROOT/bin/gh"
 export PATH="$ROOT/bin:$PATH"
 export OWNER=RogerNavelsaker
 export SHIM_HEAD="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 2020-01-01T00:00:00Z"
+export SHIM_REPOS=nixpkg-xberg
 
 write_entry() {
   local rev=$1 outputs=${2:-'{"out":"/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-xberg"}'}
@@ -64,9 +65,23 @@ write_entry bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 git add .
 git commit -qm base
 BASE=$(git rev-parse HEAD)
+git branch -M main
+git update-ref refs/remotes/origin/main "$BASE"
+git switch -q -c feature
 
 expect_pass 'inherited stale entry warns but passes' env BASE_REF="$BASE"
 grep -q 'WARN: inherited stale revision for nixpkg-xberg' "$ROOT/out"
+SHIM_REPOS="nixpkg-grist-cli
+nixpkg-xberg"
+expect_pass 'inherited missing remote input warns but passes' env BASE_REF="$BASE"
+grep -q 'WARN: inherited remote repository has no meta-flake input: nixpkg-grist-cli' "$ROOT/out"
+SHIM_REPOS=nixpkg-xberg
+printf '{}\n' >"$REPO/index/x86_64-linux.json"
+expect_fail 'introduced missing remote input remains hard failure' 'remote repository has no meta-flake input: nixpkg-xberg' env BASE_REF="$BASE"
+write_entry bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+expect_pass 'zero before SHA uses verified default-branch merge-base' env BASE_REF=0000000000000000000000000000000000000000 DEFAULT_BRANCH=main
+grep -q 'resolved zero BASE_REF to verified merge-base' "$ROOT/out"
+expect_fail 'zero before SHA without verified baseline fails closed' 'cannot verify freshness fallback' env BASE_REF=0000000000000000000000000000000000000000 DEFAULT_BRANCH=missing
 
 write_entry cccccccccccccccccccccccccccccccccccccccc
 git add index/x86_64-linux.json
