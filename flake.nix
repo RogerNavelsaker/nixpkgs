@@ -17,62 +17,7 @@
   };
 
   inputs = {
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    nixpkg-grist-cli.url = "github:RogerNavelsaker/nixpkg-grist-cli/ac61d5168801a5faf2424a20371e6178c6d47ab0";
 
   };
 
@@ -124,5 +69,7 @@
         fromLegacy // fromIndex;
     in {
       nixpkgs = builtins.listToAttrs (map (s: { name = s; value = forSystem s; }) systems);
+      packages.x86_64-linux.grist-community-image = inputs.nixpkg-grist-cli.packages.x86_64-linux.image;
+      apps.x86_64-linux.grist-cli = inputs.nixpkg-grist-cli.apps.x86_64-linux.default;
     };
 }
