@@ -1,0 +1,92 @@
+#!/usr/bin/env bash
+# Offline regression tests for PR-base-aware freshness and hard store-index validation.
+set -euo pipefail
+HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+ROOT=$(mktemp -d)
+trap 'rm -rf "$ROOT"' EXIT
+REPO="$ROOT/repo"
+mkdir -p "$REPO/index" "$REPO/scripts" "$ROOT/bin"
+cp "$HERE/../scripts/check-meta-flake.sh" "$REPO/scripts/check-meta-flake.sh"
+cat >"$REPO/flake.nix" <<'EOF'
+{
+  inputs = {};
+}
+EOF
+cat >"$REPO/flake.lock" <<'EOF'
+{"nodes":{"root":{}},"root":"root","version":7}
+EOF
+cat >"$ROOT/bin/gh" <<'EOF'
+#!/usr/bin/env bash
+case "$1" in
+  repo) echo 'nixpkg-xberg' ;;
+  api) case "$2" in */compare/*) echo "${SHIM_BEHIND_BY:-1}" ;; *) echo "$SHIM_HEAD" ;; esac ;;
+  *) exit 2 ;;
+esac
+EOF
+chmod +x "$ROOT/bin/gh"
+export PATH="$ROOT/bin:$PATH"
+export OWNER=RogerNavelsaker
+export SHIM_HEAD="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa 2020-01-01T00:00:00Z"
+
+write_entry() {
+  local rev=$1 outputs=${2:-'{"out":"/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-xberg"}'}
+  jq -n --arg rev "$rev" --argjson outputs "$outputs" \
+    '{xberg:{system:"x86_64-linux",repo:"RogerNavelsaker/nixpkg-xberg",rev:$rev,outputs:$outputs}}' \
+    >"$REPO/index/x86_64-linux.json"
+}
+run_check() {
+  (cd "$REPO" && "$@" bash scripts/check-meta-flake.sh)
+}
+expect_pass() {
+  local label=$1; shift
+  if run_check "$@" >"$ROOT/out" 2>&1; then
+    echo "ok    $label"
+  else
+    echo "NOTOK $label"; cat "$ROOT/out"; exit 1
+  fi
+}
+expect_fail() {
+  local label=$1 needle=$2; shift 2
+  if run_check "$@" >"$ROOT/out" 2>&1; then
+    echo "NOTOK $label (unexpected pass)"; cat "$ROOT/out"; exit 1
+  elif ! grep -q "$needle" "$ROOT/out"; then
+    echo "NOTOK $label (missing expected diagnostic: $needle)"; cat "$ROOT/out"; exit 1
+  else
+    echo "ok    $label"
+  fi
+}
+
+cd "$REPO"
+git init -q
+git config user.name test
+git config user.email test@example.invalid
+write_entry bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+git add .
+git commit -qm base
+BASE=$(git rev-parse HEAD)
+
+expect_pass 'inherited stale entry warns but passes' env BASE_REF="$BASE"
+grep -q 'WARN: inherited stale revision for nixpkg-xberg' "$ROOT/out"
+
+write_entry cccccccccccccccccccccccccccccccccccccccc
+git add index/x86_64-linux.json
+git commit -qm introduced-stale
+expect_fail 'introduced stale revision fails PR check' 'introduced by change' env BASE_REF="$BASE"
+
+write_entry dddddddddddddddddddddddddddddddddddddddd
+git add index/x86_64-linux.json
+git commit -qm pinned-ahead
+expect_pass 'introduced pin ahead of remote HEAD passes' env BASE_REF="$BASE" SHIM_BEHIND_BY=0
+
+write_entry aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+git add index/x86_64-linux.json
+git commit -qm fresh-revision
+expect_pass 'fresh revision passes PR check' env BASE_REF="$BASE"
+
+write_entry bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+expect_fail 'strict mode rejects stale revision' 'tracked revision lags' env
+
+write_entry aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa '{}'
+expect_fail 'malformed index remains a hard failure' 'invalid store index' env CHECK_OFFLINE=1
+
+echo 'all meta-flake freshness tests passed'
