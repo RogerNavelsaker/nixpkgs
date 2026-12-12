@@ -47,3 +47,8 @@ jobs:
         with:
           commit_message: "chore: sync nixpkg-* ${{ steps.index.outputs.summary || 'store index' }}${{ steps.legacy.outputs.summary && format('; inputs {0}', steps.legacy.outputs.summary) || '' }}"
           file_pattern: flake.nix flake.lock index/*.json
+      - name: strict scheduled freshness check
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: scripts/check-meta-flake.sh
