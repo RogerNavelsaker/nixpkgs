@@ -191,20 +191,20 @@
   },
   "codex": {
     "attr": "default",
-    "built_at": 1797001255,
+    "built_at": 1797067854,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
     },
     "name": "codex",
     "outputs": {
-      "out": "/nix/store/cv725in6ch3bawikj78ndbdz0zs2m07v-codex-0.177.1"
+      "out": "/nix/store/gr1ywwc12fqp0x0ahinssiw0q0whd4zr-codex-0.177.3"
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "1462ec5d436a1af996b9cc5a8984f91af0f7e543",
+    "rev": "6d476d123d9b192859f737ff2cc7f23674a516da",
     "system": "x86_64-linux",
-    "version": "0.177.1"
+    "version": "0.177.3"
   },
   "crawl4ai": {
     "attr": "default",
