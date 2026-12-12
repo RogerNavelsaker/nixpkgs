@@ -157,20 +157,20 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1797001760,
+    "built_at": 1797068246,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/j84j9hrrhvpmy7z1i0k25qxb6qjsbxg5-claude-2.1.341"
+      "out": "/nix/store/mmmsrsr80jpks47xbbbj0f3iv9f4rdkd-claude-2.1.346"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "722f1def0f971065813bdb154dc522c6356215a1",
+    "rev": "bf0d15bdfc9c2aac8ff8fc2b1c404dc8467768a9",
     "system": "x86_64-linux",
-    "version": "2.1.341"
+    "version": "2.1.346"
   },
   "cloudflare-cli": {
     "attr": "default",
