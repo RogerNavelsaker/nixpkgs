@@ -403,6 +403,20 @@
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
+  "grist-cli": {
+    "attr": "default",
+    "built_at": 1797106209,
+    "meta": {},
+    "name": "grist-cli",
+    "outputs": {
+      "out": "/nix/store/gcqvv3apviwwliykhi67nsjbkg2zv28d-gristctl-1.7.0"
+    },
+    "pname": "gristctl",
+    "repo": "RogerNavelsaker/nixpkg-grist-cli",
+    "rev": "59a35e20a0387d153be6423f3fae22efbed75be5",
+    "system": "x86_64-linux",
+    "version": "1.7.0"
+  },
   "headroom": {
     "attr": "default",
     "built_at": 1797004796,
