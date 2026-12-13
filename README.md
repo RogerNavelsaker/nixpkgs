@@ -12,12 +12,15 @@ nix build .#nixpkgs.x86_64-linux.browser-cli
 nix build .#nixpkgs.x86_64-linux.mulch
 nix build .#nixpkgs.x86_64-linux.seeds
 nix build .#nixpkgs.x86_64-linux.terrarium
+nix build .#nixpkgs.x86_64-linux.grist-cli
+nix run .#grist-cli
+nix build .#packages.x86_64-linux.grist-community-image
 ```
 
 Consumers can select individual packages with `inputs.roger-navelsaker.nixpkgs.${system}.browser-cli`. Each package output is selected lazily; evaluating one attribute does not traverse other package outputs. There is no legacy `packageSets` compatibility alias.
 
 
-This flake aggregates Nix packages only. OCI images are published separately to GHCR and are not exposed or built here.
+This flake aggregates Nix packages and the Grist Community OCI image. Grist is supported on `x86_64-linux` only; the Community image is a separate output from the runnable CLI.
 
 Inspect the aggregate with:
 
