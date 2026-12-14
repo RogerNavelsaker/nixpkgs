@@ -782,15 +782,15 @@
   },
   "searxng": {
     "attr": "default",
-    "built_at": 1796241704,
+    "built_at": 1797257033,
     "meta": {},
     "name": "searxng",
     "outputs": {
-      "out": "/nix/store/qmbpp62xzdcxvybh3i5a7kihx0z0pdqs-searxng.tar.gz"
+      "out": "/nix/store/3s60njnrdb5fbf0jrwg6ad1h4lkjmlzs-searxng.tar.gz"
     },
     "pname": "searxng",
     "repo": "RogerNavelsaker/nixpkg-searxng",
-    "rev": "962c8fac23b375583b5769542392bc82854b51cc",
+    "rev": "983112d4d639b266057a6ce814f072b253203932",
     "system": "x86_64-linux",
     "version": ""
   },
