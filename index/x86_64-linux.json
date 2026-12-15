@@ -304,18 +304,18 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1797002546,
+    "built_at": 1797343756,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
     },
     "name": "engram",
     "outputs": {
-      "out": "/nix/store/b5qf3i7j4kl2lx6ajyvwcd6w86glyac0-engram-3.7.2"
+      "out": "/nix/store/43hx0qpyl1582lmh80xvqg0i7lqlzbai-engram-3.7.2"
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "9d0f44d36cc5034099b460da7882a6ac0b8de09b",
+    "rev": "9362fd1aee1bcd6812e9e52f21de588d074091fd",
     "system": "x86_64-linux",
     "version": "3.7.2"
   },
@@ -371,18 +371,18 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1797258706,
+    "built_at": 1797343898,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
     },
     "name": "gemini",
     "outputs": {
-      "out": "/nix/store/glmka06v9lcw9alnr5yqjixbwg5xv1rf-gemini-0.73.0"
+      "out": "/nix/store/8ybygnlai985q5hz7f8hsvdhcs1p63p4-gemini-0.73.0"
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "9302bcf8d81d7dd0d1786b1b16ef44308a606106",
+    "rev": "267e0fb1e63f531057b9a269280bcf7d2b138611",
     "system": "x86_64-linux",
     "version": "0.73.0"
   },
@@ -624,15 +624,15 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1797002710,
+    "built_at": 1797343852,
     "meta": {},
     "name": "officeparser",
     "outputs": {
-      "out": "/nix/store/sj873z4hf2hpw45prn2yxxrfvpn7n2vh-officeparser-8.9.0-r1"
+      "out": "/nix/store/gkxx16ijpx917jizjgp3yavf3jbjsza8-officeparser-8.9.0-r1"
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "e4b4e2ec88edfc49c43462e039653264321a6c33",
+    "rev": "953b7a1ed50ba08296f411af0c1a01c4e601bc96",
     "system": "x86_64-linux",
     "version": "8.9.0-r1"
   },
