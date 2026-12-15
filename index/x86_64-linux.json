@@ -157,20 +157,20 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1797068246,
+    "built_at": 1797343109,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/mmmsrsr80jpks47xbbbj0f3iv9f4rdkd-claude-2.1.346"
+      "out": "/nix/store/k3qdry9hljr9gy58mck2ivdv6kvfz7pq-claude-2.1.347"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "bf0d15bdfc9c2aac8ff8fc2b1c404dc8467768a9",
+    "rev": "ea6436a39c8871d743363db4117fa7c9a71d662f",
     "system": "x86_64-linux",
-    "version": "2.1.346"
+    "version": "2.1.347"
   },
   "cloudflare-cli": {
     "attr": "default",
@@ -222,20 +222,20 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1797001815,
+    "built_at": 1797343146,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
     },
     "name": "crawlberg",
     "outputs": {
-      "out": "/nix/store/6hn3rc1xxb3myafdb7wn0y3zhfga1rxl-crawlberg-2.0.1"
+      "out": "/nix/store/m56blswn8kc0mxnvnx8nwcdds6h4393j-crawlberg-2.1.1"
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "0196ea6bfa1616b27fe1bb7bb3d33ec4b0efb305",
+    "rev": "db530482691b9d140263f87b4042fb9a84e6f2e4",
     "system": "x86_64-linux",
-    "version": "2.0.1"
+    "version": "2.1.1"
   },
   "deckcraft": {
     "attr": "default",
@@ -453,35 +453,35 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1797197885,
+    "built_at": 1797343087,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
     },
     "name": "knip",
     "outputs": {
-      "out": "/nix/store/66baycsn5yynqns8x9wr1vfrjw58djxv-knip-6.56.0"
+      "out": "/nix/store/hcfpxkwa1bxvr3jwvv1pz0p2gn5qbrsl-knip-6.56.0"
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "129523346d8a7f7821a94a710ea5604a01bf4312",
+    "rev": "369ffc1550ed93db98c416c513c8282381f2f113",
     "system": "x86_64-linux",
     "version": "6.56.0"
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1797001882,
+    "built_at": 1797343141,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
     },
     "name": "lean-ctl",
     "outputs": {
-      "out": "/nix/store/jscphln9kdqm8hbslfjqzydk3jy37iks-lean-ctl-0.3.0"
+      "out": "/nix/store/kbm4f88pypjqfwv6h7f90g5bkbm3b4lh-lean-ctl-0.3.0"
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "3a39a2eccc22039aac7686186a7d2733fbe77565",
+    "rev": "b22877810f63faec51a2428721e82b806c645af4",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -652,18 +652,18 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1797001706,
+    "built_at": 1797343083,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
     },
     "name": "pdfcraft",
     "outputs": {
-      "out": "/nix/store/bvvkiprzl7gfdkjdy6z64nfhb1hb30i6-pdfcraft-0.23.2"
+      "out": "/nix/store/vk7g70mzn6q7yw4gpmnsqcikwlrh5ylf-pdfcraft-0.23.2"
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "21e382540d3ff0be93b0d7d6e241e6c830302865",
+    "rev": "7cba9bc9353c89f903bd4fd8147f61dc565c3b84",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
@@ -736,17 +736,17 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1797001649,
+    "built_at": 1797343057,
     "meta": {
       "mainProgram": "plot"
     },
     "name": "plot",
     "outputs": {
-      "out": "/nix/store/yvnf46yd71pl9r7w5ggqf40kg8ijrvdn-plot-0.4.1-r1"
+      "out": "/nix/store/2lbnk8r7d5m1gnji66dmhhsc87idhihc-plot-0.4.1-r1"
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "7f33a7bd564f437dc28e125f5951b5521d40eae3",
+    "rev": "e20166e601c15e977312cead93026a3cf3ec864e",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
@@ -843,17 +843,17 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1797001693,
+    "built_at": 1797343072,
     "meta": {
       "mainProgram": "terrarium"
     },
     "name": "terrarium",
     "outputs": {
-      "out": "/nix/store/p17ai9w5wg3ck9hjw728b2dwbnvkhhvs-terrarium-0.1.0-r1"
+      "out": "/nix/store/2pvn850vrrlcqmmlg4n99my77jnrchfv-terrarium-0.1.0-r1"
     },
     "pname": "terrarium",
     "repo": "RogerNavelsaker/nixpkg-terrarium",
-    "rev": "ba2c1ccbc542fc870f2977488bedaf1b42ea16f7",
+    "rev": "53072896b927504da4f5de179207578974fcc631",
     "system": "x86_64-linux",
     "version": "0.1.0-r1"
   },
@@ -876,34 +876,34 @@
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1797001748,
+    "built_at": 1797343099,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
     },
     "name": "toolflow-mcp",
     "outputs": {
-      "out": "/nix/store/k75q6gvklh76szsxfal00rlhx4y38i2b-toolflow-0.4.0-r1"
+      "out": "/nix/store/l5q1hszr7hznbv6a7vnys7z9jx7irzjg-toolflow-0.4.0-r1"
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "9b69152acb17bbc4f7c1450bcd4b7ee48ff96a8e",
+    "rev": "cc22ae927743d3f258bfd04ee6b30563529657e1",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1797001647,
+    "built_at": 1797343080,
     "meta": {
       "mainProgram": "trellis"
     },
     "name": "trellis",
     "outputs": {
-      "out": "/nix/store/sbb29qflr464sk4ql7vb64q0p0jjp57z-trellis-0.3.0-r2"
+      "out": "/nix/store/29g5zgyga9a8smgd1pp8p0lywi4y7gd2-trellis-0.3.0-r2"
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "e5ee5040ff8e7e9df46621d8280c6894dcb97694",
+    "rev": "9b9ef5544cd4a51238d1d52641fd8dc13c619202",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
@@ -954,17 +954,17 @@
   },
   "warren": {
     "attr": "default",
-    "built_at": 1797001825,
+    "built_at": 1797343151,
     "meta": {
       "mainProgram": "warren"
     },
     "name": "warren",
     "outputs": {
-      "out": "/nix/store/h0bsvr8cdk606qmyx82176pq5ixc2l40-warren-0.19.3-r7"
+      "out": "/nix/store/kgvhppdvrv7lgl63inng9ki3pk3bclx5-warren-0.19.3-r7"
     },
     "pname": "warren",
     "repo": "RogerNavelsaker/nixpkg-warren",
-    "rev": "96cf569235e4782fd98946e3a1a7b013786fef8b",
+    "rev": "3385c9f2f8542fd7d39b761d510a4323b80dedcc",
     "system": "x86_64-linux",
     "version": "0.19.3-r7"
   },
