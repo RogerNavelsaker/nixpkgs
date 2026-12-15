@@ -321,18 +321,18 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1797004426,
+    "built_at": 1797344974,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
     },
     "name": "figcraft",
     "outputs": {
-      "out": "/nix/store/z0xcbak9jb3xdv9dfnrxvv5n86gky626-figcraft-0.20.0"
+      "out": "/nix/store/daf5rvfmxhs41vp080g3da2rhwq59n82-figcraft-0.20.0"
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "8ec259fed51efa6854640bfdb99c3f7452cd7ddd",
+    "rev": "32218b369d975dd40b2851c6f97d04a4e4172d5e",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -766,17 +766,17 @@
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1797004424,
+    "built_at": 1797344978,
     "meta": {
       "mainProgram": "sapling"
     },
     "name": "sapling",
     "outputs": {
-      "out": "/nix/store/mj5rkpkq637jrgkcjxdfd9rrv2y1w7sf-sapling-0.3.2-r1"
+      "out": "/nix/store/v6ibj49g5bknpsxka3acld5lwbls3prx-sapling-0.3.2-r1"
     },
     "pname": "sapling",
     "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "89526c554945b0f9ad3106835ddfa0dc8d69aeda",
+    "rev": "35b8fa6e2b4fbab65e86b89742f1487beeaa1fdc",
     "system": "x86_64-linux",
     "version": "0.3.2-r1"
   },
