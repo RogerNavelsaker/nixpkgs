@@ -127,17 +127,17 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1797002484,
+    "built_at": 1797343631,
     "meta": {
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/a849m30jfnghr922cj7iv0kfz7abm6s8-canopy-0.2.6-r1"
+      "out": "/nix/store/m2ygysizdcyxzf6bwwk4zhdn1h8vf6n0-canopy-0.2.6-r1"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "7a26d74d2d2c19310426c9425b33dc82d1c77a11",
+    "rev": "b84c8570bc1cf9b7b2f8201968773c963d6bb90f",
     "system": "x86_64-linux",
     "version": "0.2.6-r1"
   },
@@ -355,17 +355,17 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1797002589,
+    "built_at": 1797343744,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
     "name": "flyscrape",
     "outputs": {
-      "out": "/nix/store/p3wd42bmqbf4cl7i83nkajz7ziw38894-flyscrape-0.9.0"
+      "out": "/nix/store/8dd0jn56dv0yjhvgxkmvpy6yqmybkg6q-flyscrape-0.9.0"
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "2a95b90e28d2f9eafb33a6dcf722fa417d6d3b4f",
+    "rev": "8e5469af1b614836dfd4c4a742d94ff5fbc79d17",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
@@ -796,17 +796,17 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1797002568,
+    "built_at": 1797343760,
     "meta": {
       "mainProgram": "seeds"
     },
     "name": "seeds",
     "outputs": {
-      "out": "/nix/store/kbw0n4m6sjv6n3l57s11qj1slghi06mg-seeds-0.7.0-r1"
+      "out": "/nix/store/3lvmh3rpwzpbxy8y3kkh5rqlpizjqbv9-seeds-0.7.0-r1"
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "1be461cbf3c730bd6c66d8a521501063691fd464",
+    "rev": "df4ba17f352af0ee5e7dd148c4040af91f952551",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
