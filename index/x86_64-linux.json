@@ -287,18 +287,18 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1797002062,
+    "built_at": 1797343227,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
     },
     "name": "effectcraft",
     "outputs": {
-      "out": "/nix/store/9gsbaidklp0cmfa3la5952s6p2a6mcsk-effectcraft-0.26.0"
+      "out": "/nix/store/65v22c6iv6afamna7qmh8ir5i9v0zsjk-effectcraft-0.26.0"
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "0eba43fdfa65361fcb91488dc583e1c3adc2163d",
+    "rev": "8275e6ebf5e5a6d313f9ffbe43b132f0d3d1029d",
     "system": "x86_64-linux",
     "version": "0.26.0"
   },
@@ -436,18 +436,18 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1797001272,
+    "built_at": 1797343226,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
     },
     "name": "herdr",
     "outputs": {
-      "out": "/nix/store/cpjfy19hv83qd4kn4zxqably2pmny13b-herdr-0.9.5"
+      "out": "/nix/store/n2avj5j4f31vnmidlzb7brprs17h7y5h-herdr-0.9.5"
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "b8fc1d999cb46f007f42b3a86a78a24a4fdd3b31",
+    "rev": "76514350e5cf0f0cdd7516cf04d63e39dddf8927",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
@@ -521,15 +521,15 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1797001994,
+    "built_at": 1797343214,
     "meta": {},
     "name": "linehash",
     "outputs": {
-      "out": "/nix/store/2c9xp835jsnzr7bm5zk4yzv1yg705l5k-linehash-0.1.0-21c43c9"
+      "out": "/nix/store/kyhy42a8p84imidhxx2s6bwqs8vknrin-linehash-0.1.0-21c43c9"
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "88db0b1b14451b2f24c4e5a1fc4026a0d38c5b91",
+    "rev": "7fe32bd0ab179f8d26f6b8cfc60e213e43f78a10",
     "system": "x86_64-linux",
     "version": "0.1.0-21c43c9"
   },
@@ -549,34 +549,34 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1797002087,
+    "built_at": 1797343249,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
     },
     "name": "mnemosyne",
     "outputs": {
-      "out": "/nix/store/5y90lr8hsqnjx0zhawjf4gl8ydgddhjs-mnemosyne-memory-4.0.0"
+      "out": "/nix/store/rxp7xvbz3sax3j7zc536cc7k9i71a3xl-mnemosyne-memory-4.0.0"
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "b7b0bb00023d8b29a2ecc3885d8037e10d7e2d21",
+    "rev": "4003d6aa7a2b2116c908994d6a64da89ffc86cdc",
     "system": "x86_64-linux",
     "version": "4.0.0"
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1797001996,
+    "built_at": 1797343200,
     "meta": {
       "mainProgram": "mulch"
     },
     "name": "mulch",
     "outputs": {
-      "out": "/nix/store/iz8xcbd3i60clh6rhy0sapwpvsnz2i1f-mulch-0.11.0-r1"
+      "out": "/nix/store/wmraa3fq60ida5pqf75b2m9crswbw6zh-mulch-0.11.0-r1"
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "92c8088c2da89ef43a43f3d5fee35bc4fd109730",
+    "rev": "25af6c005222cd25a522471ac72f9e4d5f0b6d27",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
