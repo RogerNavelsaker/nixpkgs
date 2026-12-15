@@ -18,7 +18,7 @@
   },
   "authelia": {
     "attr": "default",
-    "built_at": 1796241129,
+    "built_at": 1797290840,
     "meta": {},
     "name": "authelia",
     "outputs": {
@@ -26,7 +26,7 @@
     },
     "pname": "authelia",
     "repo": "RogerNavelsaker/nixpkg-authelia",
-    "rev": "43daa4e1df6992ce4c98990565f5d873d9d71cf8",
+    "rev": "2ae704a1d7abcd39b66daa70b8c99ccd030d0d7e",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -143,7 +143,7 @@
   },
   "caveman": {
     "attr": "default",
-    "built_at": 1796241636,
+    "built_at": 1797296078,
     "meta": {},
     "name": "caveman",
     "outputs": {
@@ -151,7 +151,7 @@
     },
     "pname": "caveman",
     "repo": "RogerNavelsaker/nixpkg-caveman",
-    "rev": "d39b409ee5b980e85a7e4dac8456b1ce5455ce44",
+    "rev": "78564d504bb3c1f2c4b4bdd76e2772daf3ec0d6e",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -273,15 +273,15 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1797005237,
+    "built_at": 1797261778,
     "meta": {},
     "name": "docling",
     "outputs": {
-      "out": "/nix/store/xqjnllbg1rkcvjibjzsdhk934hlll4z6-docling-serve.tar.gz"
+      "out": "/nix/store/gxygy7q7qz8h91nl08q4sklizx6b6ac8-docling-serve.tar.gz"
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "ab67861f3f1683d203c2de5e86bfb26f815a1c5d",
+    "rev": "3b659e62afa424d3f567c4aadaf090a521f6dcad",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -405,7 +405,7 @@
   },
   "grist-cli": {
     "attr": "default",
-    "built_at": 1797106209,
+    "built_at": 1797291191,
     "meta": {},
     "name": "grist-cli",
     "outputs": {
@@ -413,7 +413,7 @@
     },
     "pname": "gristctl",
     "repo": "RogerNavelsaker/nixpkg-grist-cli",
-    "rev": "59a35e20a0387d153be6423f3fae22efbed75be5",
+    "rev": "fa687a495e29f2212c80ed2272ab48b0750b976c",
     "system": "x86_64-linux",
     "version": "1.7.0"
   },
@@ -719,18 +719,18 @@
   },
   "pi-compression-proxy": {
     "attr": "default",
-    "built_at": 1796241612,
+    "built_at": 1797288356,
     "meta": {
       "description": "Pi client router for existing Headroom and Caveman proxies",
       "mainProgram": "pi-compression-proxy"
     },
     "name": "pi-compression-proxy",
     "outputs": {
-      "out": "/nix/store/54mjk3064ijvn9lzqnzprgj9s8mf62ns-pi-compression-proxy-0.1.0"
+      "out": "/nix/store/fbxlfqr8xhnfa4p41w90sa8fnbc2qj2h-pi-compression-proxy-0.1.0"
     },
     "pname": "pi-compression-proxy",
     "repo": "RogerNavelsaker/nixpkg-pi-compression-proxy",
-    "rev": "f95292d62bb18d1b8e366bb7b81a714f4e9fe1d7",
+    "rev": "79a5574f0aa57c1d4e8cde3e1d46b8f2228b9675",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -752,7 +752,7 @@
   },
   "postgresql": {
     "attr": "default",
-    "built_at": 1796241624,
+    "built_at": 1797285636,
     "meta": {},
     "name": "postgresql",
     "outputs": {
@@ -760,7 +760,7 @@
     },
     "pname": "postgresql",
     "repo": "RogerNavelsaker/nixpkg-postgresql",
-    "rev": "e9047300c17991d34dc6abe3a47b7b3899831768",
+    "rev": "e98acabd3ef645f8c700261adbca0f278a11ec4d",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -812,7 +812,7 @@
   },
   "smallstep-ca": {
     "attr": "default",
-    "built_at": 1796241125,
+    "built_at": 1797285439,
     "meta": {},
     "name": "smallstep-ca",
     "outputs": {
@@ -820,7 +820,7 @@
     },
     "pname": "smallstep-ca",
     "repo": "RogerNavelsaker/nixpkg-smallstep-ca",
-    "rev": "7179820554e39108a8863fb474ee96ea87dbdfde",
+    "rev": "35429d8ad6c4389b7215f607f2e80ad3e1bdc86d",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -909,7 +909,7 @@
   },
   "valkey": {
     "attr": "default",
-    "built_at": 1796241619,
+    "built_at": 1797286905,
     "meta": {},
     "name": "valkey",
     "outputs": {
@@ -917,38 +917,38 @@
     },
     "pname": "valkey",
     "repo": "RogerNavelsaker/nixpkg-valkey",
-    "rev": "5b2c720fd2fbd4f892690d980cd4a26c2d42ea54",
+    "rev": "fee376ed81b751d83822401ca90028e9cd269fb5",
     "system": "x86_64-linux",
     "version": ""
   },
   "vaultwarden": {
     "attr": "default",
-    "built_at": 1796241612,
+    "built_at": 1797290988,
     "meta": {},
     "name": "vaultwarden",
     "outputs": {
-      "out": "/nix/store/wjzcpfck2pn3wvv9chpyn83y7klxz68g-vaultwarden.tar.gz"
+      "out": "/nix/store/pakkpzv7vzcjsswqqi2vjpzml8h3wz9k-vaultwarden.tar.gz"
     },
     "pname": "vaultwarden",
     "repo": "RogerNavelsaker/nixpkg-vaultwarden",
-    "rev": "cf325bdc55d5960c14e186af6a02f64c9da8b273",
+    "rev": "da1d3249841b4e7a2344c68dcc458253765245f9",
     "system": "x86_64-linux",
     "version": ""
   },
   "vectorcraft": {
     "attr": "default",
-    "built_at": 1797000740,
+    "built_at": 1797342730,
     "meta": {
       "description": "VectorCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "vectorcraft"
     },
     "name": "vectorcraft",
     "outputs": {
-      "out": "/nix/store/arl86h7xcvlfrqkv8w4sql7kqjl61jfb-vectorcraft-0.25.3"
+      "out": "/nix/store/255731yc8r8ani4zqkr6361w3qz8rk0j-vectorcraft-0.25.3"
     },
     "pname": "vectorcraft",
     "repo": "RogerNavelsaker/nixpkg-vectorcraft",
-    "rev": "ac8dc677a9e174c4e39425c475b01cefb9d9ca92",
+    "rev": "3365b5485bf2d21e95c9423ac1112a0dd25205d4",
     "system": "x86_64-linux",
     "version": "0.25.3"
   },
