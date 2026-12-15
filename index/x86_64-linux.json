@@ -208,15 +208,15 @@
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1797003461,
+    "built_at": 1797344447,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
-      "out": "/nix/store/f8sda8hik6d7wlhd10mb1xnx6sh8smcs-crawl4ai.tar.gz"
+      "out": "/nix/store/jjyddfxijhhdw359nw43x41h0zni6vb4-crawl4ai.tar.gz"
     },
     "pname": "crawl4ai",
     "repo": "RogerNavelsaker/nixpkg-crawl4ai",
-    "rev": "2b96d22fa65aad757c3ff553ee089bf229e72e9b",
+    "rev": "5ac8c3223475dd14993d55a0581180155d883dc7",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -338,18 +338,18 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1797003706,
+    "built_at": 1797344550,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
     },
     "name": "filmcraft",
     "outputs": {
-      "out": "/nix/store/b926kzy23qwphknbgz6phijiabyrbcjq-filmcraft-0.21.1"
+      "out": "/nix/store/0371m11l3drs7kbqfzvn2c8qz4qjryl8-filmcraft-0.21.1"
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "23790088666fe101ba5225d60d9bfa0d417ee4c3",
+    "rev": "805acea328b579d628b0a5b02eaa5a2f2b1620eb",
     "system": "x86_64-linux",
     "version": "0.21.1"
   },
@@ -970,18 +970,18 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1797003616,
+    "built_at": 1797344490,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
     },
     "name": "wordcraft",
     "outputs": {
-      "out": "/nix/store/zvj06lsp7l46pj6n04mhjycq0wp9qs3d-wordcraft-0.21.0"
+      "out": "/nix/store/x05a3iciydl0f0qzb8f7d7n7vayh75vl-wordcraft-0.21.0"
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "23654b9ec15b1d77cef12aec4fe1c80f53fbd3ae",
+    "rev": "ec4c64251e356e84533565ee212991f1da4689f0",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
