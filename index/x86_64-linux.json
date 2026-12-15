@@ -256,18 +256,18 @@
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1797000624,
+    "built_at": 1797342718,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
     },
     "name": "designcraft",
     "outputs": {
-      "out": "/nix/store/l3h30q935j3cglh73ln4fdchz3jfl21a-designcraft-0.22.0"
+      "out": "/nix/store/7jqqcnz5lv12jxjkxyqyb2hmc3gib0az-designcraft-0.22.0"
     },
     "pname": "designcraft",
     "repo": "RogerNavelsaker/nixpkg-designcraft",
-    "rev": "895ace0960c5975fc6014203aa593fb86eedb169",
+    "rev": "d7c70a0404851ecd4a1bf7cbced82889f86e5dc8",
     "system": "x86_64-linux",
     "version": "0.22.0"
   },
@@ -582,15 +582,15 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1797000923,
+    "built_at": 1797342790,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
-      "out": "/nix/store/hsn2fy19xpr83c1mp8jm9mpdi7c662l5-nebula-commander-backend.tar.gz"
+      "out": "/nix/store/69nxl9pkm2jbi7yin1mxzw12qsqichm7-nebula-commander-backend.tar.gz"
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "17c39eb8cc5b7c5ca10cf372f98e5f0a04a2d580",
+    "rev": "f784d173cc4bfe1508f6cb78bf2fce785d446f7e",
     "system": "x86_64-linux",
     "version": ""
   },
