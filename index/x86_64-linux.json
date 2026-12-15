@@ -77,18 +77,18 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1797001265,
+    "built_at": 1797342878,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
     },
     "name": "browser-cli",
     "outputs": {
-      "out": "/nix/store/v0ah8b4jf998rsmi97ym1y41vlhwbkwf-browser-cli-with-extension-0.4.0"
+      "out": "/nix/store/19jfb5qflhfy5d0a1w0i3wzn3wm8sldm-browser-cli-with-extension-0.4.0"
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "0fed333683e32861b95fb603461f72ec10103c6c",
+    "rev": "022dfb963f5bf75d3eda0a49c3e5b3cf101ef920",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -174,35 +174,35 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1797001257,
+    "built_at": 1797342886,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
     },
     "name": "cloudflare-cli",
     "outputs": {
-      "out": "/nix/store/ss4ghvq9sy89pbdbwsr2gix4hfv4xrlw-cf-1.1.0"
+      "out": "/nix/store/h7a8la2lai20p34c6qzma0l689pyrn91-cf-1.1.0"
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "8eceff20dbc710dd206edaf0f08d715bb69ad073",
+    "rev": "9a275e1aead2ecb022f764e3e051545d6b56b131",
     "system": "x86_64-linux",
     "version": "1.1.0"
   },
   "codex": {
     "attr": "default",
-    "built_at": 1797135752,
+    "built_at": 1797342851,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
     },
     "name": "codex",
     "outputs": {
-      "out": "/nix/store/bvxfsv7cfhja3rb42pm2lnpkg1hnmmxc-codex-0.177.4"
+      "out": "/nix/store/am4b092vmsg2rxjpzriv2hzhk7ykn34z-codex-0.177.4"
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "387c99b8ebf670a76e6f9fc7c0b67a7baf464610",
+    "rev": "2eb9170d767e17c42781770237b8bdca91808fae",
     "system": "x86_64-linux",
     "version": "0.177.4"
   },
@@ -859,18 +859,18 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1797001320,
+    "built_at": 1797342971,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
     },
     "name": "tinacms-cli",
     "outputs": {
-      "out": "/nix/store/kzprak5kdzrbf7hymb2da6g5g2y8q405-tinacms-cli-4.0.5"
+      "out": "/nix/store/dqdl62lh6wl4xk63p14ins2cn9g7lxc1-tinacms-cli-4.0.5"
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "c14dd0ed118050dac9fa06e00de0f4289cb01ef9",
+    "rev": "de8723af6bcfef0e3d68a73e83b51884de34d02a",
     "system": "x86_64-linux",
     "version": "4.0.5"
   },
