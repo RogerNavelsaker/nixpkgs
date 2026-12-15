@@ -32,15 +32,15 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1797004464,
+    "built_at": 1797345076,
     "meta": {},
     "name": "aweb",
     "outputs": {
-      "out": "/nix/store/v1z9pk9g1gp45iaw03ib7dbiivxwm6w7-aw-unstable-2026-12-09"
+      "out": "/nix/store/fzhv9q26m8bb6bphkcj4518frjrsvpcp-aw-unstable-2026-12-09"
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "0905c09c1ec696d44ec9b84107bd27177f2e8be2",
+    "rev": "fdfb9302bc5d6122c5b6abcbdfb05a21be2acd74",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
@@ -239,18 +239,18 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1797004867,
+    "built_at": 1797345217,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
     },
     "name": "deckcraft",
     "outputs": {
-      "out": "/nix/store/mwxd6gp66shwgfxq9ixhlchkw12s7cb2-deckcraft-0.20.0"
+      "out": "/nix/store/a39wrnmal2y3jxpzy4m6ih6bl0pwhmdy-deckcraft-0.20.0"
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "65111e1ce209b9d5addbc616772097d94434f3a4",
+    "rev": "9128b1c5fea51e5317e91eba413b22f1774acc3c",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -273,15 +273,15 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1797261778,
+    "built_at": 1797345631,
     "meta": {},
     "name": "docling",
     "outputs": {
-      "out": "/nix/store/gxygy7q7qz8h91nl08q4sklizx6b6ac8-docling-serve.tar.gz"
+      "out": "/nix/store/rfy4g6wp8f8hjsj56x1x8nds8ys2h0pq-docling-serve.tar.gz"
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "3b659e62afa424d3f567c4aadaf090a521f6dcad",
+    "rev": "731eb42d71ccbde67ab685a9a16aaf7e306d64a9",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -405,32 +405,35 @@
   },
   "grist-cli": {
     "attr": "default",
-    "built_at": 1797291191,
-    "meta": {},
+    "built_at": 1797372863,
+    "meta": {
+      "description": "Rust CLI for Grist REST APIs with OAuth and API-key profiles",
+      "mainProgram": "grist"
+    },
     "name": "grist-cli",
     "outputs": {
-      "out": "/nix/store/gcqvv3apviwwliykhi67nsjbkg2zv28d-gristctl-1.7.0"
+      "out": "/nix/store/rk1day5lnm36d4bqcw01g4h4ifpizrcx-grist-cli-0.1.0"
     },
-    "pname": "gristctl",
+    "pname": "grist-cli",
     "repo": "RogerNavelsaker/nixpkg-grist-cli",
-    "rev": "fa687a495e29f2212c80ed2272ab48b0750b976c",
+    "rev": "7dfe8fa7b46fee0a234649d11c60d7b66484481c",
     "system": "x86_64-linux",
-    "version": "1.7.0"
+    "version": "0.1.0"
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1797004796,
+    "built_at": 1797345409,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/8fxyfsi26zd72m6whz9c8wyhqks7vyin-headroom-ai-0.46.0"
+      "out": "/nix/store/q3i3xsf2nf43gmqp727d5rnfggq8hbvf-headroom-ai-0.46.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "d1ed0d635f56bde0534608c6c18711e570ef18fb",
+    "rev": "161002451009c993447f1402a155aa7ce3ba1eee",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
@@ -487,20 +490,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1797200182,
+    "built_at": 1797346071,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/w4411s6y8pxff2m97gqgdh756yy4kn7w-lean-ctx-3.12.19"
+      "out": "/nix/store/id1barl9ynwi44mbz11xsdb5gzy25cfz-lean-ctx-3.12.20"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "dfa91ac7cbf7fd77573c26a32b44b4929dfcdfe9",
+    "rev": "4b18a7a2b4fb6102cdc3d9b71da0730a5baa5311",
     "system": "x86_64-linux",
-    "version": "3.12.19"
+    "version": "3.12.20"
   },
   "lightcraft": {
     "attr": "default",
