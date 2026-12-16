@@ -422,7 +422,7 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1797345409,
+    "built_at": 1797456336,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
@@ -433,7 +433,7 @@
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "161002451009c993447f1402a155aa7ce3ba1eee",
+    "rev": "13e78f4ca15534ac3960f5010ae61c0cb150d5b7",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
@@ -689,7 +689,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1797344837,
+    "built_at": 1797456284,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -700,7 +700,7 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "3d314013bb4ce2209f042296a8ce07239364c2da",
+    "rev": "c8ba11a59942abd40e2a97e61a8f40dcc5ff74d6",
     "system": "x86_64-linux",
     "version": "1.4.9"
   },
