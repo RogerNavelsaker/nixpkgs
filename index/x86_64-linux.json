@@ -77,7 +77,7 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1797342878,
+    "built_at": 1797409904,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
@@ -88,7 +88,7 @@
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "022dfb963f5bf75d3eda0a49c3e5b3cf101ef920",
+    "rev": "da634cc9d79b87e19eca125cf91503f2eb25065a",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -191,20 +191,20 @@
   },
   "codex": {
     "attr": "default",
-    "built_at": 1797342851,
+    "built_at": 1797409878,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
     },
     "name": "codex",
     "outputs": {
-      "out": "/nix/store/am4b092vmsg2rxjpzriv2hzhk7ykn34z-codex-0.177.4"
+      "out": "/nix/store/p98iw54mx7p8f8vi19bvdwr5zgsgahzx-codex-0.178.0"
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "2eb9170d767e17c42781770237b8bdca91808fae",
+    "rev": "edcc2fcffdea46b7bb3e8e433af94d46f5185b97",
     "system": "x86_64-linux",
-    "version": "0.177.4"
+    "version": "0.178.0"
   },
   "crawl4ai": {
     "attr": "default",
