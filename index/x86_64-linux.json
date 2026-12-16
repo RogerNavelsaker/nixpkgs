@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1797410729,
+    "built_at": 1797455789,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,7 +382,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "bb4a6e5c7b4542310863b0f0526495340f43aa9a",
+    "rev": "4685a81a77f539f3bb1372f51be9ed94d2231999",
     "system": "x86_64-linux",
     "version": "0.74.0"
   },
@@ -672,7 +672,7 @@
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1797343988,
+    "built_at": 1797455817,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
@@ -683,7 +683,7 @@
     },
     "pname": "photocraft",
     "repo": "RogerNavelsaker/nixpkg-photocraft",
-    "rev": "ec57a7964c019d83a46c633589b11c9443504f15",
+    "rev": "64a5b065c223dbbeb458036f50714e76d5f52c9b",
     "system": "x86_64-linux",
     "version": "0.24.6"
   },
