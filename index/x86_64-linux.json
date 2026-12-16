@@ -287,7 +287,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1797343227,
+    "built_at": 1797455318,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -298,7 +298,7 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "8275e6ebf5e5a6d313f9ffbe43b132f0d3d1029d",
+    "rev": "316143a2f0508720cc61344a082dbf279cf4250c",
     "system": "x86_64-linux",
     "version": "0.26.0"
   },
@@ -473,7 +473,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1797343141,
+    "built_at": 1797455223,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -484,7 +484,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "b22877810f63faec51a2428721e82b806c645af4",
+    "rev": "70755a3c691dbb179781a19874933e9b1fe9108d",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -524,7 +524,7 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1797343214,
+    "built_at": 1797455294,
     "meta": {},
     "name": "linehash",
     "outputs": {
@@ -532,7 +532,7 @@
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "7fe32bd0ab179f8d26f6b8cfc60e213e43f78a10",
+    "rev": "637c37c996173e3c2d09d1963fa595e22096ac5d",
     "system": "x86_64-linux",
     "version": "0.1.0-21c43c9"
   },
@@ -552,7 +552,7 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1797343249,
+    "built_at": 1797455316,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
@@ -563,13 +563,13 @@
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "4003d6aa7a2b2116c908994d6a64da89ffc86cdc",
+    "rev": "31cf6576d50da993dbc239704fdf6c7e0279d0e1",
     "system": "x86_64-linux",
     "version": "4.0.0"
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1797343200,
+    "built_at": 1797455268,
     "meta": {
       "mainProgram": "mulch"
     },
@@ -579,7 +579,7 @@
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "25af6c005222cd25a522471ac72f9e4d5f0b6d27",
+    "rev": "022d44a739a573890eb8041da5aa2c6a2a72fe04",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
@@ -971,7 +971,7 @@
   },
   "warren": {
     "attr": "default",
-    "built_at": 1797343151,
+    "built_at": 1797455280,
     "meta": {
       "mainProgram": "warren"
     },
@@ -981,7 +981,7 @@
     },
     "pname": "warren",
     "repo": "RogerNavelsaker/nixpkg-warren",
-    "rev": "3385c9f2f8542fd7d39b761d510a4323b80dedcc",
+    "rev": "eae4860a01314c820a326f54f7ed09906b44ada9",
     "system": "x86_64-linux",
     "version": "0.19.3-r7"
   },
