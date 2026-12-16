@@ -371,20 +371,20 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1797343898,
+    "built_at": 1797410729,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
     },
     "name": "gemini",
     "outputs": {
-      "out": "/nix/store/8ybygnlai985q5hz7f8hsvdhcs1p63p4-gemini-0.73.0"
+      "out": "/nix/store/sz4bwmdnrqkgb19n6pzqh5pb89v51c73-gemini-0.74.0"
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "267e0fb1e63f531057b9a269280bcf7d2b138611",
+    "rev": "bb4a6e5c7b4542310863b0f0526495340f43aa9a",
     "system": "x86_64-linux",
-    "version": "0.73.0"
+    "version": "0.74.0"
   },
   "gridcraft": {
     "attr": "default",
