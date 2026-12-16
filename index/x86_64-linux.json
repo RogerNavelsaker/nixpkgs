@@ -256,7 +256,7 @@
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1797342718,
+    "built_at": 1797454775,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
@@ -267,7 +267,7 @@
     },
     "pname": "designcraft",
     "repo": "RogerNavelsaker/nixpkg-designcraft",
-    "rev": "d7c70a0404851ecd4a1bf7cbced82889f86e5dc8",
+    "rev": "2c398f0d9a3a27ddf102e42fb5bb72bac8ab51fa",
     "system": "x86_64-linux",
     "version": "0.22.0"
   },
@@ -439,7 +439,7 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1797343226,
+    "built_at": 1797454911,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
@@ -450,7 +450,7 @@
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "76514350e5cf0f0cdd7516cf04d63e39dddf8927",
+    "rev": "3fb23d64f5da981eb229907f23d6c8d0c3141648",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
@@ -585,7 +585,7 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1797342790,
+    "built_at": 1797454817,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
@@ -593,7 +593,7 @@
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "f784d173cc4bfe1508f6cb78bf2fce785d446f7e",
+    "rev": "6a12560380e8e903baf83fe75432608080ba8199",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -954,20 +954,20 @@
   },
   "vectorcraft": {
     "attr": "default",
-    "built_at": 1797342730,
+    "built_at": 1797454808,
     "meta": {
       "description": "VectorCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "vectorcraft"
     },
     "name": "vectorcraft",
     "outputs": {
-      "out": "/nix/store/255731yc8r8ani4zqkr6361w3qz8rk0j-vectorcraft-0.25.3"
+      "out": "/nix/store/v8aghb7h0ds7lnrjv2vrg1w1ckhjf6fx-vectorcraft-0.26.0"
     },
     "pname": "vectorcraft",
     "repo": "RogerNavelsaker/nixpkg-vectorcraft",
-    "rev": "3365b5485bf2d21e95c9423ac1112a0dd25205d4",
+    "rev": "8132e790cfa78dd204e9f4149e334fc799b6197a",
     "system": "x86_64-linux",
-    "version": "0.25.3"
+    "version": "0.26.0"
   },
   "warren": {
     "attr": "default",
