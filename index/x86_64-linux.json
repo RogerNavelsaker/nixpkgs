@@ -338,7 +338,7 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1797344550,
+    "built_at": 1797456156,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -349,7 +349,7 @@
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "805acea328b579d628b0a5b02eaa5a2f2b1620eb",
+    "rev": "14f25c1b3021ec2bf3f5327a6bdf6d2e02b515fd",
     "system": "x86_64-linux",
     "version": "0.21.1"
   },
@@ -388,7 +388,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1797344689,
+    "built_at": 1797456200,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -399,7 +399,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "83fc4b29b41edd3b44da14aefb12bec95e1f20e5",
+    "rev": "17556cd4fa60e107f313b11c352ea93abdb33ae8",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -987,7 +987,7 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1797344490,
+    "built_at": 1797456094,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -998,7 +998,7 @@
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "ec4c64251e356e84533565ee212991f1da4689f0",
+    "rev": "81bb06c652bb1c0297eca37b05bc97a5635830be",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
