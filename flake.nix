@@ -19,6 +19,8 @@
   inputs = {
     nixpkg-grist-cli.url = "github:RogerNavelsaker/nixpkg-grist-cli/e59299246f042256526dfc2ebe2e8e7fb9040c76";
 
+    nixpkg-hevy-cli.url = "github:RogerNavelsaker/nixpkg-hevy-cli/bc48f7fc9bdaf04fe47aca3a943ab1c551e0c9ec";
+    nixpkg-strava-cli.url = "github:RogerNavelsaker/nixpkg-strava-cli/3a76c28a1d3916464b534558d0233036f369cc94";
   };
 
 
