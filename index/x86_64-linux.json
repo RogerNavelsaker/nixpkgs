@@ -829,18 +829,18 @@
   },
   "soundcraft": {
     "attr": "default",
-    "built_at": 1796995092,
+    "built_at": 1797399058,
     "meta": {
       "description": "SoundCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "soundcraft"
     },
     "name": "soundcraft",
     "outputs": {
-      "out": "/nix/store/9na650z6n9kl7gb12zzp5asdsp1hbp1m-soundcraft-0.21.0"
+      "out": "/nix/store/fkvpxrgjzxky36cw08sl84wpxxjm2k8z-soundcraft-0.21.0"
     },
     "pname": "soundcraft",
     "repo": "RogerNavelsaker/nixpkg-soundcraft",
-    "rev": "6a33165d4fffb2a28fe19b0f76b4a5e3922b8cc0",
+    "rev": "2d76d1ccf98bdf6e330a60cf65c43e8d4881b060",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
