@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1797345076,
+    "built_at": 1797456429,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,7 +40,7 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "fdfb9302bc5d6122c5b6abcbdfb05a21be2acd74",
+    "rev": "4e02b70c5f3cf30476b2fb54b8b81e4aac653489",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
@@ -321,20 +321,20 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1797344974,
+    "built_at": 1797456449,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
     },
     "name": "figcraft",
     "outputs": {
-      "out": "/nix/store/daf5rvfmxhs41vp080g3da2rhwq59n82-figcraft-0.20.0"
+      "out": "/nix/store/fyhnnk5axdvby4qs7ffxgfh71w9cajb9-figcraft-0.21.0"
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "32218b369d975dd40b2851c6f97d04a4e4172d5e",
+    "rev": "9f520c5f7edd5556258dcddd21f07f0ba05a3f1d",
     "system": "x86_64-linux",
-    "version": "0.20.0"
+    "version": "0.21.0"
   },
   "filmcraft": {
     "attr": "default",
@@ -490,20 +490,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1797346071,
+    "built_at": 1797456453,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/id1barl9ynwi44mbz11xsdb5gzy25cfz-lean-ctx-3.12.20"
+      "out": "/nix/store/vmmgycd67kgy8iyfa2khzwdsmnpljjcb-lean-ctx-3.12.21"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "4b18a7a2b4fb6102cdc3d9b71da0730a5baa5311",
+    "rev": "f37de81c1acf9d6d88acd844867834570071778e",
     "system": "x86_64-linux",
-    "version": "3.12.20"
+    "version": "3.12.21"
   },
   "lightcraft": {
     "attr": "default",
@@ -769,7 +769,7 @@
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1797344978,
+    "built_at": 1797456414,
     "meta": {
       "mainProgram": "sapling"
     },
@@ -779,7 +779,7 @@
     },
     "pname": "sapling",
     "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "35b8fa6e2b4fbab65e86b89742f1487beeaa1fdc",
+    "rev": "5502c9ed87dee6bbedb9496dff9af607ceeb63f8",
     "system": "x86_64-linux",
     "version": "0.3.2-r1"
   },
