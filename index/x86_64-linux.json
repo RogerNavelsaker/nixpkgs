@@ -63,7 +63,7 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1797455723,
+    "built_at": 1797545822,
     "meta": {},
     "name": "bifrost",
     "outputs": {
@@ -71,7 +71,7 @@
     },
     "pname": "bifrost",
     "repo": "RogerNavelsaker/nixpkg-bifrost",
-    "rev": "4301bb3b180ac0c516497b4a32040a9079bfc5b7",
+    "rev": "adf38564f0935c124313a9564daf9ec8dfb7e8da",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -371,20 +371,20 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1797487727,
+    "built_at": 1797545885,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
     },
     "name": "gemini",
     "outputs": {
-      "out": "/nix/store/sz4bwmdnrqkgb19n6pzqh5pb89v51c73-gemini-0.74.0"
+      "out": "/nix/store/yj4crxkj3rq9wzhv534rj8lka4gcpncz-gemini-0.74.1"
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "c8e13954c0174830bac212086456bb2c28b9308f",
+    "rev": "150d7ff252a46596451db1d38ee4a7916b72fd10",
     "system": "x86_64-linux",
-    "version": "0.74.0"
+    "version": "0.74.1"
   },
   "gridcraft": {
     "attr": "default",
@@ -686,7 +686,7 @@
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1797455817,
+    "built_at": 1797545859,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
@@ -697,7 +697,7 @@
     },
     "pname": "photocraft",
     "repo": "RogerNavelsaker/nixpkg-photocraft",
-    "rev": "64a5b065c223dbbeb458036f50714e76d5f52c9b",
+    "rev": "5485da4d1b37e907a076af2c334c961d3ee7c17b",
     "system": "x86_64-linux",
     "version": "0.24.6"
   },
