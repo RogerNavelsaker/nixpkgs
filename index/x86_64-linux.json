@@ -338,7 +338,7 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1797456156,
+    "built_at": 1797546377,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -349,7 +349,7 @@
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "14f25c1b3021ec2bf3f5327a6bdf6d2e02b515fd",
+    "rev": "5302ea3c7c6cdb4c4a4b22f142fce6c5b3752083",
     "system": "x86_64-linux",
     "version": "0.21.1"
   },
@@ -388,7 +388,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1797456200,
+    "built_at": 1797546464,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -399,7 +399,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "17556cd4fa60e107f313b11c352ea93abdb33ae8",
+    "rev": "9b0740659289f6348ecc6b1e6c6e5a459cc89e14",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
