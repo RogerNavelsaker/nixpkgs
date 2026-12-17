@@ -273,7 +273,7 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1797345631,
+    "built_at": 1797456829,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -281,7 +281,7 @@
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "731eb42d71ccbde67ab685a9a16aaf7e306d64a9",
+    "rev": "6879d74513454ed5333b68fa1be3a7b6fe3c7b8b",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -547,6 +547,20 @@
     "pname": "litellm",
     "repo": "RogerNavelsaker/nixpkg-litellm",
     "rev": "80724ac1d1805bbdf95492ba3305ab7cf2d9ba31",
+    "system": "x86_64-linux",
+    "version": ""
+  },
+  "lldap": {
+    "attr": "default",
+    "built_at": 1797457210,
+    "meta": {},
+    "name": "lldap",
+    "outputs": {
+      "out": "/nix/store/gfafm25crwvr1w3ygi4x5929dkjgvfm5-lldap.tar.gz"
+    },
+    "pname": "lldap",
+    "repo": "RogerNavelsaker/nixpkg-lldap",
+    "rev": "df190c202f97458948ac0826fceec1c4766d4ef1",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -876,20 +890,20 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1797455001,
+    "built_at": 1797486723,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
     },
     "name": "tinacms-cli",
     "outputs": {
-      "out": "/nix/store/dqdl62lh6wl4xk63p14ins2cn9g7lxc1-tinacms-cli-4.0.5"
+      "out": "/nix/store/v1da50901d3rhcs6h9mp49qc1h96laqw-tinacms-cli-4.0.7"
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "45d8161c9aec63b48d78e4b16b61fcef2af8325b",
+    "rev": "f516574797f1cdc9a6af72e2472455722181a5c0",
     "system": "x86_64-linux",
-    "version": "4.0.5"
+    "version": "4.0.7"
   },
   "toolflow-mcp": {
     "attr": "default",
