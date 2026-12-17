@@ -46,7 +46,7 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1797455562,
+    "built_at": 1797545664,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
@@ -57,7 +57,7 @@
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "5623f50ac69a0cd29859dee84240ae4ac401b38d",
+    "rev": "5067fba4ff38bdacf276e2ec00b04bab7fc9d652",
     "system": "x86_64-linux",
     "version": "0.6.6"
   },
@@ -127,7 +127,7 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1797455586,
+    "built_at": 1797545678,
     "meta": {
       "mainProgram": "canopy"
     },
@@ -137,7 +137,7 @@
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "78b8fe3cdef27f6207f1aa9cd8bcff5c3229456e",
+    "rev": "74f380cb2e04683653e51af25cf08c5d9881b297",
     "system": "x86_64-linux",
     "version": "0.2.6-r1"
   },
@@ -304,7 +304,7 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1797487549,
+    "built_at": 1797545702,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
@@ -315,7 +315,7 @@
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "a1dbe1d22a60022be9a08fc47cd3033b3fadefff",
+    "rev": "64bbdadc4c9a0b83a46e554bb1a7ad6ec87f5241",
     "system": "x86_64-linux",
     "version": "3.8.0"
   },
@@ -355,7 +355,7 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1797455644,
+    "built_at": 1797545732,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
@@ -365,7 +365,7 @@
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "8672fee36812a6f570a1a532d59762cee6d827fa",
+    "rev": "17e75c9cfe54b24d5ed8b27b06f405b51dab26b3",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
@@ -641,7 +641,7 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1797487724,
+    "built_at": 1797545774,
     "meta": {},
     "name": "officeparser",
     "outputs": {
@@ -649,7 +649,7 @@
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "fca6277a659e35873054cdc658e2364a1c49bf51",
+    "rev": "7f3d63b182638cb94a10f518e70015a122efaedf",
     "system": "x86_64-linux",
     "version": "8.9.1-r1"
   },
@@ -813,7 +813,7 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1797455632,
+    "built_at": 1797545725,
     "meta": {
       "mainProgram": "seeds"
     },
@@ -823,7 +823,7 @@
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "9a80c3fc777f82b54301f6f7be6efc29f2b22efc",
+    "rev": "efcc201730e32017563317e3298650aefd5b008b",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
