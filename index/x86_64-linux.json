@@ -208,15 +208,15 @@
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1797456035,
+    "built_at": 1797546340,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
-      "out": "/nix/store/jjyddfxijhhdw359nw43x41h0zni6vb4-crawl4ai.tar.gz"
+      "out": "/nix/store/951ld0czqghh2dvzipfsjfn9q2iwg8mn-crawl4ai.tar.gz"
     },
     "pname": "crawl4ai",
     "repo": "RogerNavelsaker/nixpkg-crawl4ai",
-    "rev": "9285ed215aafe90e13b9569f2a7bb63f0a09a8e7",
+    "rev": "1f37d346361927eb3f41b58366fccd488e51d67a",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -1001,7 +1001,7 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1797456094,
+    "built_at": 1797546312,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -1012,7 +1012,7 @@
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "81bb06c652bb1c0297eca37b05bc97a5635830be",
+    "rev": "46027ff3e756bce0950d3afced384dcde087eb9f",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
