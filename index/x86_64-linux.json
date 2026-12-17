@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1797456429,
+    "built_at": 1797546868,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,7 +40,7 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "4e02b70c5f3cf30476b2fb54b8b81e4aac653489",
+    "rev": "d4581b1e9bc09e6cfa6af90d0dd450e063cc584d",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
@@ -239,7 +239,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1797456619,
+    "built_at": 1797547180,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -250,7 +250,7 @@
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "56009170a40f49753a74ddcb3771d9eaad9726b0",
+    "rev": "8af6dbacf1ee5d9bf68f976d9c5476eb69bf98d7",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -321,7 +321,7 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1797456449,
+    "built_at": 1797546880,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
@@ -332,7 +332,7 @@
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "9f520c5f7edd5556258dcddd21f07f0ba05a3f1d",
+    "rev": "d19fd9bb28fe9c363b245a38310c09e91a41803a",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -422,18 +422,18 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1797456336,
+    "built_at": 1797547177,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/q3i3xsf2nf43gmqp727d5rnfggq8hbvf-headroom-ai-0.46.0"
+      "out": "/nix/store/l1dm7h6pr7cqqzc7xgk3d1clk1bwn70l-headroom-ai-0.46.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "13e78f4ca15534ac3960f5010ae61c0cb150d5b7",
+    "rev": "81041b8188142b4107f106af523d4c9733d92255",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
@@ -490,20 +490,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1797456453,
+    "built_at": 1797546679,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/vmmgycd67kgy8iyfa2khzwdsmnpljjcb-lean-ctx-3.12.21"
+      "out": "/nix/store/dixvj8phz8chv2pwhc1zxwnnqlzpqdbg-lean-ctx-3.12.22"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "f37de81c1acf9d6d88acd844867834570071778e",
+    "rev": "e718ef068828aa8e54c228daf719aee689e68524",
     "system": "x86_64-linux",
-    "version": "3.12.21"
+    "version": "3.12.22"
   },
   "lightcraft": {
     "attr": "default",
@@ -783,7 +783,7 @@
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1797456414,
+    "built_at": 1797546831,
     "meta": {
       "mainProgram": "sapling"
     },
@@ -793,7 +793,7 @@
     },
     "pname": "sapling",
     "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "5502c9ed87dee6bbedb9496dff9af607ceeb63f8",
+    "rev": "5b674b97b2114f60938dbbbf4c39e85e4998f02e",
     "system": "x86_64-linux",
     "version": "0.3.2-r1"
   },
