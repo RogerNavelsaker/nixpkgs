@@ -287,7 +287,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1797455318,
+    "built_at": 1797545386,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -298,7 +298,7 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "316143a2f0508720cc61344a082dbf279cf4250c",
+    "rev": "f3735fbfab9b4b944cfeafbf90e57144b2d067a8",
     "system": "x86_64-linux",
     "version": "0.26.0"
   },
@@ -524,7 +524,7 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1797455294,
+    "built_at": 1797545371,
     "meta": {},
     "name": "linehash",
     "outputs": {
@@ -532,7 +532,7 @@
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "637c37c996173e3c2d09d1963fa595e22096ac5d",
+    "rev": "0a966459948404a5d9a5a602a2d4bd6a75665ff2",
     "system": "x86_64-linux",
     "version": "0.1.0-21c43c9"
   },
@@ -566,18 +566,18 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1797455316,
+    "built_at": 1797545431,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
     },
     "name": "mnemosyne",
     "outputs": {
-      "out": "/nix/store/rxp7xvbz3sax3j7zc536cc7k9i71a3xl-mnemosyne-memory-4.0.0"
+      "out": "/nix/store/4i1s5w5nkkrp2ra2y1xgv7mwzky70y1k-mnemosyne-memory-4.0.0"
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "31cf6576d50da993dbc239704fdf6c7e0279d0e1",
+    "rev": "9ee75336ee95793b6b2a9ac0a9088019c73456a7",
     "system": "x86_64-linux",
     "version": "4.0.0"
   },
