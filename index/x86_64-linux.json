@@ -157,20 +157,20 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1797486897,
+    "built_at": 1797545284,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/4qw8fzamd75888i50dasginl8ampgvlx-claude-2.1.351"
+      "out": "/nix/store/wk1x0m019za3dix2yqrj5xz7r0pvwv7p-claude-2.1.352"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "db90c0a0093d5ca341ed7e2bd38b372447241833",
+    "rev": "0abfdc14ef8b1dab3615f2f74d36423b5772026a",
     "system": "x86_64-linux",
-    "version": "2.1.351"
+    "version": "2.1.352"
   },
   "cloudflare-cli": {
     "attr": "default",
@@ -222,7 +222,7 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1797455182,
+    "built_at": 1797545278,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
@@ -233,7 +233,7 @@
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "c0e3ef35ac91eaaeabc6572d530e63450f5fcd33",
+    "rev": "ae32589df566a06551dd8811e8ed6bc3a82d61cb",
     "system": "x86_64-linux",
     "version": "2.1.1"
   },
@@ -473,7 +473,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1797455223,
+    "built_at": 1797545323,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -484,7 +484,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "70755a3c691dbb179781a19874933e9b1fe9108d",
+    "rev": "973c7d885d7217b42fc5309e063da09ae83d0101",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -583,7 +583,7 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1797455268,
+    "built_at": 1797545369,
     "meta": {
       "mainProgram": "mulch"
     },
@@ -593,7 +593,7 @@
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "022d44a739a573890eb8041da5aa2c6a2a72fe04",
+    "rev": "4b2b04b24fe78df0641331e9457fea6bdd40fd94",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
@@ -669,7 +669,7 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1797455146,
+    "built_at": 1797545250,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -680,7 +680,7 @@
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "c7956fbb2bd7516a5761b15499e216aeef752735",
+    "rev": "32ad549ae2081c146cb0b4b6b61ce1feb189bb93",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
@@ -874,7 +874,7 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1797455134,
+    "built_at": 1797545240,
     "meta": {
       "mainProgram": "terrarium"
     },
@@ -884,7 +884,7 @@
     },
     "pname": "terrarium",
     "repo": "RogerNavelsaker/nixpkg-terrarium",
-    "rev": "5ec208518a7e7d9c0c64d97970da4917aef6bbd3",
+    "rev": "40f0af6d8659028b71bfe434afbfc5d8fb14fd0d",
     "system": "x86_64-linux",
     "version": "0.1.0-r1"
   },
@@ -985,7 +985,7 @@
   },
   "warren": {
     "attr": "default",
-    "built_at": 1797455280,
+    "built_at": 1797545288,
     "meta": {
       "mainProgram": "warren"
     },
@@ -995,7 +995,7 @@
     },
     "pname": "warren",
     "repo": "RogerNavelsaker/nixpkg-warren",
-    "rev": "eae4860a01314c820a326f54f7ed09906b44ada9",
+    "rev": "22c70aa0999ee9906bb2189bd46352a8b23cd867",
     "system": "x86_64-linux",
     "version": "0.19.3-r7"
   },
