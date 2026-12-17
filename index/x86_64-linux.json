@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1797455789,
+    "built_at": 1797487727,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,7 +382,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "4685a81a77f539f3bb1372f51be9ed94d2231999",
+    "rev": "c8e13954c0174830bac212086456bb2c28b9308f",
     "system": "x86_64-linux",
     "version": "0.74.0"
   },
@@ -641,17 +641,17 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1797455707,
+    "built_at": 1797487724,
     "meta": {},
     "name": "officeparser",
     "outputs": {
-      "out": "/nix/store/gkxx16ijpx917jizjgp3yavf3jbjsza8-officeparser-8.9.0-r1"
+      "out": "/nix/store/vd66d6q33lh6q0nlsbhv50v4ixs78dqx-officeparser-8.9.1-r1"
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "306fc9e3adb6d18780ea98b3a92172504fc69553",
+    "rev": "fca6277a659e35873054cdc658e2364a1c49bf51",
     "system": "x86_64-linux",
-    "version": "8.9.0-r1"
+    "version": "8.9.1-r1"
   },
   "openbao": {
     "attr": "default",
