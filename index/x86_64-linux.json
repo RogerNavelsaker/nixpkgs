@@ -304,20 +304,20 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1797455631,
+    "built_at": 1797487549,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
     },
     "name": "engram",
     "outputs": {
-      "out": "/nix/store/43hx0qpyl1582lmh80xvqg0i7lqlzbai-engram-3.7.2"
+      "out": "/nix/store/5q1abwm2s4yw4wp94qr63m2nzgifzkkh-engram-3.8.0"
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "37c09e3ac69901cf82829333de5d0148250c7a90",
+    "rev": "a1dbe1d22a60022be9a08fc47cd3033b3fadefff",
     "system": "x86_64-linux",
-    "version": "3.7.2"
+    "version": "3.8.0"
   },
   "figcraft": {
     "attr": "default",
