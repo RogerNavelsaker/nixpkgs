@@ -273,7 +273,7 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1797456829,
+    "built_at": 1797547365,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -281,7 +281,7 @@
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "6879d74513454ed5333b68fa1be3a7b6fe3c7b8b",
+    "rev": "7f5a6059bd0f7d6be8b9ebe1f42ea7426b2a015f",
     "system": "x86_64-linux",
     "version": ""
   },
