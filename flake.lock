@@ -1,8 +1,26 @@
 {
   "nodes": {
-    "nixpkg-grist-cli": {
+    "nixpkg-gh-ops": {
       "inputs": {
         "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797584716,
+        "narHash": "sha256-LCGznnRgyC29/5qeKqjXARC7JqTSLvw8nLyDelT/c+I=",
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-gh-ops",
+        "rev": "1837af3593c66aa70fa6a5d7194f8c25899e95b5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-gh-ops",
+        "type": "github"
+      }
+    },
+    "nixpkg-grist-cli": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
         "lastModified": 1797105174,
@@ -21,7 +39,7 @@
     },
     "nixpkg-hevy-cli": {
       "inputs": {
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_3"
       },
       "locked": {
         "lastModified": 1797434363,
@@ -40,7 +58,7 @@
     },
     "nixpkg-strava-cli": {
       "inputs": {
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
         "lastModified": 1797434415,
@@ -59,6 +77,19 @@
     },
     "nixpkgs": {
       "locked": {
+        "lastModified": 1797493581,
+        "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst"
+      },
+      "original": {
+        "id": "nixpkgs",
+        "type": "indirect"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
         "lastModified": 1797024251,
         "narHash": "sha256-xAEEzGwcA8fmOi+Ru9FYV3NxOk5dY4TaR9F99weRPB4=",
         "rev": "5845f98838c97f955775009bea141c8e442b692c",
@@ -70,7 +101,7 @@
         "type": "indirect"
       }
     },
-    "nixpkgs_2": {
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1797256537,
         "narHash": "sha256-Cgxxxm9EB9jTt3/FJOT5jAc2Dqi0uwKp9qDfQN5aQyA=",
@@ -83,7 +114,7 @@
         "type": "indirect"
       }
     },
-    "nixpkgs_3": {
+    "nixpkgs_4": {
       "locked": {
         "lastModified": 1797189117,
         "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
@@ -101,6 +132,7 @@
     },
     "root": {
       "inputs": {
+        "nixpkg-gh-ops": "nixpkg-gh-ops",
         "nixpkg-grist-cli": "nixpkg-grist-cli",
         "nixpkg-hevy-cli": "nixpkg-hevy-cli",
         "nixpkg-strava-cli": "nixpkg-strava-cli"
