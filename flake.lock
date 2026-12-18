@@ -5,11 +5,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797584716,
-        "narHash": "sha256-LCGznnRgyC29/5qeKqjXARC7JqTSLvw8nLyDelT/c+I=",
+        "lastModified": 1797588895,
+        "narHash": "sha256-qNXF2Lh3KJACGJcvG1lR0Vmg/WH6AH4ihvzjcNU4imE=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-gh-ops",
-        "rev": "1837af3593c66aa70fa6a5d7194f8c25899e95b5",
+        "rev": "07bf16d773cd862f3eea4bf6dd7f0a15e24e04c0",
         "type": "github"
       },
       "original": {
