@@ -56,9 +56,27 @@
         "type": "github"
       }
     },
-    "nixpkg-strava-cli": {
+    "nixpkg-orca-ops": {
       "inputs": {
         "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1797593486,
+        "narHash": "sha256-Ni6U6tYM5u4SDztovL3BiYJy5csZ6Layd+dxo+xYUi0=",
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-orca-ops",
+        "rev": "df30460338a951a42c99c07b6f7273e336d36cf8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-orca-ops",
+        "type": "github"
+      }
+    },
+    "nixpkg-strava-cli": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_5"
       },
       "locked": {
         "lastModified": 1797434415,
@@ -72,6 +90,24 @@
         "owner": "RogerNavelsaker",
         "repo": "nixpkg-strava-cli",
         "rev": "3a76c28a1d3916464b534558d0233036f369cc94",
+        "type": "github"
+      }
+    },
+    "nixpkg-wt-ops": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_6"
+      },
+      "locked": {
+        "lastModified": 1797593470,
+        "narHash": "sha256-YSdra+brCIiCBF2UxbbwgKSN1NMhPJxU1BYveE35Ask=",
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-wt-ops",
+        "rev": "56a853dc5e831e88633a04715adf763c9dd50581",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-wt-ops",
         "type": "github"
       }
     },
@@ -116,6 +152,19 @@
     },
     "nixpkgs_4": {
       "locked": {
+        "lastModified": 1797493581,
+        "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst"
+      },
+      "original": {
+        "id": "nixpkgs",
+        "type": "indirect"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
         "lastModified": 1797189117,
         "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
         "owner": "NixOS",
@@ -130,12 +179,27 @@
         "type": "github"
       }
     },
+    "nixpkgs_6": {
+      "locked": {
+        "lastModified": 1797493581,
+        "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst"
+      },
+      "original": {
+        "id": "nixpkgs",
+        "type": "indirect"
+      }
+    },
     "root": {
       "inputs": {
         "nixpkg-gh-ops": "nixpkg-gh-ops",
         "nixpkg-grist-cli": "nixpkg-grist-cli",
         "nixpkg-hevy-cli": "nixpkg-hevy-cli",
-        "nixpkg-strava-cli": "nixpkg-strava-cli"
+        "nixpkg-orca-ops": "nixpkg-orca-ops",
+        "nixpkg-strava-cli": "nixpkg-strava-cli",
+        "nixpkg-wt-ops": "nixpkg-wt-ops"
       }
     }
   },
