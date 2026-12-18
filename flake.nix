@@ -21,6 +21,7 @@
 
     nixpkg-hevy-cli.url = "github:RogerNavelsaker/nixpkg-hevy-cli/bc48f7fc9bdaf04fe47aca3a943ab1c551e0c9ec";
     nixpkg-strava-cli.url = "github:RogerNavelsaker/nixpkg-strava-cli/3a76c28a1d3916464b534558d0233036f369cc94";
+    nixpkg-gh-ops.url = "github:RogerNavelsaker/nixpkg-gh-ops";
   };
 
 
@@ -71,6 +72,7 @@
         fromLegacy // fromIndex;
     in {
       nixpkgs = builtins.listToAttrs (map (s: { name = s; value = forSystem s; }) systems);
+      packages.x86_64-linux.gh-ops = inputs.nixpkg-gh-ops.packages.x86_64-linux.gh-ops;
       packages.x86_64-linux.grist-community-image = inputs.nixpkg-grist-cli.packages.x86_64-linux.image;
       apps.x86_64-linux.grist-cli = inputs.nixpkg-grist-cli.apps.x86_64-linux.default;
     };
