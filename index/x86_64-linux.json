@@ -287,20 +287,20 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1797545386,
+    "built_at": 1797802856,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
     },
     "name": "effectcraft",
     "outputs": {
-      "out": "/nix/store/65v22c6iv6afamna7qmh8ir5i9v0zsjk-effectcraft-0.26.0"
+      "out": "/nix/store/xks0dldhcyl6k6l1nvzlwlsh54d8dcwa-effectcraft-0.27.0"
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "f3735fbfab9b4b944cfeafbf90e57144b2d067a8",
+    "rev": "a337240ed01c038f6e0318caf9d025bce674fd7f",
     "system": "x86_64-linux",
-    "version": "0.26.0"
+    "version": "0.27.0"
   },
   "engram": {
     "attr": "default",
