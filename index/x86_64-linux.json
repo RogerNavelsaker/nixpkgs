@@ -256,20 +256,20 @@
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1797544726,
+    "built_at": 1797741795,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
     },
     "name": "designcraft",
     "outputs": {
-      "out": "/nix/store/7jqqcnz5lv12jxjkxyqyb2hmc3gib0az-designcraft-0.22.0"
+      "out": "/nix/store/1miywsdmknpg0pm9nab9i5w1j5wq6jg6-designcraft-0.23.0"
     },
     "pname": "designcraft",
     "repo": "RogerNavelsaker/nixpkg-designcraft",
-    "rev": "48cb1fcac79d765a1c7e7a4aeba92396bddf4dfa",
+    "rev": "cb9f0a8ace0f3ed4e6f13748199440f57f06a640",
     "system": "x86_64-linux",
-    "version": "0.22.0"
+    "version": "0.23.0"
   },
   "docling": {
     "attr": "default",
