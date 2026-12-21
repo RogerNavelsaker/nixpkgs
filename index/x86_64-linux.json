@@ -46,20 +46,20 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1797832327,
+    "built_at": 1797867782,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
     },
     "name": "beeper-desktop-cli",
     "outputs": {
-      "out": "/nix/store/fcy8xhfn35gn4sgwllll0rx49x6ccqzn-beeper-desktop-cli-0.6.7"
+      "out": "/nix/store/0012kmqpibx7s1cq8gybnyv7k8vw94mg-beeper-desktop-cli-0.6.9"
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "4f5efba5d28bdc0ff11f11ae0c9256c179ecef93",
+    "rev": "8cfc8a75f7bd717edc3d85548e5b88d8f72e8601",
     "system": "x86_64-linux",
-    "version": "0.6.7"
+    "version": "0.6.9"
   },
   "bifrost": {
     "attr": "default",
