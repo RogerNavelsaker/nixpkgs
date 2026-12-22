@@ -304,20 +304,20 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1797545702,
+    "built_at": 1797981487,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
     },
     "name": "engram",
     "outputs": {
-      "out": "/nix/store/5q1abwm2s4yw4wp94qr63m2nzgifzkkh-engram-3.8.0"
+      "out": "/nix/store/9nqixhpllp341kyqnp4l4fva7mvzpik7-engram-3.9.0"
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "64bbdadc4c9a0b83a46e554bb1a7ad6ec87f5241",
+    "rev": "f046d092e4b220b8ce7994a6cb0c1f61f2fe93f1",
     "system": "x86_64-linux",
-    "version": "3.8.0"
+    "version": "3.9.0"
   },
   "figcraft": {
     "attr": "default",
@@ -371,7 +371,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1797900642,
+    "built_at": 1797981613,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,7 +382,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "464e462ca27695fe67c5fb50f4315bed3a0c6a30",
+    "rev": "05ae78f25fe710d17e10aeef9701b65f7c63e01e",
     "system": "x86_64-linux",
     "version": "0.74.1"
   },
