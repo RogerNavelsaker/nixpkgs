@@ -703,20 +703,20 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1797869671,
+    "built_at": 1798094678,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
     },
     "name": "pi-bolt",
     "outputs": {
-      "out": "/nix/store/zc7v26mglvm46wrhzi7zaqdlidhawixm-pi-bolt-pi-bolt-v1.6.0"
+      "out": "/nix/store/3gdry02qzjnlibp2hwr05zks3ghnfnkn-pi-bolt-pi-bolt-v1.7.0"
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "2df5015a825eb85c9f51b86630ba0f132df83294",
+    "rev": "a8cf1f5cd0f9c882dfbbf176d6b061e79d36850a",
     "system": "x86_64-linux",
-    "version": "pi-bolt-v1.6.0"
+    "version": "pi-bolt-v1.7.0"
   },
   "pi-coding-agent": {
     "attr": "default",
