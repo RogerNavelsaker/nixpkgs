@@ -583,17 +583,17 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1797545369,
+    "built_at": 1798206862,
     "meta": {
       "mainProgram": "mulch"
     },
     "name": "mulch",
     "outputs": {
-      "out": "/nix/store/wmraa3fq60ida5pqf75b2m9crswbw6zh-mulch-0.11.0-r1"
+      "out": "/nix/store/lzf20x60bldjlfkfd764z4frb8b9zkz3-mulch-0.11.0-r1"
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "4b2b04b24fe78df0641331e9457fea6bdd40fd94",
+    "rev": "cb472ab5dbe3a7529ebefb57f5971af78f264554",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
