@@ -46,18 +46,18 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1797867782,
+    "built_at": 1798224522,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
     },
     "name": "beeper-desktop-cli",
     "outputs": {
-      "out": "/nix/store/0012kmqpibx7s1cq8gybnyv7k8vw94mg-beeper-desktop-cli-0.6.9"
+      "out": "/nix/store/wndr1mxsm2y8kq2hxqxhdq53rfxhgif8-beeper-desktop-cli-0.6.9"
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "8cfc8a75f7bd717edc3d85548e5b88d8f72e8601",
+    "rev": "3c7974ec6aa4fa38fb0d9829d5bb7f17c54b6585",
     "system": "x86_64-linux",
     "version": "0.6.9"
   },
@@ -127,17 +127,17 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1797545678,
+    "built_at": 1798224576,
     "meta": {
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/m2ygysizdcyxzf6bwwk4zhdn1h8vf6n0-canopy-0.2.6-r1"
+      "out": "/nix/store/74kxp9njgkj4fnclchwqjzs1f3ms7sgs-canopy-0.2.6-r1"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "74f380cb2e04683653e51af25cf08c5d9881b297",
+    "rev": "9b621f82a3df662f8629bd22380f5356f951b9c7",
     "system": "x86_64-linux",
     "version": "0.2.6-r1"
   },
@@ -304,18 +304,18 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1797981487,
+    "built_at": 1798224598,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
     },
     "name": "engram",
     "outputs": {
-      "out": "/nix/store/9nqixhpllp341kyqnp4l4fva7mvzpik7-engram-3.9.0"
+      "out": "/nix/store/5z76v9lhny80c2m2pl1580gxy4g2y5r9-engram-3.9.0"
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "f046d092e4b220b8ce7994a6cb0c1f61f2fe93f1",
+    "rev": "bdf6c86b71ce57bce79a4cfebfe6cb62af2e443f",
     "system": "x86_64-linux",
     "version": "3.9.0"
   },
@@ -355,17 +355,17 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1797545732,
+    "built_at": 1798224631,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
     "name": "flyscrape",
     "outputs": {
-      "out": "/nix/store/8dd0jn56dv0yjhvgxkmvpy6yqmybkg6q-flyscrape-0.9.0"
+      "out": "/nix/store/n2wyzxg5p5qa05dx4lxbbdzb3dvdgg9a-flyscrape-0.9.0"
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "17e75c9cfe54b24d5ed8b27b06f405b51dab26b3",
+    "rev": "79839cc33e7a2af34e022e0663882a34e785c753",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
@@ -813,17 +813,17 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1797545725,
+    "built_at": 1798224622,
     "meta": {
       "mainProgram": "seeds"
     },
     "name": "seeds",
     "outputs": {
-      "out": "/nix/store/3lvmh3rpwzpbxy8y3kkh5rqlpizjqbv9-seeds-0.7.0-r1"
+      "out": "/nix/store/kz2wzskhpvhsbldzkgdbk5ifdyrn5w8b-seeds-0.7.0-r1"
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "efcc201730e32017563317e3298650aefd5b008b",
+    "rev": "b3d54a343c63b306c0959c3c538a0255b18b26aa",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
