@@ -422,18 +422,18 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1797547177,
+    "built_at": 1798227342,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/l1dm7h6pr7cqqzc7xgk3d1clk1bwn70l-headroom-ai-0.46.0"
+      "out": "/nix/store/p5s14h1x619fdj26qa8l4j8f10wfzkjx-headroom-ai-0.46.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "81041b8188142b4107f106af523d4c9733d92255",
+    "rev": "0f2ad2f77e1aa219a2042e2e6e496298680c494e",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
