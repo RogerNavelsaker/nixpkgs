@@ -566,18 +566,18 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1797900128,
+    "built_at": 1798207191,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
     },
     "name": "mnemosyne",
     "outputs": {
-      "out": "/nix/store/akha3xq94fwn6gcv08nxx7z05bv3gla7-mnemosyne-memory-4.2.5"
+      "out": "/nix/store/abgjhyprravszw6wv4dp0d2xm5n6q39r-mnemosyne-memory-4.2.5"
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "cbf9bc04ca60f4638528b9ed7a29a578319e2b31",
+    "rev": "571fd86d6e884319893bad86c43cf41a799ff733",
     "system": "x86_64-linux",
     "version": "4.2.5"
   },
