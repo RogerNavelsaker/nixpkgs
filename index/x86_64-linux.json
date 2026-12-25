@@ -174,35 +174,35 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1798066487,
+    "built_at": 1798206154,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
     },
     "name": "cloudflare-cli",
     "outputs": {
-      "out": "/nix/store/fqlz7pi03h8b7nhsvz1mw1wzi1pbwq7b-cf-1.4.0"
+      "out": "/nix/store/cm9p36k5rvba190g08b6fq9janhq11zd-cf-1.4.0"
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "a57476ad57d4c604ccc96d1c633bc3a0703df498",
+    "rev": "3c3519d600b75f5f34fe921790e46d173b9e44fa",
     "system": "x86_64-linux",
     "version": "1.4.0"
   },
   "codex": {
     "attr": "default",
-    "built_at": 1798005503,
+    "built_at": 1798206169,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
     },
     "name": "codex",
     "outputs": {
-      "out": "/nix/store/v8smc0xhgx7i2apnvhblhq69q7aafl3z-codex-0.180.0"
+      "out": "/nix/store/wm9g23sgml3nv63zdx866m9skm3bzxqa-codex-0.180.0"
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "5f81c6d440da4f414988e5d336035574fb031d74",
+    "rev": "d74d37eca1af10d3dba0764a8193d362c093d737",
     "system": "x86_64-linux",
     "version": "0.180.0"
   },
