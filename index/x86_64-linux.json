@@ -371,18 +371,18 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1798093509,
+    "built_at": 1798224782,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
     },
     "name": "gemini",
     "outputs": {
-      "out": "/nix/store/yj4crxkj3rq9wzhv534rj8lka4gcpncz-gemini-0.74.1"
+      "out": "/nix/store/2xh1l0a4g0vkg0bdh9q2w4q0di503lzz-gemini-0.74.1"
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "74d76dab3b71ad421d5c76a5b0da1b29d334bef5",
+    "rev": "43bb84cb4d25964446d4d3a2ca0061f12508a3f6",
     "system": "x86_64-linux",
     "version": "0.74.1"
   },
@@ -641,15 +641,15 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1797545774,
+    "built_at": 1798224692,
     "meta": {},
     "name": "officeparser",
     "outputs": {
-      "out": "/nix/store/vd66d6q33lh6q0nlsbhv50v4ixs78dqx-officeparser-8.9.1-r1"
+      "out": "/nix/store/3lxach55jc7s15mab8aa2r40gz0vxc1w-officeparser-8.9.1-r1"
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "7f3d63b182638cb94a10f518e70015a122efaedf",
+    "rev": "8363bae3ce2b32019ef590a1657acadeefccf7b4",
     "system": "x86_64-linux",
     "version": "8.9.1-r1"
   },
@@ -686,18 +686,18 @@
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1797545859,
+    "built_at": 1798224753,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
     },
     "name": "photocraft",
     "outputs": {
-      "out": "/nix/store/76j6l5wb7zn0kfh26alz7jn6zxzv0sk6-photocraft-0.24.6"
+      "out": "/nix/store/fb0m3d0vcki3jwwrqlvqv1qmkr5alnfq-photocraft-0.24.6"
     },
     "pname": "photocraft",
     "repo": "RogerNavelsaker/nixpkg-photocraft",
-    "rev": "5485da4d1b37e907a076af2c334c961d3ee7c17b",
+    "rev": "9f8c4994263073b84a67e62d996859167b4f9437",
     "system": "x86_64-linux",
     "version": "0.24.6"
   },
