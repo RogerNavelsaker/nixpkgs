@@ -77,18 +77,18 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1797544989,
+    "built_at": 1798206648,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
     },
     "name": "browser-cli",
     "outputs": {
-      "out": "/nix/store/19jfb5qflhfy5d0a1w0i3wzn3wm8sldm-browser-cli-with-extension-0.4.0"
+      "out": "/nix/store/dmksi4a7xllimbxb7hrha5wanwsi61r0-browser-cli-with-extension-0.4.0"
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "ff1209732a66aca0ca24c6fbb8bbc5b7123138e5",
+    "rev": "670e1f81ce345e0fcd27bf88311e0357de67e14f",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -157,18 +157,18 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1798092531,
+    "built_at": 1798206636,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
     },
     "name": "claude-code",
     "outputs": {
-      "out": "/nix/store/s275vwrgn3yskdrcaw8zccwwg2b8sq6x-claude-2.1.358"
+      "out": "/nix/store/0awg32bfyq9k5mn38lr20kz9wl9wzhz9-claude-2.1.358"
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "44d3ddc34f50f1da4851f2e6bfe77e2e2d17f955",
+    "rev": "b98dcbabbf926bc36b9d651bf69a229313b86f82",
     "system": "x86_64-linux",
     "version": "2.1.358"
   },
@@ -473,18 +473,18 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1797545323,
+    "built_at": 1798206763,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
     },
     "name": "lean-ctl",
     "outputs": {
-      "out": "/nix/store/kbm4f88pypjqfwv6h7f90g5bkbm3b4lh-lean-ctl-0.3.0"
+      "out": "/nix/store/ycmsc9yf3ld413qna98vd33qjr9n8pp4-lean-ctl-0.3.0"
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "973c7d885d7217b42fc5309e063da09ae83d0101",
+    "rev": "6282759e4a9c933ed066ed65d9b34bb3abd9f0f5",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
