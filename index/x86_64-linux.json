@@ -599,15 +599,15 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1797544764,
+    "built_at": 1798205643,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
-      "out": "/nix/store/69nxl9pkm2jbi7yin1mxzw12qsqichm7-nebula-commander-backend.tar.gz"
+      "out": "/nix/store/kicr3mn9zwwax5vgh6s8144z8q1rmchm-nebula-commander-backend.tar.gz"
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "9dfb94ae816e215dd09e5d18be4c0b2c9823a025",
+    "rev": "239b03499f443d4e700512bcca1bf7bce7c81d7a",
     "system": "x86_64-linux",
     "version": ""
   },
