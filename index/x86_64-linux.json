@@ -890,18 +890,18 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1797545019,
+    "built_at": 1798206330,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
     },
     "name": "tinacms-cli",
     "outputs": {
-      "out": "/nix/store/v1da50901d3rhcs6h9mp49qc1h96laqw-tinacms-cli-4.0.7"
+      "out": "/nix/store/w6lirkvql8i20grhqx17hd5slwb6w03l-tinacms-cli-4.0.7"
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "54c094249a86568e6183c255877d7639d5944025",
+    "rev": "e7b8bb66e522b8121767a1b9aee12918297ad24e",
     "system": "x86_64-linux",
     "version": "4.0.7"
   },
