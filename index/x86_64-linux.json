@@ -1,18 +1,18 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1798093044,
+    "built_at": 1798207458,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
     },
     "name": "antigravity",
     "outputs": {
-      "out": "/nix/store/0jp4gwhb92chhw7yr6dbvrxp8y88s6wc-antigravity-cli-1.6.4"
+      "out": "/nix/store/m73hgsmdi4dy7cq5sk3hdp58q638k9ic-antigravity-cli-1.6.4"
     },
     "pname": "antigravity-cli",
     "repo": "RogerNavelsaker/nixpkg-antigravity",
-    "rev": "68b572567940c74e235448c49cca0252a1cdca96",
+    "rev": "c1ccdae9bf605ed23aef37277dbe7660322d3c22",
     "system": "x86_64-linux",
     "version": "1.6.4"
   },
@@ -490,18 +490,18 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1798154687,
+    "built_at": 1798208968,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/fc1ks1g0mm3vxqs21dddin3bqdnx7m7a-lean-ctx-3.12.28"
+      "out": "/nix/store/w5ikq3n5xsicysaycna5x9x9qwmmz5ap-lean-ctx-3.12.28"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "d0cab204e07dba54850c11bb779eded8711456c6",
+    "rev": "b87f9a31ba8c1bf6efaa4f5edbbbd76491d98459",
     "system": "x86_64-linux",
     "version": "3.12.28"
   },
