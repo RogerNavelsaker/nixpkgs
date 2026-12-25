@@ -63,15 +63,15 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1797632134,
+    "built_at": 1798225327,
     "meta": {},
     "name": "bifrost",
     "outputs": {
-      "out": "/nix/store/8rmbs8vlrk2mala2993ik2883a1zazs8-bifrost.tar.gz"
+      "out": "/nix/store/61b1xivx00l0ln7a2gga2p6mzwn2rgkg-bifrost.tar.gz"
     },
     "pname": "bifrost",
     "repo": "RogerNavelsaker/nixpkg-bifrost",
-    "rev": "fdd3df2c6639dd340409f89bd6e23c1f581a8b07",
+    "rev": "8afa1fe23cc2a4a4cde3f85c907400866cec42dd",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -783,17 +783,17 @@
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1797546831,
+    "built_at": 1798225498,
     "meta": {
       "mainProgram": "sapling"
     },
     "name": "sapling",
     "outputs": {
-      "out": "/nix/store/v6ibj49g5bknpsxka3acld5lwbls3prx-sapling-0.3.2-r1"
+      "out": "/nix/store/idfs57rlhykywpah90n57miwzy45zvmk-sapling-0.3.2-r1"
     },
     "pname": "sapling",
     "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "5b674b97b2114f60938dbbbf4c39e85e4998f02e",
+    "rev": "6791eadeb12227239b339f064d43df8c7fcd3b4d",
     "system": "x86_64-linux",
     "version": "0.3.2-r1"
   },
