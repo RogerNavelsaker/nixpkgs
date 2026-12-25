@@ -439,35 +439,35 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1797544995,
+    "built_at": 1798206496,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
     },
     "name": "herdr",
     "outputs": {
-      "out": "/nix/store/n2avj5j4f31vnmidlzb7brprs17h7y5h-herdr-0.9.5"
+      "out": "/nix/store/rbk7lshl7428wcv4f89mrxfjf2wk4r6d-herdr-0.9.5"
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "7334cd7efd4d66937222d6813f94723f99f9ad62",
+    "rev": "265323f131b095706fe7763d8ca4b3dd42ed48d4",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
   "knip": {
     "attr": "default",
-    "built_at": 1798066682,
+    "built_at": 1798206490,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
     },
     "name": "knip",
     "outputs": {
-      "out": "/nix/store/kr5chk0naky0iqfjm6fq1qxkm2dzs7r5-knip-6.58.0"
+      "out": "/nix/store/p9823ss17z795ikzh217gkwfas5h18p6-knip-6.58.0"
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "a4f0999172e4fc5d460c839e669536f2ceded3df",
+    "rev": "04a2e6aa96730b51f9c226ecdc00ec70f6d62f35",
     "system": "x86_64-linux",
     "version": "6.58.0"
   },
@@ -753,17 +753,17 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1797545141,
+    "built_at": 1798206468,
     "meta": {
       "mainProgram": "plot"
     },
     "name": "plot",
     "outputs": {
-      "out": "/nix/store/2lbnk8r7d5m1gnji66dmhhsc87idhihc-plot-0.4.1-r1"
+      "out": "/nix/store/yr6kwylr6zicsk8n7pjy0cvc4cqd9ybs-plot-0.4.1-r1"
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "cc983a8e2dcbe5f3234e4a9c7660a5e65afc17d7",
+    "rev": "5b606f687076ff7efe014ba83f4970eab2c3d33f",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
@@ -924,17 +924,17 @@
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1797545213,
+    "built_at": 1798206525,
     "meta": {
       "mainProgram": "trellis"
     },
     "name": "trellis",
     "outputs": {
-      "out": "/nix/store/29g5zgyga9a8smgd1pp8p0lywi4y7gd2-trellis-0.3.0-r2"
+      "out": "/nix/store/8mkxvq0m0yh9bylwdh13nabx2ywba8fq-trellis-0.3.0-r2"
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "5028f1edc65edfb9502a03ea62a2ad03c825d8fc",
+    "rev": "3fb8311d7a9fce68491d2eb1288d094a23c1a34c",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
