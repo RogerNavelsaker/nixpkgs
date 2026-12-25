@@ -273,15 +273,15 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1797547365,
+    "built_at": 1798226239,
     "meta": {},
     "name": "docling",
     "outputs": {
-      "out": "/nix/store/rfy4g6wp8f8hjsj56x1x8nds8ys2h0pq-docling-serve.tar.gz"
+      "out": "/nix/store/17hfq23lc2gy5ki790hlzmcvwj51gmcp-docling-serve.tar.gz"
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "7f5a6059bd0f7d6be8b9ebe1f42ea7426b2a015f",
+    "rev": "eab84540b986541c78e8e83c0dc59fb69df794b7",
     "system": "x86_64-linux",
     "version": ""
   },
