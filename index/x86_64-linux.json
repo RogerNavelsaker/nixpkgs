@@ -703,7 +703,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1798330099,
+    "built_at": 1798353293,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -714,7 +714,7 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "c428db8b335b89ca3cbae1ec8f7feb891a17d153",
+    "rev": "8e18a827325986f930c6b572369264e1b60e3e40",
     "system": "x86_64-linux",
     "version": "pi-bolt-v1.7.3"
   },
