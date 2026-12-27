@@ -720,7 +720,7 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1798330046,
+    "built_at": 1798349846,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
@@ -730,7 +730,7 @@
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "72d14135015d827d207e9dbf0d3aabbe214120f0",
+    "rev": "6c5eb1827b0c537579326fc04f45b759243893ef",
     "system": "x86_64-linux",
     "version": "1.12.0-r4"
   },
