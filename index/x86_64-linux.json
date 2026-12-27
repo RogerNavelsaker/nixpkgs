@@ -273,7 +273,7 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1798330022,
+    "built_at": 1798354434,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -281,7 +281,7 @@
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "cf54a4e3c58c5a1a576a3a560ddde71b73d5ec4f",
+    "rev": "bb5c2e05ca5d763f8e091a01df811658b8f82299",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -507,7 +507,7 @@
   },
   "lightcraft": {
     "attr": "default",
-    "built_at": 1798330013,
+    "built_at": 1798374448,
     "meta": {
       "description": "LightCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "lightcraft"
@@ -518,7 +518,7 @@
     },
     "pname": "lightcraft",
     "repo": "RogerNavelsaker/nixpkg-lightcraft",
-    "rev": "e24ccffd46333c2817a6e314d899e3d1c18f198e",
+    "rev": "0bd4debf6c8d276070d05be935ea1a27d3fd9354",
     "system": "x86_64-linux",
     "version": "0.24.0"
   },
