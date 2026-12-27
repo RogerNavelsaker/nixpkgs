@@ -63,7 +63,7 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1798331191,
+    "built_at": 1798351176,
     "meta": {},
     "name": "bifrost",
     "outputs": {
@@ -71,7 +71,7 @@
     },
     "pname": "bifrost",
     "repo": "RogerNavelsaker/nixpkg-bifrost",
-    "rev": "962d324bfc09e0f01a3e7842ccaab4afa95511c4",
+    "rev": "bfc9b4a5e22cf981ebb37e6bf1de3b5c97b62f5f",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -355,7 +355,7 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1798329968,
+    "built_at": 1798351166,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
@@ -365,7 +365,7 @@
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "c8850e19a4c1174e2dc532da5873e494d80f8cf0",
+    "rev": "57188c3cc199cc1b4f96d2923b8023b45f216251",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
@@ -641,7 +641,7 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1798329887,
+    "built_at": 1798351213,
     "meta": {},
     "name": "officeparser",
     "outputs": {
@@ -649,7 +649,7 @@
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "a3ba4b691f12d818f0c3ae7146e1a1fa0837900c",
+    "rev": "4079ba5822a4b8b3e47dec8ebbdec72b72a1a467",
     "system": "x86_64-linux",
     "version": "8.9.1-r1"
   },
@@ -813,7 +813,7 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1798329961,
+    "built_at": 1798351185,
     "meta": {
       "mainProgram": "seeds"
     },
@@ -823,7 +823,7 @@
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "f48c039dae3bcd445fec5ce76cc3c83274517688",
+    "rev": "47882c04354977ea13b6ac9ee47e4604b7f2b96f",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
