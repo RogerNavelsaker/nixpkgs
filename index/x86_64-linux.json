@@ -490,20 +490,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1798350969,
+    "built_at": 1798411346,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/0zbi58nq7raq1war1gchh4q43pqbikci-lean-ctx-3.12.29"
+      "out": "/nix/store/smdf10ba7ama1zl8b2vs58diq812844n-lean-ctx-3.12.30"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "8cf450f8c197e7c5d20d70edb00e06f823f59f44",
+    "rev": "2af95dbbfd8d1b5c3146c9c5887a206f157d28b4",
     "system": "x86_64-linux",
-    "version": "3.12.29"
+    "version": "3.12.30"
   },
   "lightcraft": {
     "attr": "default",
