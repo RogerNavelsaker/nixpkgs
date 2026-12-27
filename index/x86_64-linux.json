@@ -287,7 +287,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1798330045,
+    "built_at": 1798350723,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -298,7 +298,7 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "a83cdba76fe6e358103b85484dd6a02c44b91f51",
+    "rev": "43d32af5120f98e8e6db985a37e1ff621e61f318",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
@@ -473,7 +473,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1798330057,
+    "built_at": 1798350620,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -484,7 +484,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "615d47a9b97714d34899f9d9e50236ecc22427f4",
+    "rev": "8f1afaf40de4628674c347cf55e7d3e83d741b5b",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -524,17 +524,17 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1798206931,
+    "built_at": 1798350749,
     "meta": {},
     "name": "linehash",
     "outputs": {
-      "out": "/nix/store/zy5733xplyx82jg8p8g2dgmgiqp768ms-linehash-0.1.0-21c43c9"
+      "out": "/nix/store/xzpbnd8s6i8pxa57w7kmih4am4qcsf1i-linehash-0.1.0-aaaa401"
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "adc3b94e9cf2f14ad233306cffbded6ab48a8dc7",
+    "rev": "38f88020e7b0ea366ede08ffef53c28e06756c73",
     "system": "x86_64-linux",
-    "version": "0.1.0-21c43c9"
+    "version": "0.1.0-aaaa401"
   },
   "litellm": {
     "attr": "default",
@@ -566,7 +566,7 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1798330077,
+    "built_at": 1798350757,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
@@ -577,13 +577,13 @@
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "89e3e126428a7df2424c900d410323ed033129da",
+    "rev": "a5704d582599760a7599a0678913c6bd8c6c5854",
     "system": "x86_64-linux",
     "version": "4.2.5"
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1798330063,
+    "built_at": 1798350706,
     "meta": {
       "mainProgram": "mulch"
     },
@@ -593,7 +593,7 @@
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "9c70ed711132afe4102b476c6133b2b8c83e12f7",
+    "rev": "fd8d945c38db2eb1fac17ca54bda3b70347b84d7",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
