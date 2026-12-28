@@ -1,8 +1,8 @@
 # nixpkgs
 
-Meta-flake for independent Nix package and repack repositories under `RogerNavelsaker/nixpkg-*`.
+Meta-flake for all `RogerNavelsaker/nixpkg-*` package repositories.
 
-Each package remains an independent Git repository. This flake composes one input per public `nixpkg-*` repository (78 at last sync) under one flake and shares a locked Nixpkgs revision wherever a package flake declares a Nixpkgs input. Repositories excluded from distribution or scheduled for retirement are omitted.
+Each `nixpkg-*` package lives in its own independent Git repository and is composed here as a single consumable flake (`inputs.roger-navelsaker.nixpkgs.${system}.<pkg>`), with Cachix store-path indexing (`index/<system>.json`) and shared reusable CI/sync workflows (`.github/workflows/reusable-*.yml`). Repositories excluded from distribution or archived are omitted.
 
 ## Package outputs
 The public output is a flat set of first-party packages, named after their package repositories:
@@ -43,10 +43,10 @@ Packages are served as fake derivations from `index/<system>.json`, built from e
 - Keep packaging concerns separate from upstream source forks and runtime/source repos.
 - Prefer stable `sync:source` workflows in individual package repos.
 
-## Related Meta Projects
+## Related Repositories
 
-- [nix-repos](https://github.com/RogerNavelsaker/nix-repos) for Nix workspace tooling, shared config, and repository orchestration
-- [runtime-intel](https://github.com/RogerNavelsaker/runtime-intel) for the binary/source side of runtime integration tooling
+- [common](https://github.com/RogerNavelsaker/common) for shared `den` / toolchain definitions
+- [home](https://github.com/RogerNavelsaker/home) for workspace coordination and agent guides
 
 ## Remote-only sync
 
