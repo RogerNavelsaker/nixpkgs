@@ -1,7 +1,7 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1798489575,
+    "built_at": 1798497427,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
@@ -12,7 +12,7 @@
     },
     "pname": "antigravity-cli",
     "repo": "RogerNavelsaker/nixpkg-antigravity",
-    "rev": "23d226d2b54679414f9614219dd1ff476d9bf86a",
+    "rev": "d16490a185e250e825ca7afafb65d5af4ca32613",
     "system": "x86_64-linux",
     "version": "1.6.4"
   },
@@ -46,7 +46,7 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1798489583,
+    "built_at": 1798497567,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
@@ -57,7 +57,7 @@
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "b77f23d2897fb9028533dd7b78e3d6120e4f32a3",
+    "rev": "2884d4d6b397290acefd3340b03b712a40dfadf7",
     "system": "x86_64-linux",
     "version": "0.6.9"
   },
@@ -127,7 +127,7 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1798489608,
+    "built_at": 1798497609,
     "meta": {
       "mainProgram": "canopy"
     },
@@ -137,7 +137,7 @@
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "1cf57994ede2cd7b95f4ebf143a95ceb14509a32",
+    "rev": "05bd1858af2474ea07800f839d84ad675a66e79a",
     "system": "x86_64-linux",
     "version": "0.2.6-r1"
   },
@@ -304,7 +304,7 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1798489674,
+    "built_at": 1798497725,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
@@ -315,7 +315,7 @@
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "b45ac9ce7bf79ff2e03bb0f6b378c80ab0f5be74",
+    "rev": "3c65310f923c3dae2c6f8788f12956f5fe6a4727",
     "system": "x86_64-linux",
     "version": "3.9.0"
   },
@@ -813,7 +813,7 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1798489819,
+    "built_at": 1798497687,
     "meta": {
       "mainProgram": "seeds"
     },
@@ -823,7 +823,7 @@
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "62b4f1719953ce264ffd449fdca79f2cceb017c1",
+    "rev": "99be34cdacff71fe3717bb2f418c93a6ebb01b93",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
