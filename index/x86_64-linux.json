@@ -287,7 +287,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1798489664,
+    "built_at": 1798497195,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -298,7 +298,7 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "1bb3823afb0cba2c9fc9c823221fc8d58e4d3a2e",
+    "rev": "6f9e286785450d7478982cff510f690f80ac7c32",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
@@ -473,7 +473,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1798489718,
+    "built_at": 1798497110,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -484,7 +484,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "29ea03dab9b43d7decc8f0d8bf9fdfc086a0928a",
+    "rev": "f9827c1eec78be772e474293253bf8ea71d320b5",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -524,17 +524,17 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1798350749,
+    "built_at": 1798497183,
     "meta": {},
     "name": "linehash",
     "outputs": {
-      "out": "/nix/store/xzpbnd8s6i8pxa57w7kmih4am4qcsf1i-linehash-0.1.0-aaaa401"
+      "out": "/nix/store/3rrb72wmgf9rqlnig16qbp56zykzs667-linehash-0.1.0-b6cbdf1"
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "38f88020e7b0ea366ede08ffef53c28e06756c73",
+    "rev": "82dab462f4387468756880d7bf386cfe1c143373",
     "system": "x86_64-linux",
-    "version": "0.1.0-aaaa401"
+    "version": "0.1.0-b6cbdf1"
   },
   "litellm": {
     "attr": "default",
@@ -583,7 +583,7 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1798489762,
+    "built_at": 1798497158,
     "meta": {
       "mainProgram": "mulch"
     },
@@ -593,7 +593,7 @@
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "9d473bb6c60724f71b62c312b53f8366fca76311",
+    "rev": "fd0fb3ed304c439fa47bc310a39a98e45f8039cd",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
