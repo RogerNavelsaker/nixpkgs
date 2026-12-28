@@ -1001,7 +1001,7 @@
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1798489860,
+    "built_at": 1798498526,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -1012,7 +1012,7 @@
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "22b0a4e97b291ebfd9858cddd584a0c5f1cebfd5",
+    "rev": "51ff6607f3f9573d59a7a4726a5c3318fe97113f",
     "system": "x86_64-linux",
     "version": "0.22.0"
   },
