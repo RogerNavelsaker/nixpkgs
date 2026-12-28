@@ -1,7 +1,7 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1798350931,
+    "built_at": 1798489575,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
@@ -12,13 +12,13 @@
     },
     "pname": "antigravity-cli",
     "repo": "RogerNavelsaker/nixpkg-antigravity",
-    "rev": "1d44a278cbce9a51e80bc74afa4bebdac6523506",
+    "rev": "23d226d2b54679414f9614219dd1ff476d9bf86a",
     "system": "x86_64-linux",
     "version": "1.6.4"
   },
   "authelia": {
     "attr": "default",
-    "built_at": 1798329840,
+    "built_at": 1798489581,
     "meta": {},
     "name": "authelia",
     "outputs": {
@@ -26,13 +26,13 @@
     },
     "pname": "authelia",
     "repo": "RogerNavelsaker/nixpkg-authelia",
-    "rev": "37477851422c057287522719d675f5a0c91f89af",
+    "rev": "fdd8ffa47ec8ab8500c50e97f1735ec9c0f3ea56",
     "system": "x86_64-linux",
     "version": ""
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1798353642,
+    "built_at": 1798489580,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,13 +40,13 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "b2c0f32a50aea65fa0fdae026e32526917275849",
+    "rev": "36084d48cb4f5c52526270ea1a793083b7a68086",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1798351078,
+    "built_at": 1798489583,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
@@ -57,7 +57,7 @@
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "69c142e99984cde896918758bce9aac8a1c94512",
+    "rev": "b77f23d2897fb9028533dd7b78e3d6120e4f32a3",
     "system": "x86_64-linux",
     "version": "0.6.9"
   },
@@ -77,7 +77,7 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1798350096,
+    "built_at": 1798489605,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
@@ -88,13 +88,13 @@
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "ac7d14083713299dada98ed3b6244189117fc913",
+    "rev": "b2c19f25918e75a341a381dd819046fe9c2b3767",
     "system": "x86_64-linux",
     "version": ""
   },
   "burrow": {
     "attr": "default",
-    "built_at": 1798349862,
+    "built_at": 1798489593,
     "meta": {
       "mainProgram": "burrow"
     },
@@ -104,13 +104,13 @@
     },
     "pname": "burrow",
     "repo": "RogerNavelsaker/nixpkg-burrow",
-    "rev": "a32cab62cf7cc3fd64b40a291583d146fb25f208",
+    "rev": "890c016658c935fd4acdb24c88e6525477644f45",
     "system": "x86_64-linux",
     "version": "0.3.15-r1"
   },
   "cadcraft": {
     "attr": "default",
-    "built_at": 1798352054,
+    "built_at": 1798489596,
     "meta": {
       "description": "CADCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "cadcraft"
@@ -121,13 +121,13 @@
     },
     "pname": "cadcraft",
     "repo": "RogerNavelsaker/nixpkg-cadcraft",
-    "rev": "a749ae02747aff096aabb199ffee162e15ecf41b",
+    "rev": "38d475e9507d5682a776df0b2162f1c8c29d2d33",
     "system": "x86_64-linux",
     "version": "0.22.1"
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1798351118,
+    "built_at": 1798489608,
     "meta": {
       "mainProgram": "canopy"
     },
@@ -137,13 +137,13 @@
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "585c107f27ede317aa568a70101e13b860aca14b",
+    "rev": "1cf57994ede2cd7b95f4ebf143a95ceb14509a32",
     "system": "x86_64-linux",
     "version": "0.2.6-r1"
   },
   "caveman": {
     "attr": "default",
-    "built_at": 1798329843,
+    "built_at": 1798489617,
     "meta": {},
     "name": "caveman",
     "outputs": {
@@ -151,13 +151,13 @@
     },
     "pname": "caveman",
     "repo": "RogerNavelsaker/nixpkg-caveman",
-    "rev": "58cddaee1e5561c09c66831eacd2f805fa4a2116",
+    "rev": "4f6171a5747805065122a544cb05d643930ad4da",
     "system": "x86_64-linux",
     "version": ""
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1798350534,
+    "built_at": 1798489615,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -168,7 +168,7 @@
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "837f47d440775e91d72b6e315738e49d93e0ec7c",
+    "rev": "86bf8b3484f2ae868e1032c776578db0bf784c99",
     "system": "x86_64-linux",
     "version": "2.1.358"
   },
@@ -191,7 +191,7 @@
   },
   "codex": {
     "attr": "default",
-    "built_at": 1798350075,
+    "built_at": 1798489607,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
@@ -202,13 +202,13 @@
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "23504101f66cf98a40fa23c03a440efa1c67a3f3",
+    "rev": "8c363fce465e0688b9c4ab4161a460ac241985e5",
     "system": "x86_64-linux",
     "version": "0.180.0"
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1798352349,
+    "built_at": 1798489622,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
@@ -216,7 +216,7 @@
     },
     "pname": "crawl4ai",
     "repo": "RogerNavelsaker/nixpkg-crawl4ai",
-    "rev": "5ebad4c431d62d2b177e216e17010731db2482d3",
+    "rev": "1e20a4fad7a7ad22d54cb8296137cdeb675e870f",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -239,7 +239,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1798354119,
+    "built_at": 1798489635,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -250,13 +250,13 @@
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "2f7f488d3ceb7ef8e5344ba512c7838a52b93994",
+    "rev": "55b01c533df21d68a8ed704eb59a54cd8e16b87c",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1798349311,
+    "built_at": 1798489661,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
@@ -267,13 +267,13 @@
     },
     "pname": "designcraft",
     "repo": "RogerNavelsaker/nixpkg-designcraft",
-    "rev": "2c9c2191f581f0e3fc376f9321219ab55684a272",
+    "rev": "010359cf90c7aae9c4de626e89267290d79993b1",
     "system": "x86_64-linux",
     "version": "0.23.0"
   },
   "docling": {
     "attr": "default",
-    "built_at": 1798354434,
+    "built_at": 1798489669,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -281,13 +281,13 @@
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "bb5c2e05ca5d763f8e091a01df811658b8f82299",
+    "rev": "be8659a3e11c9ddcfdf3423658121f7d815d4283",
     "system": "x86_64-linux",
     "version": ""
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1798350723,
+    "built_at": 1798489664,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -298,13 +298,13 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "43d32af5120f98e8e6db985a37e1ff621e61f318",
+    "rev": "1bb3823afb0cba2c9fc9c823221fc8d58e4d3a2e",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
   "engram": {
     "attr": "default",
-    "built_at": 1798351280,
+    "built_at": 1798489674,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
@@ -315,13 +315,13 @@
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "43b197571c2f2aff19a16e6fd920edd8f67ed653",
+    "rev": "b45ac9ce7bf79ff2e03bb0f6b378c80ab0f5be74",
     "system": "x86_64-linux",
     "version": "3.9.0"
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1798353635,
+    "built_at": 1798489674,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
@@ -332,13 +332,13 @@
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "5d63ce65945b7fbf8658b149c35bf78313327656",
+    "rev": "8e4e76931b87bdeb0fedbd96b69e4ad3a2e6a11d",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1798352692,
+    "built_at": 1798489677,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -349,13 +349,13 @@
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "878317d64dffa542bf0145aa2adf2bce22a4a7c8",
+    "rev": "ac7bd822ba6d5fff0bf57bee1236ac0d4d41c051",
     "system": "x86_64-linux",
     "version": "0.21.1"
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1798351166,
+    "built_at": 1798489677,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
@@ -365,13 +365,13 @@
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "57188c3cc199cc1b4f96d2923b8023b45f216251",
+    "rev": "87396b41a7cf30284f0ea4d32ee13819493b7e81",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1798351317,
+    "built_at": 1798490480,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -382,13 +382,13 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "31504cbe3fb0d1df105af00dfce8d7a3b7eefd65",
+    "rev": "0b72cbc9f276180bd70681d092a1e13262bc4b66",
     "system": "x86_64-linux",
     "version": "0.74.1"
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1798352949,
+    "built_at": 1798489686,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -399,13 +399,13 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "6a9e6de7fb62e891ae047a44a2e63b4904f8a90e",
+    "rev": "67084f036b13764e33ea7efe2313452140b99ae0",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
   "grist-cli": {
     "attr": "default",
-    "built_at": 1798329905,
+    "built_at": 1798489703,
     "meta": {
       "description": "Rust CLI for Grist REST APIs with OAuth and API-key profiles",
       "mainProgram": "grist"
@@ -416,13 +416,13 @@
     },
     "pname": "grist-cli",
     "repo": "RogerNavelsaker/nixpkg-grist-cli",
-    "rev": "9cdcdbbd20f175f4e778ed3dffe4a54d6f112ddb",
+    "rev": "c40b2ae8609abbf74761df9474d5c45b2186a4b1",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1798353398,
+    "built_at": 1798489713,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
@@ -433,13 +433,13 @@
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "6c2648c87fb8aa70c77c2251477e2b477c87c543",
+    "rev": "5a7b4eafdce3cf47b62c92aeaa4cd89ef1c06db5",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1798350092,
+    "built_at": 1798496735,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
@@ -450,7 +450,7 @@
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "c7323be754f7b8d6070ccf5e0889a8a79c0544da",
+    "rev": "178f8d8ff0f678918589ae7db1344100638f6824",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
@@ -473,7 +473,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1798350620,
+    "built_at": 1798489718,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -484,7 +484,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "8f1afaf40de4628674c347cf55e7d3e83d741b5b",
+    "rev": "29ea03dab9b43d7decc8f0d8bf9fdfc086a0928a",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -507,7 +507,7 @@
   },
   "lightcraft": {
     "attr": "default",
-    "built_at": 1798374448,
+    "built_at": 1798489727,
     "meta": {
       "description": "LightCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "lightcraft"
@@ -518,7 +518,7 @@
     },
     "pname": "lightcraft",
     "repo": "RogerNavelsaker/nixpkg-lightcraft",
-    "rev": "0bd4debf6c8d276070d05be935ea1a27d3fd9354",
+    "rev": "5bccbe67a216b3cd1fcd736b5c2a40fb10da96c8",
     "system": "x86_64-linux",
     "version": "0.24.0"
   },
@@ -552,7 +552,7 @@
   },
   "lldap": {
     "attr": "default",
-    "built_at": 1798329954,
+    "built_at": 1798489735,
     "meta": {},
     "name": "lldap",
     "outputs": {
@@ -560,13 +560,13 @@
     },
     "pname": "lldap",
     "repo": "RogerNavelsaker/nixpkg-lldap",
-    "rev": "69e3ce586b92fe1992c43cb806433429128ce225",
+    "rev": "338285c09da2295c234e1d270239a744acbb66dd",
     "system": "x86_64-linux",
     "version": ""
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1798350757,
+    "built_at": 1798489756,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
@@ -577,13 +577,13 @@
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "a5704d582599760a7599a0678913c6bd8c6c5854",
+    "rev": "2217eb59538986364ece321fbf71f8085ee785cb",
     "system": "x86_64-linux",
     "version": "4.2.5"
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1798350706,
+    "built_at": 1798489762,
     "meta": {
       "mainProgram": "mulch"
     },
@@ -593,13 +593,13 @@
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "fd8d945c38db2eb1fac17ca54bda3b70347b84d7",
+    "rev": "9d473bb6c60724f71b62c312b53f8366fca76311",
     "system": "x86_64-linux",
     "version": "0.11.0-r1"
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1798349437,
+    "built_at": 1798489777,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
@@ -607,27 +607,27 @@
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "d1ab07d089eb5463436a397c28ca851c6b0bed6b",
+    "rev": "aa784e59d8eb2ea977a8aeb78464ea8cdd84fbcc",
     "system": "x86_64-linux",
     "version": ""
   },
   "nebula-gateway": {
     "attr": "default",
-    "built_at": 1798329901,
+    "built_at": 1798489765,
     "meta": {},
     "name": "nebula-gateway",
     "outputs": {
-      "out": "/nix/store/bk0izjlczkrlx7aafjy8p7q5vwcbwxdq-nebula-gateway.tar.gz"
+      "out": "/nix/store/rl9qc7xzyzbc7i23g59yhlyhbpap3iyh-nebula-gateway.tar.gz"
     },
     "pname": "nebula-gateway",
     "repo": "RogerNavelsaker/nixpkg-nebula-gateway",
-    "rev": "96891b68299177d81b72f68e8fba81eba060a90d",
+    "rev": "1e80d1e3f57b9308203f2c818b147b821ca0b639",
     "system": "x86_64-linux",
     "version": ""
   },
   "nebula-lighthouse": {
     "attr": "default",
-    "built_at": 1798329958,
+    "built_at": 1798489765,
     "meta": {},
     "name": "nebula-lighthouse",
     "outputs": {
@@ -635,13 +635,13 @@
     },
     "pname": "nebula-lighthouse",
     "repo": "RogerNavelsaker/nixpkg-nebula-lighthouse",
-    "rev": "724ecdf185b54c51deaf69d608dfc593ebba9bcb",
+    "rev": "2482873c16876cf5a7295d1e0518efd14e23da36",
     "system": "x86_64-linux",
     "version": ""
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1798351213,
+    "built_at": 1798489774,
     "meta": {},
     "name": "officeparser",
     "outputs": {
@@ -649,13 +649,13 @@
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "4079ba5822a4b8b3e47dec8ebbdec72b72a1a467",
+    "rev": "6cfa62db3a03b4d833f70d4861d13e781ee7a338",
     "system": "x86_64-linux",
     "version": "8.9.1-r1"
   },
   "openbao": {
     "attr": "default",
-    "built_at": 1798330019,
+    "built_at": 1798489774,
     "meta": {},
     "name": "openbao",
     "outputs": {
@@ -663,13 +663,13 @@
     },
     "pname": "openbao",
     "repo": "RogerNavelsaker/nixpkg-openbao",
-    "rev": "d49e7a330f0708ab4de0d2e1125963dddb815e4e",
+    "rev": "5763e1edd1cd58ca6719d63411821d782304817e",
     "system": "x86_64-linux",
     "version": ""
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1798350438,
+    "built_at": 1798489784,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -680,13 +680,13 @@
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "6a3677984c69a93dc0a9b875bc1310407f2b47ae",
+    "rev": "75cfea26686271978ea9b8f01c541eab925b1cde",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1798351468,
+    "built_at": 1798489794,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
@@ -697,13 +697,13 @@
     },
     "pname": "photocraft",
     "repo": "RogerNavelsaker/nixpkg-photocraft",
-    "rev": "9cf9d8e6008f6564a62263b4c452e2f296b53ee9",
+    "rev": "9faf18f574f5d21c38069142e4ecf8542efc52ab",
     "system": "x86_64-linux",
     "version": "0.24.6"
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1798353293,
+    "built_at": 1798489779,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -714,13 +714,13 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "8e18a827325986f930c6b572369264e1b60e3e40",
+    "rev": "9af79e1d6f39ccb317139ee8ad743461cadb8b82",
     "system": "x86_64-linux",
     "version": "pi-bolt-v1.7.3"
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1798349846,
+    "built_at": 1798489798,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
@@ -730,13 +730,13 @@
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "6c5eb1827b0c537579326fc04f45b759243893ef",
+    "rev": "b9a1b1bb504ac9b5920bc25f870a767aad793d4c",
     "system": "x86_64-linux",
     "version": "1.12.0-r4"
   },
   "pi-compression-proxy": {
     "attr": "default",
-    "built_at": 1798329934,
+    "built_at": 1798489798,
     "meta": {
       "description": "Pi client router for existing Headroom and Caveman proxies",
       "mainProgram": "pi-compression-proxy"
@@ -747,13 +747,13 @@
     },
     "pname": "pi-compression-proxy",
     "repo": "RogerNavelsaker/nixpkg-pi-compression-proxy",
-    "rev": "04b097b5abf534467c84d1b2c684dc5a72f7c164",
+    "rev": "343f19862af08f092e63975feddb5db5a1cf8ea8",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
   "plot": {
     "attr": "default",
-    "built_at": 1798350360,
+    "built_at": 1798489802,
     "meta": {
       "mainProgram": "plot"
     },
@@ -763,13 +763,13 @@
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "c8d3c0763a12e3c30d837a7215ce4fd091089a10",
+    "rev": "b77a3dca31adccba1c5632d4f65143f0d3934862",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
   "postgresql": {
     "attr": "default",
-    "built_at": 1798330065,
+    "built_at": 1798489800,
     "meta": {},
     "name": "postgresql",
     "outputs": {
@@ -777,13 +777,13 @@
     },
     "pname": "postgresql",
     "repo": "RogerNavelsaker/nixpkg-postgresql",
-    "rev": "666c5c34258326d50376baae1d8f67d1cba65b7a",
+    "rev": "c2b6ed3a39dd97884586b098fe0c206590e06dad",
     "system": "x86_64-linux",
     "version": ""
   },
   "sapling": {
     "attr": "default",
-    "built_at": 1798353607,
+    "built_at": 1798489811,
     "meta": {
       "mainProgram": "sapling"
     },
@@ -793,13 +793,13 @@
     },
     "pname": "sapling",
     "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "195831b1c0c9d6b6b5c0056d56007d833498e83d",
+    "rev": "3ca5a3b6c1e495da8c3f9d7d4f8c0cdb4ac1018b",
     "system": "x86_64-linux",
     "version": "0.3.2-r1"
   },
   "searxng": {
     "attr": "default",
-    "built_at": 1798329919,
+    "built_at": 1798489808,
     "meta": {},
     "name": "searxng",
     "outputs": {
@@ -807,13 +807,13 @@
     },
     "pname": "searxng",
     "repo": "RogerNavelsaker/nixpkg-searxng",
-    "rev": "b1f4f778598770617ea1f844e816086752d5b5fb",
+    "rev": "248d092e6d07cff39209dcc9af06196f354bf33f",
     "system": "x86_64-linux",
     "version": ""
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1798351185,
+    "built_at": 1798489819,
     "meta": {
       "mainProgram": "seeds"
     },
@@ -823,13 +823,13 @@
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "47882c04354977ea13b6ac9ee47e4604b7f2b96f",
+    "rev": "62b4f1719953ce264ffd449fdca79f2cceb017c1",
     "system": "x86_64-linux",
     "version": "0.7.0-r1"
   },
   "smallstep-ca": {
     "attr": "default",
-    "built_at": 1798330045,
+    "built_at": 1798489811,
     "meta": {},
     "name": "smallstep-ca",
     "outputs": {
@@ -837,13 +837,13 @@
     },
     "pname": "smallstep-ca",
     "repo": "RogerNavelsaker/nixpkg-smallstep-ca",
-    "rev": "5e325ad87866e606f3059c5d687bdc9193bce9aa",
+    "rev": "45a82183c592e13f2e63ee594645de25e9d39291",
     "system": "x86_64-linux",
     "version": ""
   },
   "soundcraft": {
     "attr": "default",
-    "built_at": 1798374816,
+    "built_at": 1798489833,
     "meta": {
       "description": "SoundCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "soundcraft"
@@ -854,13 +854,13 @@
     },
     "pname": "soundcraft",
     "repo": "RogerNavelsaker/nixpkg-soundcraft",
-    "rev": "ee6f4ee499888b6b9c7427f2622b198e1c5fffd2",
+    "rev": "47a7b7d9c87ea10ee69c253ff45cff640f233290",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
   "squid": {
     "attr": "default",
-    "built_at": 1798330044,
+    "built_at": 1798489825,
     "meta": {},
     "name": "squid",
     "outputs": {
@@ -868,7 +868,7 @@
     },
     "pname": "squid",
     "repo": "RogerNavelsaker/nixpkg-squid",
-    "rev": "b378cbddb78e13688c2b052b635c2e1996d7d32a",
+    "rev": "a31994792d49f4d302f2b5b90ec4547c109208b5",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -890,7 +890,7 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1798350169,
+    "built_at": 1798489848,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
@@ -901,13 +901,13 @@
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "99a686b17493f83d33cbba4edb9e460e440c6478",
+    "rev": "e3554448ac409fe6111dfe030db062ac9e395da8",
     "system": "x86_64-linux",
     "version": "4.0.7"
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1798350449,
+    "built_at": 1798489850,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
@@ -918,13 +918,13 @@
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "11b9d80bada01f9bd19075356369438e9f276f95",
+    "rev": "24253ef7ffd1f06bd76ed3d2307bf4ff4fcd0c99",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1798350421,
+    "built_at": 1798489854,
     "meta": {
       "mainProgram": "trellis"
     },
@@ -934,13 +934,13 @@
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "71a1daeb306726755bad0dc8c41ba8ed05b12c70",
+    "rev": "abd496af7a0436f0ff6fef3e719c4f110b1edd36",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
   "valkey": {
     "attr": "default",
-    "built_at": 1798329995,
+    "built_at": 1798489844,
     "meta": {},
     "name": "valkey",
     "outputs": {
@@ -948,13 +948,13 @@
     },
     "pname": "valkey",
     "repo": "RogerNavelsaker/nixpkg-valkey",
-    "rev": "2b2b359895523e362909a234f212492f7481e8ae",
+    "rev": "3f696da076773afc36446d8cdf0f171752fc5425",
     "system": "x86_64-linux",
     "version": ""
   },
   "vaultwarden": {
     "attr": "default",
-    "built_at": 1798329959,
+    "built_at": 1798489855,
     "meta": {},
     "name": "vaultwarden",
     "outputs": {
@@ -962,13 +962,13 @@
     },
     "pname": "vaultwarden",
     "repo": "RogerNavelsaker/nixpkg-vaultwarden",
-    "rev": "32db42e6f7cf38b26c70cd9a38d870a8b8def372",
+    "rev": "0da00390368a6d3dbde04ac4015f1fe532903778",
     "system": "x86_64-linux",
     "version": ""
   },
   "vectorcraft": {
     "attr": "default",
-    "built_at": 1798349347,
+    "built_at": 1798489862,
     "meta": {
       "description": "VectorCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "vectorcraft"
@@ -979,13 +979,13 @@
     },
     "pname": "vectorcraft",
     "repo": "RogerNavelsaker/nixpkg-vectorcraft",
-    "rev": "521722ef5d85a00409850d132485fea55d919777",
+    "rev": "389a89d79b432acfe3f89f75ae0c6fca8b704bd8",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
   "warren": {
     "attr": "default",
-    "built_at": 1798350533,
+    "built_at": 1798489882,
     "meta": {
       "mainProgram": "warren"
     },
@@ -995,13 +995,13 @@
     },
     "pname": "warren",
     "repo": "RogerNavelsaker/nixpkg-warren",
-    "rev": "f44c469e272146e7daaff4d2db9d8cf6b186102a",
+    "rev": "9db2c2724006dd18f10fc4cdc59b2dcb2cc09fe6",
     "system": "x86_64-linux",
     "version": "0.19.3-r7"
   },
   "wordcraft": {
     "attr": "default",
-    "built_at": 1798352606,
+    "built_at": 1798489860,
     "meta": {
       "description": "WordCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "wordcraft"
@@ -1012,13 +1012,13 @@
     },
     "pname": "wordcraft",
     "repo": "RogerNavelsaker/nixpkg-wordcraft",
-    "rev": "e44517d2d51f41bee0a94189817c3f19777a7c6f",
+    "rev": "22b0a4e97b291ebfd9858cddd584a0c5f1cebfd5",
     "system": "x86_64-linux",
     "version": "0.22.0"
   },
   "xberg": {
     "attr": "default",
-    "built_at": 1798329872,
+    "built_at": 1798489869,
     "meta": {
       "description": "Xberg document intelligence CLI",
       "mainProgram": "xberg"
@@ -1029,7 +1029,7 @@
     },
     "pname": "xberg",
     "repo": "RogerNavelsaker/nixpkg-xberg",
-    "rev": "aa76a31d6ce12916f7ac6a1604e78e9a20f99ea5",
+    "rev": "94879ee8f7c1d0a2eec79b2f3b28f84f23b3d626",
     "system": "x86_64-linux",
     "version": "1.5.5"
   }
