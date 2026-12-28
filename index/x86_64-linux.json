@@ -157,7 +157,7 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1798489615,
+    "built_at": 1798497052,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -168,7 +168,7 @@
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "86bf8b3484f2ae868e1032c776578db0bf784c99",
+    "rev": "93ede719855648791dfa08495f38e554d61ee6b9",
     "system": "x86_64-linux",
     "version": "2.1.358"
   },
@@ -222,7 +222,7 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1798350538,
+    "built_at": 1798497041,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
@@ -233,7 +233,7 @@
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "76dd1c29d66cb615b3b4cce59246794aa42db670",
+    "rev": "b4aa160a103345416dbe7a21c083ee7c23fa5f3c",
     "system": "x86_64-linux",
     "version": "2.2.0"
   },
@@ -456,18 +456,18 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1798409872,
+    "built_at": 1798497015,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
     },
     "name": "knip",
     "outputs": {
-      "out": "/nix/store/2x6l3kgv3blrdzw0jrx9gkymksgyk6lz-knip-6.59.0"
+      "out": "/nix/store/mdcpnkik03lr0f1jir4c3czbxwp9w6h3-knip-6.59.0"
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "198e25ab79ffb66bb834b7f54363a5a4b693303f",
+    "rev": "67142966329a60d81bdb4e187fd340de6a653079",
     "system": "x86_64-linux",
     "version": "6.59.0"
   },
@@ -669,7 +669,7 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1798489784,
+    "built_at": 1798496998,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -680,7 +680,7 @@
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "75cfea26686271978ea9b8f01c541eab925b1cde",
+    "rev": "bdd525a501d3457478f7751475da01a4610d178a",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
@@ -753,7 +753,7 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1798489802,
+    "built_at": 1798496952,
     "meta": {
       "mainProgram": "plot"
     },
@@ -763,7 +763,7 @@
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "b77a3dca31adccba1c5632d4f65143f0d3934862",
+    "rev": "ec18ae504ca4aa3ac0360b7df45259b103f7e90d",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
@@ -874,7 +874,7 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1798350452,
+    "built_at": 1798496999,
     "meta": {
       "mainProgram": "terrarium"
     },
@@ -884,7 +884,7 @@
     },
     "pname": "terrarium",
     "repo": "RogerNavelsaker/nixpkg-terrarium",
-    "rev": "a13cadbd436b48229d8dfc67570f75d92e46c6c0",
+    "rev": "22d0c2fe1161b6fc33e1573a8ec4785e929ccb6f",
     "system": "x86_64-linux",
     "version": "0.1.0-r1"
   },
@@ -907,7 +907,7 @@
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1798489850,
+    "built_at": 1798497013,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
@@ -918,13 +918,13 @@
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "24253ef7ffd1f06bd76ed3d2307bf4ff4fcd0c99",
+    "rev": "114ea54d96dcd1161b3623ff34c847ef24075da8",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1798489854,
+    "built_at": 1798496982,
     "meta": {
       "mainProgram": "trellis"
     },
@@ -934,7 +934,7 @@
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "abd496af7a0436f0ff6fef3e719c4f110b1edd36",
+    "rev": "b3a3275892166b5ae86f41a09b6e2c347866870b",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
