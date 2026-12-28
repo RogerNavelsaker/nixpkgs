@@ -208,7 +208,7 @@
   },
   "crawl4ai": {
     "attr": "default",
-    "built_at": 1798489622,
+    "built_at": 1798498376,
     "meta": {},
     "name": "crawl4ai",
     "outputs": {
@@ -216,7 +216,7 @@
     },
     "pname": "crawl4ai",
     "repo": "RogerNavelsaker/nixpkg-crawl4ai",
-    "rev": "1e20a4fad7a7ad22d54cb8296137cdeb675e870f",
+    "rev": "ec2bd06e68f451439a170438244d31d29a637a57",
     "system": "x86_64-linux",
     "version": ""
   },
