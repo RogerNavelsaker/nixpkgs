@@ -77,7 +77,7 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1798489605,
+    "built_at": 1798496741,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
@@ -88,7 +88,7 @@
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "b2c19f25918e75a341a381dd819046fe9c2b3767",
+    "rev": "1a1a0665cea23321573d32f0898d15a30d0595db",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -174,7 +174,7 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1798350065,
+    "built_at": 1798496732,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
@@ -185,13 +185,13 @@
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "83838f32e2495a949cc3a08b89166bf0119b21f3",
+    "rev": "a71e5f55754a8b17e8de13e6b97be28f7e744954",
     "system": "x86_64-linux",
     "version": "1.4.0"
   },
   "codex": {
     "attr": "default",
-    "built_at": 1798489607,
+    "built_at": 1798496744,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
@@ -202,7 +202,7 @@
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "8c363fce465e0688b9c4ab4161a460ac241985e5",
+    "rev": "6a25ec378b7960cf911752a475c6610d389b6890",
     "system": "x86_64-linux",
     "version": "0.180.0"
   },
@@ -890,7 +890,7 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1798489848,
+    "built_at": 1798496784,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
@@ -901,7 +901,7 @@
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "e3554448ac409fe6111dfe030db062ac9e395da8",
+    "rev": "ee51f1b66d8bbb5a9c58f95b378e78fa398cce19",
     "system": "x86_64-linux",
     "version": "4.0.7"
   },
