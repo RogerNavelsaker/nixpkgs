@@ -338,7 +338,7 @@
   },
   "filmcraft": {
     "attr": "default",
-    "built_at": 1798489677,
+    "built_at": 1798498544,
     "meta": {
       "description": "FilmCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "filmcraft"
@@ -349,7 +349,7 @@
     },
     "pname": "filmcraft",
     "repo": "RogerNavelsaker/nixpkg-filmcraft",
-    "rev": "ac7bd822ba6d5fff0bf57bee1236ac0d4d41c051",
+    "rev": "152d54612341ec1a4125f9c2a7ef0523e8dd5ec8",
     "system": "x86_64-linux",
     "version": "0.21.1"
   },
@@ -490,20 +490,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1798411346,
+    "built_at": 1798498592,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/smdf10ba7ama1zl8b2vs58diq812844n-lean-ctx-3.12.30"
+      "out": "/nix/store/gry3sqcjzbdvlf7hzn7v6p18ndzbz7pj-lean-ctx-3.12.31"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "2af95dbbfd8d1b5c3146c9c5887a206f157d28b4",
+    "rev": "a47a9b0ae70deb6566f3f14429472cde6841b407",
     "system": "x86_64-linux",
-    "version": "3.12.30"
+    "version": "3.12.31"
   },
   "lightcraft": {
     "attr": "default",
