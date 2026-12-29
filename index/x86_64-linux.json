@@ -320,6 +320,23 @@
     "system": "x86_64-linux",
     "version": "3.9.0"
   },
+  "espalier": {
+    "attr": "default",
+    "built_at": 1798531209,
+    "meta": {
+      "description": "Standalone Git native specs and plans CLI",
+      "mainProgram": "espalier"
+    },
+    "name": "espalier",
+    "outputs": {
+      "out": "/nix/store/v50gq1pj25lnjj5dh2pz12hpy0fv0ah1-espalier-0.1.0"
+    },
+    "pname": "espalier",
+    "repo": "RogerNavelsaker/nixpkg-espalier",
+    "rev": "84c8b6948bdc78e14687d59b98015ef0816a78b6",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
+  },
   "figcraft": {
     "attr": "default",
     "built_at": 1798499037,
@@ -599,6 +616,23 @@
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
+  "mycelium": {
+    "attr": "default",
+    "built_at": 1798531161,
+    "meta": {
+      "description": "Deterministic concept co-occurrence graph over Turso and Rhizome",
+      "mainProgram": "mycelium"
+    },
+    "name": "mycelium",
+    "outputs": {
+      "out": "/nix/store/za17gps0i2wgh6iik1pajcz2c06c4d65-mycelium-0.1.0"
+    },
+    "pname": "mycelium",
+    "repo": "RogerNavelsaker/nixpkg-mycelium",
+    "rev": "c31d45f2b80b9aab1816ade7b78e48a09ad080f8",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
+  },
   "nebula-commander": {
     "attr": "default",
     "built_at": 1798508822,
@@ -783,6 +817,23 @@
     "system": "x86_64-linux",
     "version": ""
   },
+  "scion": {
+    "attr": "default",
+    "built_at": 1798532891,
+    "meta": {
+      "description": "Git-native live-state handoff and session continuation CLI",
+      "mainProgram": "scion"
+    },
+    "name": "scion",
+    "outputs": {
+      "out": "/nix/store/kzphg5835cfvggk001cygg6z912fvy33-scion-0.1.0"
+    },
+    "pname": "scion",
+    "repo": "RogerNavelsaker/nixpkg-scion",
+    "rev": "11bcfccffea891ef38d9c775a57d816be2691a73",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
+  },
   "searxng": {
     "attr": "default",
     "built_at": 1798489808,
@@ -924,6 +975,23 @@
     "rev": "b3a3275892166b5ae86f41a09b6e2c347866870b",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
+  },
+  "truffle": {
+    "attr": "default",
+    "built_at": 1798531175,
+    "meta": {
+      "description": "Lexical and semantic search over local knowledge bases",
+      "mainProgram": "truffle"
+    },
+    "name": "truffle",
+    "outputs": {
+      "out": "/nix/store/43xxplk0v30m1xndb3yxl466dwnakic5-truffle-0.1.0"
+    },
+    "pname": "truffle",
+    "repo": "RogerNavelsaker/nixpkg-truffle",
+    "rev": "fc21530bf21018e525e4d144a40907e0faec3195",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
   },
   "valkey": {
     "attr": "default",
