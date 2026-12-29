@@ -17,7 +17,7 @@ if jq -e '[.nodes[]?.locked?.type? // empty] | any(. == "path")' flake.lock >/de
 links=$(git ls-files -s | awk '$1=="120000"{print $4}')
 [ -z "$links" ] || bad "tracked symlinks: $(echo "$links" | paste -sd' ')"
 
-# Legacy flake inputs (empty once scripts/drop-legacy-inputs.sh ran) and store-index entries.
+# Store-index entries (and any remaining flake inputs, if present).
 legacy=$(grep -oE '^    nixpkg-[a-z0-9-]+\.url' flake.nix | sed -E 's/^ +//; s/\.url$//' | sort)
 for f in index/*.json; do
   [ -e "$f" ] || continue
