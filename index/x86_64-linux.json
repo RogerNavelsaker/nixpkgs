@@ -94,7 +94,7 @@
   },
   "burrow": {
     "attr": "default",
-    "built_at": 1798489593,
+    "built_at": 1798508969,
     "meta": {
       "mainProgram": "burrow"
     },
@@ -104,7 +104,7 @@
     },
     "pname": "burrow",
     "repo": "RogerNavelsaker/nixpkg-burrow",
-    "rev": "890c016658c935fd4acdb24c88e6525477644f45",
+    "rev": "e9707d7246e7384f5a2c1444cb2eea91d1d5d5b8",
     "system": "x86_64-linux",
     "version": "0.3.15-r1"
   },
@@ -721,7 +721,7 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1798489798,
+    "built_at": 1798508961,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
@@ -731,7 +731,7 @@
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "b9a1b1bb504ac9b5920bc25f870a767aad793d4c",
+    "rev": "29cd7e60fd4b2b4d3d7397ca74d8015b689fb6b9",
     "system": "x86_64-linux",
     "version": "1.12.0-r4"
   },
