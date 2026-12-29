@@ -18,9 +18,6 @@
 
   inputs = {
     nixpkg-grist-cli.url = "github:RogerNavelsaker/nixpkg-grist-cli/e59299246f042256526dfc2ebe2e8e7fb9040c76";
-    nixpkg-gh-ops.url = "github:RogerNavelsaker/nixpkg-gh-ops";
-    nixpkg-wt-ops.url = "github:RogerNavelsaker/nixpkg-wt-ops";
-    nixpkg-orca-ops.url = "github:RogerNavelsaker/nixpkg-orca-ops";
   };
 
 
@@ -71,9 +68,6 @@
         fromLegacy // fromIndex;
     in {
       nixpkgs = builtins.listToAttrs (map (s: { name = s; value = forSystem s; }) systems);
-      packages.x86_64-linux.gh-ops = inputs.nixpkg-gh-ops.packages.x86_64-linux.gh-ops;
-      packages.x86_64-linux.wt-ops = inputs.nixpkg-wt-ops.packages.x86_64-linux.wt-ops;
-      packages.x86_64-linux.orca-ops = inputs.nixpkg-orca-ops.packages.x86_64-linux.orca-ops;
       packages.x86_64-linux.grist-community-image = inputs.nixpkg-grist-cli.packages.x86_64-linux.image;
       apps.x86_64-linux.grist-cli = inputs.nixpkg-grist-cli.apps.x86_64-linux.default;
     };
