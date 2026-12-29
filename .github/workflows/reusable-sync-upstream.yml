@@ -111,6 +111,10 @@ jobs:
       - name: Notify meta-flake
         if: steps.commit.outputs.changed == 'true'
         run: |
+          if [ -f .nixpkg-sync.json ] && jq -e '.meta_flake == false' .nixpkg-sync.json >/dev/null 2>&1; then
+            echo "meta_flake=false in .nixpkg-sync.json; skipping dispatch"
+            exit 0
+          fi
           if [ -z "$DISPATCH_TOKEN" ]; then echo "META_FLAKE_DISPATCH_TOKEN unset; skipping dispatch"; exit 0; fi
           GH_TOKEN="$DISPATCH_TOKEN" gh api repos/RogerNavelsaker/nixpkgs/dispatches \
             -f event_type=nixpkg-updated -f "client_payload[repo]=${GITHUB_REPOSITORY#*/}"

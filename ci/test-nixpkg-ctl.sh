@@ -140,4 +140,10 @@ ok "nixpkg-ctl: remove handles exclude and --archive"
 [ -f "$ADD_DIR/.github/workflows/ci.yml" ] || fail "sync-templates should ensure ci.yml exists"
 ok "nixpkg-ctl: sync-templates updates local repo"
 
+# 8. Test disable --opt-out-only and enable --opt-out with --dry-run
+"$WS/scripts/nixpkg-ctl.sh" --dry-run --yes disable demo --opt-out-only >/dev/null
+! grep -qxF "nixpkg-demo" "$WS/scripts/meta-flake-exclude.txt" || fail "disable --opt-out-only must not add to exclude"
+"$WS/scripts/nixpkg-ctl.sh" --dry-run --yes enable demo --opt-out >/dev/null
+ok "nixpkg-ctl: disable --opt-out-only and enable --opt-out work with --dry-run"
+
 echo "all nixpkg-ctl tests passed"

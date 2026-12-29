@@ -163,4 +163,10 @@ echo '{"alpha":{"system":"x86_64-linux","repo":"r","rev":"x","outputs":{"out":"/
 (cd "$C" && CHECK_OFFLINE=1 bash scripts/check-meta-flake.sh >"$ROOT/chk.out" 2>&1); rc=$?
 { [ "$rc" != 0 ] && grep -q 'invalid store index index/aarch64-linux.json' "$ROOT/chk.out"; } && ok "check: wrong-system index entry fails" || notok "check: invalid index" "$(cat "$ROOT/chk.out")"
 
+# ---- 7. publish-store-index.sh skips when .nixpkg-sync.json has meta_flake=false ----
+printf '{"meta_flake":false}\n' >"$ROOT/optout.json"
+SYNC_CONFIG="$ROOT/optout.json" REPO=RogerNavelsaker/nixpkg-foo bash "$HERE/publish-store-index.sh" "$M" >"$ROOT/optout.out" 2>&1 \
+  && grep -q 'skipping publish' "$ROOT/optout.out" \
+  && ok "publish: skips when meta_flake=false" || notok "publish: meta_flake=false skip" "$(cat "$ROOT/optout.out")"
+
 exit "$nfail"
