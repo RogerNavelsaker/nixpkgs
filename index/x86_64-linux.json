@@ -63,15 +63,15 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1798351176,
+    "built_at": 1798547672,
     "meta": {},
     "name": "bifrost",
     "outputs": {
-      "out": "/nix/store/61b1xivx00l0ln7a2gga2p6mzwn2rgkg-bifrost.tar.gz"
+      "out": "/nix/store/vpx6j66m0za6iakyx25p99zbp94yz3df-bifrost.tar.gz"
     },
     "pname": "bifrost",
     "repo": "RogerNavelsaker/nixpkg-bifrost",
-    "rev": "bfc9b4a5e22cf981ebb37e6bf1de3b5c97b62f5f",
+    "rev": "730afa313f17f65f2a80297a95d751bd7dbc1353",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -255,6 +255,23 @@
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
+  "den": {
+    "attr": "default",
+    "built_at": 1798544453,
+    "meta": {
+      "description": "Flox-style stacked Nix + direnv developer environment CLI",
+      "mainProgram": "den"
+    },
+    "name": "den",
+    "outputs": {
+      "out": "/nix/store/isr4whjnzbwpiij3vd19flr13jlgccyw-den-0.3.0"
+    },
+    "pname": "den",
+    "repo": "RogerNavelsaker/nixpkg-den",
+    "rev": "13f461bd5a65cefdf5afd91e3b0d510c7b536123",
+    "system": "x86_64-linux",
+    "version": "0.3.0"
+  },
   "designcraft": {
     "attr": "default",
     "built_at": 1798543785,
@@ -403,6 +420,23 @@
     "rev": "a2500fa6e0005d009baad07bbb1bb120c40f73eb",
     "system": "x86_64-linux",
     "version": "0.74.1"
+  },
+  "gh-ops": {
+    "attr": "default",
+    "built_at": 1798544430,
+    "meta": {
+      "description": "Fast GitHub CLI companion for multi-repo CI assessment, PR triage, and safe PR shipping",
+      "mainProgram": "gh-ops"
+    },
+    "name": "gh-ops",
+    "outputs": {
+      "out": "/nix/store/2kxv8304h1n5fbflm6nqrznbz4iwjn9q-gh-ops-0.1.0"
+    },
+    "pname": "gh-ops",
+    "repo": "RogerNavelsaker/nixpkg-gh-ops",
+    "rev": "061dce1e7c5729dae986f9f79dc32b2a56497af6",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
   },
   "gridcraft": {
     "attr": "default",
@@ -689,6 +723,23 @@
     "system": "x86_64-linux",
     "version": ""
   },
+  "orca-ops": {
+    "attr": "default",
+    "built_at": 1798544436,
+    "meta": {
+      "description": "Batch fan-out and cleanup companion for orca-ide",
+      "mainProgram": "orca-ops"
+    },
+    "name": "orca-ops",
+    "outputs": {
+      "out": "/nix/store/lparn0ih0ig6invsvq0msayl2qdcv5xd-orca-ops-0.1.0"
+    },
+    "pname": "orca-ops",
+    "repo": "RogerNavelsaker/nixpkg-orca-ops",
+    "rev": "f0d6ee2d609f09fa414139d829ae720618c3eac1",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
+  },
   "pdfcraft": {
     "attr": "default",
     "built_at": 1798543893,
@@ -708,7 +759,7 @@
   },
   "photocraft": {
     "attr": "default",
-    "built_at": 1798544041,
+    "built_at": 1798544692,
     "meta": {
       "description": "PhotoCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "photocraft"
@@ -719,7 +770,7 @@
     },
     "pname": "photocraft",
     "repo": "RogerNavelsaker/nixpkg-photocraft",
-    "rev": "baa9ac089f3b338d3654d7f4680f90c755652ea7",
+    "rev": "e3759109b6fe20601c083f6fefd7a3077816c076",
     "system": "x86_64-linux",
     "version": "0.25.0"
   },
@@ -1056,6 +1107,23 @@
     "rev": "8c07758377846cdc0d38c27f246b768d654f1845",
     "system": "x86_64-linux",
     "version": "0.22.0"
+  },
+  "wt-ops": {
+    "attr": "default",
+    "built_at": 1798544431,
+    "meta": {
+      "description": "Parallel worktree hygiene and cleanup companion",
+      "mainProgram": "wt-ops"
+    },
+    "name": "wt-ops",
+    "outputs": {
+      "out": "/nix/store/rrl9in6fin4qkcg1g5clyckdwc43w1zc-wt-ops-0.1.0"
+    },
+    "pname": "wt-ops",
+    "repo": "RogerNavelsaker/nixpkg-wt-ops",
+    "rev": "c78d4d9f2c00a99eac789eeadf482d0e99fea88b",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
   },
   "xberg": {
     "attr": "default",
