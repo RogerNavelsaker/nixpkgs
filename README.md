@@ -11,6 +11,11 @@ The public output is a flat set of first-party packages, named after their packa
 nix build .#nixpkgs.x86_64-linux.browser-cli
 nix build .#nixpkgs.x86_64-linux.mulch
 nix build .#nixpkgs.x86_64-linux.seeds
+nix build .#nixpkgs.x86_64-linux.canopy
+nix build .#nixpkgs.x86_64-linux.scion
+nix build .#nixpkgs.x86_64-linux.espalier
+nix build .#nixpkgs.x86_64-linux.truffle
+nix build .#nixpkgs.x86_64-linux.mycelium
 nix build .#nixpkgs.x86_64-linux.terrarium
 nix build .#nixpkgs.x86_64-linux.grist-cli
 nix run .#grist-cli
@@ -33,7 +38,7 @@ nix flake check
 
 ## Store-path index
 
-Packages are served as fake derivations from `index/<system>.json`, built from each repo's `store-index` release asset and substitutable from `rogernavelsaker.cachix.org`. See [docs/store-index.md](docs/store-index.md). The `nixpkg-*` flake inputs below remain only as a fallback until rollout completes.
+Packages are served as fake derivations from `index/<system>.json`, built from each repo's `store-index` release asset and substitutable from `rogernavelsaker.cachix.org`. The seven suite packages (seeds, mulch, canopy, scion, espalier, truffle, and mycelium) are indexed for `x86_64-linux`; other systems appear only when their repositories publish matching store-index assets. See [docs/store-index.md](docs/store-index.md). The `nixpkg-*` flake inputs below remain only as a fallback until rollout completes.
 
 ## Repository conventions
 
