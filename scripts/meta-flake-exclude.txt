@@ -19,3 +19,5 @@ nixpkg-repo-updater
 nixpkg-simultaneous-launch-button
 nixpkg-toon-rust
 nixpkg-ultimate-bug-scanner
+# nixpkg-litellm: archived: bundled in ~/.cache/repo-archives/nixpkg-litellm-bundle.zip
+nixpkg-litellm
