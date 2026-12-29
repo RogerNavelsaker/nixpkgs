@@ -127,20 +127,20 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1798570192,
+    "built_at": 1798585646,
     "meta": {
       "description": "Git-native prompt composition CLI",
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/zv98vb8zjdn4nz3lzi74srwjb5pjrz0p-canopy-0.1.0-a02b168d"
+      "out": "/nix/store/zsqizwikjf495hfdwapa3krffyibfbii-canopy-0.1.0-11a5c95b"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "01da9d2ed4b2440b5fcdefbd6358a5fb5a916f01",
+    "rev": "07db8711e37e45d0a27abedd0cd1b66d789acbbd",
     "system": "x86_64-linux",
-    "version": "0.1.0-a02b168d"
+    "version": "0.1.0-11a5c95b"
   },
   "caveman": {
     "attr": "default",
@@ -257,18 +257,18 @@
   },
   "den": {
     "attr": "default",
-    "built_at": 1798573622,
+    "built_at": 1798585669,
     "meta": {
       "description": "Flox-style stacked Nix + direnv developer environment CLI",
       "mainProgram": "den"
     },
     "name": "den",
     "outputs": {
-      "out": "/nix/store/s1prp1dngdp26zgqkliqf8iavwkjg9lm-den-0.3.0"
+      "out": "/nix/store/6p7qgagg83w1g7ifbmbv5p6gw19ha5pn-den-0.3.0"
     },
     "pname": "den",
     "repo": "RogerNavelsaker/nixpkg-den",
-    "rev": "7cdd0fed7f31e61f6b16cd31ced192b08c41d4e0",
+    "rev": "d8c5527092c7c39506898ba1aa003a3c6671a35c",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -339,20 +339,20 @@
   },
   "espalier": {
     "attr": "default",
-    "built_at": 1798570508,
+    "built_at": 1798585650,
     "meta": {
       "description": "Standalone Git native specs and plans CLI",
       "mainProgram": "espalier"
     },
     "name": "espalier",
     "outputs": {
-      "out": "/nix/store/g66j01jm65l2yngq1qp02rdnqa1pcq82-espalier-0.1.0-d88f4dad"
+      "out": "/nix/store/v3r3y961ab0rjc1f409az0vk5is0gp7f-espalier-0.1.0-1c1cd200"
     },
     "pname": "espalier",
     "repo": "RogerNavelsaker/nixpkg-espalier",
-    "rev": "0b0ad391438a39d7cc0262e060b1afd21513e162",
+    "rev": "53b13257d617a7d9e0412bfb89d6ee97593b12be",
     "system": "x86_64-linux",
-    "version": "0.1.0-d88f4dad"
+    "version": "0.1.0-1c1cd200"
   },
   "figcraft": {
     "attr": "default",
@@ -423,18 +423,18 @@
   },
   "gh-ops": {
     "attr": "default",
-    "built_at": 1798576290,
+    "built_at": 1798585584,
     "meta": {
       "description": "Fast GitHub CLI companion for multi-repo CI assessment, PR triage, and safe PR shipping",
       "mainProgram": "gh-ops"
     },
     "name": "gh-ops",
     "outputs": {
-      "out": "/nix/store/1z4445rxirahahivj6k6yc2kgbb30rj5-gh-ops-0.1.0"
+      "out": "/nix/store/vfx22z0dp7r8m3q4cph59lj2y5wfsygr-gh-ops-0.1.0"
     },
     "pname": "gh-ops",
     "repo": "RogerNavelsaker/nixpkg-gh-ops",
-    "rev": "d8ad0c1ebae3bdc5e6c2229244d4111a0885022e",
+    "rev": "3921d537cf69772275b09bd0b2965c539204206c",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -638,37 +638,37 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1798569929,
+    "built_at": 1798585625,
     "meta": {
       "description": "Git-native structured expertise store with Turso index over JSONL",
       "mainProgram": "mulch"
     },
     "name": "mulch",
     "outputs": {
-      "out": "/nix/store/vr2psdkzxgwb39alv28l2imcxshii4zz-mulch-0.1.0-d77cc2af"
+      "out": "/nix/store/rbwspa73c01z76idfllanlcxpfkjblyf-mulch-0.1.0-0b0365b0"
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "8c09dd648be6f7d6c86d7bc8dbc306fbd82080c6",
+    "rev": "ec7897138ce4f7a533df238db7a1bef56ad0f324",
     "system": "x86_64-linux",
-    "version": "0.1.0-d77cc2af"
+    "version": "0.1.0-0b0365b0"
   },
   "mycelium": {
     "attr": "default",
-    "built_at": 1798573901,
+    "built_at": 1798585834,
     "meta": {
       "description": "Deterministic concept co-occurrence graph over Turso and Rhizome",
       "mainProgram": "mycelium"
     },
     "name": "mycelium",
     "outputs": {
-      "out": "/nix/store/6dd2kyzd5ahqzb2b8vdj3i6cbwicl3la-mycelium-0.1.0-d978a6a9"
+      "out": "/nix/store/xrr714x2za6akmd837s47lzsfvpp2qm1-mycelium-0.1.0-342f20c5"
     },
     "pname": "mycelium",
     "repo": "RogerNavelsaker/nixpkg-mycelium",
-    "rev": "74ba1ffa41be89c9a02028460229e2c1594348b8",
+    "rev": "73d645c24459bcb9513e2e6432cc8c3a32a6ce57",
     "system": "x86_64-linux",
-    "version": "0.1.0-d978a6a9"
+    "version": "0.1.0-342f20c5"
   },
   "nebula-commander": {
     "attr": "default",
@@ -742,18 +742,18 @@
   },
   "orca-ops": {
     "attr": "default",
-    "built_at": 1798576269,
+    "built_at": 1798585540,
     "meta": {
       "description": "Batch fan-out and cleanup companion for orca-ide",
       "mainProgram": "orca-ops"
     },
     "name": "orca-ops",
     "outputs": {
-      "out": "/nix/store/yp50ff2mkvqzl9zdcclsd1iglghp0rxk-orca-ops-0.1.0"
+      "out": "/nix/store/chcz1gxnikg2j1n4y6wlndmaa7b8kvd7-orca-ops-0.1.0"
     },
     "pname": "orca-ops",
     "repo": "RogerNavelsaker/nixpkg-orca-ops",
-    "rev": "7bd1ffb425fea098d6c0d660fa0da32d824eadbd",
+    "rev": "66bb0592938f92c02b1d8796aabbb9da62a0919d",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -873,20 +873,20 @@
   },
   "scion": {
     "attr": "default",
-    "built_at": 1798569934,
+    "built_at": 1798585632,
     "meta": {
       "description": "Git-native live-state handoff and session continuation CLI",
       "mainProgram": "scion"
     },
     "name": "scion",
     "outputs": {
-      "out": "/nix/store/wkyw1d6j6nwf2hpvpq0x6b8bvj9mnd0a-scion-0.1.0-d1f97548"
+      "out": "/nix/store/j11xamg1z5dkww99d26zrcfjxplvh6la-scion-0.1.0-5a19b631"
     },
     "pname": "scion",
     "repo": "RogerNavelsaker/nixpkg-scion",
-    "rev": "482721e745fc3810f052cd9dc1d6a55b42e577dd",
+    "rev": "262cd938986ed3925bf544bfb23677433b110da9",
     "system": "x86_64-linux",
-    "version": "0.1.0-d1f97548"
+    "version": "0.1.0-5a19b631"
   },
   "searxng": {
     "attr": "default",
@@ -904,20 +904,20 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1798570517,
+    "built_at": 1798585637,
     "meta": {
       "description": "Git-native issue tracker with Turso index over JSONL",
       "mainProgram": "seeds"
     },
     "name": "seeds",
     "outputs": {
-      "out": "/nix/store/zzd45lz11pq0pndgfrra84ah8zzkqmzk-seeds-0.1.0-3fdb291d"
+      "out": "/nix/store/lwd8gck61319zl9yx69720hwi32si4jv-seeds-0.1.0-08f8e8ae"
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "e861d563a3d9e620f8f1016acd33a0b1f913fab9",
+    "rev": "00174b5020129e0ca44513cb7a95ea92b97356f2",
     "system": "x86_64-linux",
-    "version": "0.1.0-3fdb291d"
+    "version": "0.1.0-08f8e8ae"
   },
   "smallstep-ca": {
     "attr": "default",
@@ -1144,18 +1144,18 @@
   },
   "wt-ops": {
     "attr": "default",
-    "built_at": 1798576265,
+    "built_at": 1798585536,
     "meta": {
       "description": "Parallel worktree hygiene and cleanup companion",
       "mainProgram": "wt-ops"
     },
     "name": "wt-ops",
     "outputs": {
-      "out": "/nix/store/bk07bnvbvs4x09c0js4ylpv3sggph0gr-wt-ops-0.1.0"
+      "out": "/nix/store/x57s1029xff3mq2lxxypvk5124car97b-wt-ops-0.1.0"
     },
     "pname": "wt-ops",
     "repo": "RogerNavelsaker/nixpkg-wt-ops",
-    "rev": "8480fbac9cae4ee81d67b21a84e74832c882719d",
+    "rev": "5c9d3f4159fbe9c2203087602a78bb41f5b68544",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
