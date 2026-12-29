@@ -63,7 +63,7 @@
   },
   "bifrost": {
     "attr": "default",
-    "built_at": 1798547672,
+    "built_at": 1798574999,
     "meta": {},
     "name": "bifrost",
     "outputs": {
@@ -71,7 +71,7 @@
     },
     "pname": "bifrost",
     "repo": "RogerNavelsaker/nixpkg-bifrost",
-    "rev": "730afa313f17f65f2a80297a95d751bd7dbc1353",
+    "rev": "492b300a29529fa951cd6b991f01bf8b7ca6200a",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -322,7 +322,7 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1798543790,
+    "built_at": 1798574902,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
@@ -333,7 +333,7 @@
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "d3ccccb0364ee732ac5cd0480398a1bc236f41f1",
+    "rev": "38cb496172371746f325023b831c7c6e85644b57",
     "system": "x86_64-linux",
     "version": "3.9.0"
   },
@@ -390,7 +390,7 @@
   },
   "flyscrape": {
     "attr": "default",
-    "built_at": 1798543831,
+    "built_at": 1798574956,
     "meta": {
       "description": "Flyscrape is a command-line web scraping tool designed for those without advanced programming skills."
     },
@@ -400,7 +400,7 @@
     },
     "pname": "flyscrape",
     "repo": "RogerNavelsaker/nixpkg-flyscrape",
-    "rev": "f71cc8bfae33f02880c16bd9f7dbf957d00ec42a",
+    "rev": "c237f713522f06aaa7cf129cbf992147f3158ad9",
     "system": "x86_64-linux",
     "version": "0.9.0"
   },
@@ -714,7 +714,7 @@
   },
   "officeparser": {
     "attr": "default",
-    "built_at": 1798543908,
+    "built_at": 1798575019,
     "meta": {},
     "name": "officeparser",
     "outputs": {
@@ -722,7 +722,7 @@
     },
     "pname": "officeparser",
     "repo": "RogerNavelsaker/nixpkg-officeparser",
-    "rev": "ae887a64838f50a73905198f4668bcd3eff9b941",
+    "rev": "3badbd390973348c9e979028c23bd910577f1d79",
     "system": "x86_64-linux",
     "version": "8.9.1-r1"
   },
