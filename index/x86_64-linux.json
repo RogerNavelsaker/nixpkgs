@@ -77,7 +77,7 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1798543777,
+    "built_at": 1798574210,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
@@ -88,7 +88,7 @@
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "0987d2309d543bb062e5718a7b004c874be772bd",
+    "rev": "226e8d6a23a00d75c9e59d50fe2eef7e5e2899e2",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -175,7 +175,7 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1798543781,
+    "built_at": 1798574190,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
@@ -186,13 +186,13 @@
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "29e0b9ad660ffc8abd155f2c12914e43d41a761a",
+    "rev": "4cd0c20fcddbcf86d77aff3e62000b67abb72b14",
     "system": "x86_64-linux",
     "version": "1.4.0"
   },
   "codex": {
     "attr": "default",
-    "built_at": 1798543779,
+    "built_at": 1798574187,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
@@ -203,7 +203,7 @@
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "9267f0f73395890863b0ea6c073e8e7e1aea7537",
+    "rev": "8c8cdd32b7fb910ae86e36b05d684ae0139932b9",
     "system": "x86_64-linux",
     "version": "0.180.0"
   },
@@ -491,7 +491,7 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1798543870,
+    "built_at": 1798574199,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
@@ -502,7 +502,7 @@
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "5fd543cfe3c4547f8ac6d032169217cf90279597",
+    "rev": "933e50eef169d57ec516eaf533c6d9337dca739a",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
@@ -525,7 +525,7 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1798543846,
+    "built_at": 1798574340,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
@@ -536,7 +536,7 @@
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "415050f4a23a9f92bb03c835182ab15c5dbcdd20",
+    "rev": "e118b94606f0b7cd2c694dadcdb74273262503af",
     "system": "x86_64-linux",
     "version": "6.59.0"
   },
@@ -843,7 +843,7 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1798543838,
+    "built_at": 1798574342,
     "meta": {
       "mainProgram": "plot"
     },
@@ -853,7 +853,7 @@
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "37f8102415b33a68a34709629d6e832d4c41500c",
+    "rev": "680aa69b2498c269866e11ae8142d05916ff3105",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
@@ -983,7 +983,7 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1798543879,
+    "built_at": 1798574351,
     "meta": {
       "mainProgram": "terrarium"
     },
@@ -993,13 +993,13 @@
     },
     "pname": "terrarium",
     "repo": "RogerNavelsaker/nixpkg-terrarium",
-    "rev": "8550726d7e1b211be920a1c3e60858644aacf722",
+    "rev": "d8df9b2450dd4aecae1c721c99ec9fde5a8e9fa8",
     "system": "x86_64-linux",
     "version": "0.1.0-r1"
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1798543863,
+    "built_at": 1798574232,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
@@ -1010,13 +1010,13 @@
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "6172cdc27aeea0fc74ebe5e95944da06dc81f777",
+    "rev": "dc8f41ded850d59ce82377c4173f559db32a5376",
     "system": "x86_64-linux",
     "version": "4.0.7"
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1798543847,
+    "built_at": 1798574378,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
@@ -1027,13 +1027,13 @@
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "0266bdad72ad152dd13a88e3f11c16682b20e63b",
+    "rev": "3febf54cee5a97ae5a8591c1c205b4019e0fc845",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1798543920,
+    "built_at": 1798574360,
     "meta": {
       "mainProgram": "trellis"
     },
@@ -1043,7 +1043,7 @@
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "f06883e9e3bce8856eda5641481151a16ef97919",
+    "rev": "6eba322f78ba253d2c47c107b7aca8911e3ef37d",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
