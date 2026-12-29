@@ -8,6 +8,12 @@ set -euo pipefail
 manifest=${1:?usage: publish-store-index.sh <manifest.json>}
 : "${REPO:?REPO required}"
 TAG=${TAG:-store-index}
+SYNC_CONFIG=${SYNC_CONFIG:-.nixpkg-sync.json}
+
+if [ -f "$SYNC_CONFIG" ] && jq -e '.meta_flake == false' "$SYNC_CONFIG" >/dev/null 2>&1; then
+  echo "publish-store-index: skipping publish ($SYNC_CONFIG has meta_flake=false)" >&2
+  exit 0
+fi
 
 jq -e '(.system | type == "string" and length > 0) and (.rev | type == "string" and length > 0)
   and (.outputs | type == "object" and length > 0 and all(.[]; startswith("/nix/store/")))' "$manifest" >/dev/null \

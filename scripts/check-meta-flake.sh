@@ -37,9 +37,9 @@ fi
 remote=$(gh repo list "$OWNER" --limit 500 --json name,isArchived,visibility \
   --jq '.[] | select(.name | startswith("nixpkg-")) | select(.isArchived | not) | select(.visibility == "PUBLIC" or env.INCLUDE_PRIVATE == "1") | .name' | sort)
 [ -n "$remote" ] || { echo "FAIL: no remote nixpkg-* repos found" >&2; exit 1; }
-if [ -f scripts/meta-flake-exclude.txt ]; then
-  remote=$(comm -23 <(echo "$remote") <(grep -vE '^(#|$)' scripts/meta-flake-exclude.txt | sort))
-fi
+# shellcheck source=scripts/lib-meta-exclude.sh
+source scripts/lib-meta-exclude.sh
+remote=$(printf '%s\n' "$remote" | filter_meta_flake_repos "$OWNER" "scripts/meta-flake-exclude.txt")
 
 missing=$(comm -13 <(echo "$inputs") <(echo "$remote"))
 stale=$(comm -23 <(echo "$inputs") <(echo "$remote"))

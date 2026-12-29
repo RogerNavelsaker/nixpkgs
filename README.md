@@ -55,7 +55,7 @@ Packages are served as fake derivations from `index/<system>.json`, built from e
 
 ## Remote-only sync
 
-Inputs are `github:RogerNavelsaker/nixpkg-*` only: no `path:` inputs and no tracked symlinks to local folders. `scripts/meta-flake-exclude.txt` lists repos skipped on purpose (private or broken); private repos are excluded by default because Nix cannot fetch them without a token.
+Inputs are `github:RogerNavelsaker/nixpkg-*` only: no `path:` inputs and no tracked symlinks to local folders. `scripts/meta-flake-exclude.txt` lists repos skipped on purpose (private, archived, or broken); private repos are excluded by default because Nix cannot fetch them without a token. Individual child repos can also opt out by setting `"meta_flake": false` in their `.nixpkg-sync.json` (default `true` when absent), which skips `store-index` release publishing, `nixpkg-updated` dispatches, and meta-flake inclusion. Use `scripts/nixpkg-ctl.sh disable <name> --opt-out` (or `--opt-out-only`) and `enable <name> --opt-out` to manage this.
 
 - `scripts/sync-meta-flake.sh` lists public, non-archived remote `nixpkg-*` repos (`gh repo list`), adds missing inputs, drops stale ones, and runs `nix flake update` for those inputs only. The root `nixpkgs` pin stays untouched.
 - `scripts/check-meta-flake.sh` fails on missing/stale inputs, `path:` inputs, tracked symlinks, or lock revs older than the remote HEAD by more than `CHECK_WINDOW_HOURS` (default 24). `CHECK_OFFLINE=1` skips the remote checks.

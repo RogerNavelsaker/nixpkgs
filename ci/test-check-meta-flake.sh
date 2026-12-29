@@ -7,6 +7,7 @@ trap 'rm -rf "$ROOT"' EXIT
 REPO="$ROOT/repo"
 mkdir -p "$REPO/index" "$REPO/scripts" "$ROOT/bin"
 cp "$HERE/../scripts/check-meta-flake.sh" "$REPO/scripts/check-meta-flake.sh"
+cp "$HERE/../scripts/lib-meta-exclude.sh" "$REPO/scripts/lib-meta-exclude.sh"
 cat >"$REPO/flake.nix" <<'EOF'
 {
   inputs = {};
@@ -103,5 +104,20 @@ expect_fail 'strict mode rejects stale revision' 'tracked revision lags' env
 
 write_entry aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa '{}'
 expect_fail 'malformed index remains a hard failure' 'invalid store index' env CHECK_OFFLINE=1
+
+# Test per-repo .nixpkg-sync.json "meta_flake": false opt-out via filter_meta_flake_repos
+cat > "$ROOT/bin/gh" <<'GH'
+#!/usr/bin/env bash
+if [ "$1 $2" = "api graphql" ]; then
+  printf '{"data":{"r0":{"object":{"text":"{\\"meta_flake\\":true}"}},"r1":{"object":{"text":"{\\"meta_flake\\":false}"}}}}\n'
+  exit 0
+fi
+exit 0
+GH
+chmod +x "$ROOT/bin/gh"
+source "$REPO/scripts/lib-meta-exclude.sh"
+filtered=$(printf 'nixpkg-demo\nnixpkg-optedout\n' | filter_meta_flake_repos RogerNavelsaker "$REPO/nonexistent-exclude.txt")
+[ "$filtered" = "nixpkg-demo" ] || { echo "FAIL: expected nixpkg-optedout to be filtered, got: $filtered" >&2; exit 1; }
+echo "ok    per-repo meta_flake=false opt-out filtered"
 
 echo 'all meta-flake freshness tests passed'

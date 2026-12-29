@@ -22,7 +22,9 @@ if [ -n "${STORE_INDEX_REPOS:-}" ]; then
 else
   repos=$(gh repo list "$OWNER" --limit 500 --json name,isArchived,visibility \
     --jq '.[] | select(.name | startswith("nixpkg-")) | select(.isArchived | not) | select(.visibility == "PUBLIC" or env.INCLUDE_PRIVATE == "1") | .name' | sort)
-  [ -z "$repos" ] || [ ! -f "$EXCLUDE_FILE" ] || repos=$(comm -23 <(echo "$repos") <(grep -vE '^(#|$)' "$EXCLUDE_FILE" | sort))
+  # shellcheck source=scripts/lib-meta-exclude.sh
+  source scripts/lib-meta-exclude.sh
+  repos=$(printf '%s\n' "$repos" | filter_meta_flake_repos "$OWNER" "$EXCLUDE_FILE")
 fi
 [ -n "$repos" ] || { echo "no nixpkg-* repos found" >&2; exit 1; }
 

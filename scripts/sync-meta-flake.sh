@@ -14,9 +14,9 @@ token="${GH_TOKEN:-${GITHUB_TOKEN:-$(gh auth token 2>/dev/null || true)}}"
 remote=$(gh repo list "$OWNER" --limit 500 --json name,isArchived,visibility \
   --jq '.[] | select(.name | startswith("nixpkg-")) | select(.isArchived | not) | select(.visibility == "PUBLIC" or env.INCLUDE_PRIVATE == "1") | .name' | sort)
 EXCLUDE_FILE=scripts/meta-flake-exclude.txt
-if [ -f "$EXCLUDE_FILE" ]; then
-  remote=$(comm -23 <(echo "$remote") <(grep -vE '^(#|$)' "$EXCLUDE_FILE" | sort))
-fi
+# shellcheck source=scripts/lib-meta-exclude.sh
+source scripts/lib-meta-exclude.sh
+remote=$(printf '%s\n' "$remote" | filter_meta_flake_repos "$OWNER" "$EXCLUDE_FILE")
 [ -n "$remote" ] || { echo "no remote nixpkg-* repos found" >&2; exit 1; }
 
 current=$(grep -oE '^    nixpkg-[a-z0-9-]+\.url' "$FLAKE" | sed -E 's/^ +//; s/\.url$//' | sort)

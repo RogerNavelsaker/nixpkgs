@@ -323,14 +323,71 @@ EOF
   fi
 }
 
+set_child_meta_flake() {
+  local pkg_repo=$1 val=$2
+  local gh_repo="$OWNER/$pkg_repo"
+  if [ "$DRY_RUN" = true ]; then
+    log "[dry-run] set meta_flake=$val in $gh_repo/.nixpkg-sync.json"
+    return 0
+  fi
+
+  local local_dir="$ROOT_DIR/../$pkg_repo"
+  local cfg="$local_dir/.nixpkg-sync.json"
+  if [ -d "$local_dir/.git" ] && [ -f "$cfg" ]; then
+    local tmp
+    tmp=$(mktemp)
+    jq --argjson v "$val" '. + {meta_flake: $v}' "$cfg" >"$tmp" && mv "$tmp" "$cfg"
+    if ! git -C "$local_dir" diff --quiet -- .nixpkg-sync.json; then
+      git -C "$local_dir" add .nixpkg-sync.json
+      git -C "$local_dir" commit -m "chore: set meta_flake=$val in .nixpkg-sync.json"
+      git -C "$local_dir" push
+      log "updated $cfg (meta_flake=$val)"
+    else
+      log "$cfg already has meta_flake=$val"
+    fi
+    return 0
+  fi
+
+  local tmpdir
+  tmpdir=$(mktemp -d)
+  if ! gh repo clone "$gh_repo" "$tmpdir/repo" -- --depth=1 >/dev/null 2>&1; then
+    rm -rf "$tmpdir"
+    die "failed to clone $gh_repo"
+  fi
+  cfg="$tmpdir/repo/.nixpkg-sync.json"
+  if [ ! -f "$cfg" ]; then
+    rm -rf "$tmpdir"
+    log "WARN: $gh_repo has no .nixpkg-sync.json; skipping opt-out update"
+    return 0
+  fi
+  jq --argjson v "$val" '. + {meta_flake: $v}' "$cfg" >"$tmpdir/cfg.json" && mv "$tmpdir/cfg.json" "$cfg"
+  if git -C "$tmpdir/repo" diff --quiet -- .nixpkg-sync.json; then
+    rm -rf "$tmpdir"
+    log "$gh_repo/.nixpkg-sync.json already has meta_flake=$val"
+    return 0
+  fi
+  local branch="chore/meta-flake-$val"
+  git -C "$tmpdir/repo" checkout -b "$branch" >/dev/null 2>&1
+  git -C "$tmpdir/repo" add .nixpkg-sync.json
+  git -C "$tmpdir/repo" commit -m "chore: set meta_flake=$val in .nixpkg-sync.json" >/dev/null
+  git -C "$tmpdir/repo" push -u origin "$branch" >/dev/null
+  gh pr create -R "$gh_repo" --head "$branch" \
+    --title "chore: set meta_flake=$val in .nixpkg-sync.json" \
+    --body "Automated update via \`nixpkg-ctl.sh\`." >/dev/null
+  rm -rf "$tmpdir"
+  log "opened PR on $gh_repo setting meta_flake=$val"
+}
+
 cmd_disable() {
-  local name="" reason="" disable_workflows=false
+  local name="" reason="" disable_workflows=false opt_out=false opt_out_only=false
   while [ $# -gt 0 ]; do
     case "$1" in
       --reason) reason=${2:?missing --reason}; shift 2 ;;
       --disable-workflows) disable_workflows=true; shift ;;
+      --opt-out) opt_out=true; shift ;;
+      --opt-out-only) opt_out=true; opt_out_only=true; shift ;;
       -h|--help)
-        echo "Usage: nixpkg-ctl.sh disable <name> [--reason <text>] [--disable-workflows]"
+        echo "Usage: nixpkg-ctl.sh disable <name> [--reason <text>] [--disable-workflows] [--opt-out] [--opt-out-only]"
         return 0
         ;;
       -*) die "unknown option for disable: $1" ;;
@@ -349,7 +406,12 @@ cmd_disable() {
 
   confirm "Disable $pkg_repo in meta-flake?"
 
-  add_to_exclude "$pkg_repo" "$reason"
+  if [ "$opt_out_only" != true ]; then
+    add_to_exclude "$pkg_repo" "$reason"
+  fi
+  if [ "$opt_out" = true ]; then
+    set_child_meta_flake "$pkg_repo" false
+  fi
   remove_from_index "$short"
   remove_from_flake_nix "$pkg_repo"
 
@@ -366,14 +428,15 @@ cmd_disable() {
 }
 
 cmd_enable() {
-  local name="" enable_workflows=false trigger_ci=false sync_index=false
+  local name="" enable_workflows=false trigger_ci=false sync_index=false opt_out=false
   while [ $# -gt 0 ]; do
     case "$1" in
       --enable-workflows) enable_workflows=true; shift ;;
       --trigger-ci) trigger_ci=true; shift ;;
       --sync-index) sync_index=true; shift ;;
+      --opt-out) opt_out=true; shift ;;
       -h|--help)
-        echo "Usage: nixpkg-ctl.sh enable <name> [--enable-workflows] [--trigger-ci] [--sync-index]"
+        echo "Usage: nixpkg-ctl.sh enable <name> [--enable-workflows] [--trigger-ci] [--sync-index] [--opt-out]"
         return 0
         ;;
       -*) die "unknown option for enable: $1" ;;
@@ -393,6 +456,9 @@ cmd_enable() {
   confirm "Enable $pkg_repo in meta-flake?"
 
   remove_from_exclude "$pkg_repo"
+  if [ "$opt_out" = true ]; then
+    set_child_meta_flake "$pkg_repo" true
+  fi
 
   if [ "$enable_workflows" = true ]; then
     if [ "$DRY_RUN" = true ]; then
