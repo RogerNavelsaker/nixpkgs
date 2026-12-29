@@ -58,7 +58,7 @@ mkdir -p "$ROOT/m" && (cd "$ROOT/m" && git init -q) && bash "$HERE/migrate-repo.
 # cron minute hashes the origin repo name, not the checkout dir name
 mkdir -p "$ROOT/central-sync" && (cd "$ROOT/central-sync" && git init -q && git remote add origin https://example.invalid/RogerNavelsaker/nixpkg-cadcraft.git) && bash "$HERE/migrate-repo.sh" "$ROOT/central-sync" >/dev/null
 want=$(( $(printf '%s' nixpkg-cadcraft | cksum | cut -d' ' -f1) % 60 ))
-grep -qE "cron: \"$want " "$ROOT/central-sync/.github/workflows/sync-upstream.yml" && echo "ok    migrate-repo cron minute from origin name" || { echo "NOTOK migrate origin-name minute (want $want)"; nfail=1; }
+grep -qE "cron: \"$want " "$ROOT/central-sync/.github/workflows/refresh-lock.yml" && echo "ok    migrate-repo cron minute from origin name" || { echo "NOTOK migrate origin-name minute (want $want)"; nfail=1; }
 # github-release drift: latest release without assets skips; with assets fails
 mkdir -p "$ROOT/stub"
 printf '#!/usr/bin/env bash\ncase "$*" in *assets*) echo "$STUB_ASSETS";; *) echo v1.2.4;; esac\n' > "$ROOT/stub/gh"; chmod +x "$ROOT/stub/gh"
