@@ -440,7 +440,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1798543830,
+    "built_at": 1798575999,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -451,7 +451,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "d3d683a3ef3182ac74558989abff27887cf748d4",
+    "rev": "5b18106fbd1fe1cddbe86ec0bc9da240ce2d228d",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
