@@ -35,18 +35,12 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: nix shell nixpkgs#jq -c scripts/build-store-index.sh
-      - name: Sync legacy nixpkg-* inputs (only while flake.nix still has them)
-        id: legacy
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if grep -q '^    nixpkg-[a-z0-9-]*\.url' flake.nix; then scripts/sync-meta-flake.sh; else echo "no legacy inputs"; fi
       - name: nix flake check
         run: nix flake check --accept-flake-config
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: sync nixpkg-* ${{ steps.index.outputs.summary || 'store index' }}${{ steps.legacy.outputs.summary && format('; inputs {0}', steps.legacy.outputs.summary) || '' }}"
-          file_pattern: flake.nix flake.lock index/*.json
+          commit_message: "chore: sync nixpkg-* ${{ steps.index.outputs.summary || 'store index' }}"
+          file_pattern: index/*.json
       - name: strict scheduled freshness check
         if: github.event_name == 'schedule'
         env:

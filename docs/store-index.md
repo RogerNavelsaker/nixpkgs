@@ -28,18 +28,6 @@ fetching or evaluating 60+ package flakes.
 - Evaluating a fake outPath under non-read-only `nix eval` realises it (substitutes from Cachix). That is
   intended; use `--read-only` to inspect context only.
 
-## Legacy inputs
-
-The 62 `nixpkg-*` flake inputs (+ `nixpkgs`) remain as a **fallback** for packages without an index entry,
-so consumers keep working during rollout. Index entries take precedence. Once every active repo publishes:
-
-```sh
-scripts/drop-legacy-inputs.sh   # strips inputs, relocks (inputs = { })
-scripts/check-meta-flake.sh
-```
-
-`sync-meta-flake.sh` then exits early; the sync workflow skips it when no legacy inputs remain.
-
 ## Caller permissions
 
 Callers' `permissions:` cap the reusable workflow. `ci/templates/ci.yml` now grants `contents: write`
