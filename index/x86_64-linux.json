@@ -158,7 +158,7 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1798543772,
+    "built_at": 1798574386,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -169,7 +169,7 @@
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "d4bf0870df2ba5cf1cf4a07c7c7f3b37ba2497e9",
+    "rev": "d032d5b534746c4bdcdac3b66b0982100a61538e",
     "system": "x86_64-linux",
     "version": "2.1.358"
   },
@@ -223,7 +223,7 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1798543781,
+    "built_at": 1798574395,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
@@ -234,7 +234,7 @@
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "eb3eef4e973ee8db5fd6ae59e25b4e32cdfd09db",
+    "rev": "58101b5fcfea17f46efd95587492255de1e1a63a",
     "system": "x86_64-linux",
     "version": "2.2.0"
   },
@@ -305,7 +305,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1798543787,
+    "built_at": 1798574498,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -316,7 +316,7 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "77fec3e72f362e6f769af2798a23454b39d2788a",
+    "rev": "419679c52abc17dc56d29bfaf8af375a06643266",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
@@ -542,7 +542,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1798543840,
+    "built_at": 1798574446,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -553,7 +553,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "ed919a82d634d6caa6c9a3d0a57709c5c8707ec1",
+    "rev": "500c69c50db6956404caccb22db5a0b86c19a141",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -593,7 +593,7 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1798543858,
+    "built_at": 1798574480,
     "meta": {},
     "name": "linehash",
     "outputs": {
@@ -601,7 +601,7 @@
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "201954da23a0c78d67d8c54bfc980a98f03277fc",
+    "rev": "5fccac8c40ca816ff0979ac635c325e552b8a2a6",
     "system": "x86_64-linux",
     "version": "0.1.0-b6cbdf1"
   },
@@ -621,7 +621,7 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1798543826,
+    "built_at": 1798574523,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
@@ -632,7 +632,7 @@
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "df085f4c4b3b54f4145c06fc731dd715a4f674d2",
+    "rev": "45df9cec4fb53eb73c699f2148ef85acdbb27778",
     "system": "x86_64-linux",
     "version": "4.2.5"
   },
@@ -759,7 +759,7 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1798543893,
+    "built_at": 1798574458,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -770,7 +770,7 @@
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "9a4f6f1cbea7ed1373734142cbb4ff4910cea1aa",
+    "rev": "fcf18614f95ce4ac2b770e2a4251ee739a28aad4",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
