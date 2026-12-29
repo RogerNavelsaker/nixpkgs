@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1798543776,
+    "built_at": 1798576280,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,7 +40,7 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "478d1b576ece72650b78b04a799e42d97e4e6ec5",
+    "rev": "1476fa61e13eec23b35605c6f9cc9e7c275202d2",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
@@ -423,18 +423,18 @@
   },
   "gh-ops": {
     "attr": "default",
-    "built_at": 1798544430,
+    "built_at": 1798576290,
     "meta": {
       "description": "Fast GitHub CLI companion for multi-repo CI assessment, PR triage, and safe PR shipping",
       "mainProgram": "gh-ops"
     },
     "name": "gh-ops",
     "outputs": {
-      "out": "/nix/store/2kxv8304h1n5fbflm6nqrznbz4iwjn9q-gh-ops-0.1.0"
+      "out": "/nix/store/1z4445rxirahahivj6k6yc2kgbb30rj5-gh-ops-0.1.0"
     },
     "pname": "gh-ops",
     "repo": "RogerNavelsaker/nixpkg-gh-ops",
-    "rev": "061dce1e7c5729dae986f9f79dc32b2a56497af6",
+    "rev": "d8ad0c1ebae3bdc5e6c2229244d4111a0885022e",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -742,18 +742,18 @@
   },
   "orca-ops": {
     "attr": "default",
-    "built_at": 1798544436,
+    "built_at": 1798576269,
     "meta": {
       "description": "Batch fan-out and cleanup companion for orca-ide",
       "mainProgram": "orca-ops"
     },
     "name": "orca-ops",
     "outputs": {
-      "out": "/nix/store/lparn0ih0ig6invsvq0msayl2qdcv5xd-orca-ops-0.1.0"
+      "out": "/nix/store/yp50ff2mkvqzl9zdcclsd1iglghp0rxk-orca-ops-0.1.0"
     },
     "pname": "orca-ops",
     "repo": "RogerNavelsaker/nixpkg-orca-ops",
-    "rev": "f0d6ee2d609f09fa414139d829ae720618c3eac1",
+    "rev": "7bd1ffb425fea098d6c0d660fa0da32d824eadbd",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -793,7 +793,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1798543835,
+    "built_at": 1798576208,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -804,7 +804,7 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "56adcae19d1bfd13687b70cb84baf087076d10b1",
+    "rev": "02cc50d63263bdca3605e4f052b92fcef5bb11e8",
     "system": "x86_64-linux",
     "version": "pi-bolt-v1.7.3"
   },
@@ -1144,18 +1144,18 @@
   },
   "wt-ops": {
     "attr": "default",
-    "built_at": 1798544431,
+    "built_at": 1798576265,
     "meta": {
       "description": "Parallel worktree hygiene and cleanup companion",
       "mainProgram": "wt-ops"
     },
     "name": "wt-ops",
     "outputs": {
-      "out": "/nix/store/rrl9in6fin4qkcg1g5clyckdwc43w1zc-wt-ops-0.1.0"
+      "out": "/nix/store/bk07bnvbvs4x09c0js4ylpv3sggph0gr-wt-ops-0.1.0"
     },
     "pname": "wt-ops",
     "repo": "RogerNavelsaker/nixpkg-wt-ops",
-    "rev": "c78d4d9f2c00a99eac789eeadf482d0e99fea88b",
+    "rev": "8480fbac9cae4ee81d67b21a84e74832c882719d",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
