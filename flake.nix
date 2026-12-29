@@ -16,9 +16,7 @@
     ];
   };
 
-  inputs = {
-    nixpkg-grist-cli.url = "github:RogerNavelsaker/nixpkg-grist-cli/e59299246f042256526dfc2ebe2e8e7fb9040c76";
-  };
+  inputs = { };
 
 
   # Output shape is unchanged: nixpkgs.<system>.<pkg>.
@@ -66,9 +64,12 @@
             (builtins.attrNames legacyInputs));
         in
         fromLegacy // fromIndex;
+
+      gristEntry = (readIndex "x86_64-linux").grist-cli;
+      gristFlake = builtins.getFlake "github:${gristEntry.repo}/${gristEntry.rev}";
     in {
       nixpkgs = builtins.listToAttrs (map (s: { name = s; value = forSystem s; }) systems);
-      packages.x86_64-linux.grist-community-image = inputs.nixpkg-grist-cli.packages.x86_64-linux.image;
-      apps.x86_64-linux.grist-cli = inputs.nixpkg-grist-cli.apps.x86_64-linux.default;
+      packages.x86_64-linux.grist-community-image = gristFlake.packages.x86_64-linux.image;
+      apps.x86_64-linux.grist-cli = gristFlake.apps.x86_64-linux.default;
     };
 }
