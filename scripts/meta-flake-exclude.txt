@@ -1,6 +1,4 @@
 # nixpkg-* repos skipped by sync/check (one per line, with reason).
-# nixpkg-infisical: excluded for licence; upstream is archived.
-nixpkg-infisical
 # Retired Dicklesworthstone-based packaging repos. Reason: archived: upkeep burden and no downstream usage.
 nixpkg-automated-plan-reviser-pro
 nixpkg-beads-rust
