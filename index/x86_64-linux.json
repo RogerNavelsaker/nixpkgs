@@ -127,19 +127,20 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1798497609,
+    "built_at": 1798527155,
     "meta": {
+      "description": "Git-native prompt composition CLI",
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/74kxp9njgkj4fnclchwqjzs1f3ms7sgs-canopy-0.2.6-r1"
+      "out": "/nix/store/dbynn3nk9dak8x3dcpsmxi52nv0lnc9k-canopy-0.1.0"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "05bd1858af2474ea07800f839d84ad675a66e79a",
+    "rev": "8b9414d44d232d8be478a3f2d5cb5ed037d7b204",
     "system": "x86_64-linux",
-    "version": "0.2.6-r1"
+    "version": "0.1.0"
   },
   "caveman": {
     "attr": "default",
@@ -798,19 +799,20 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1798497687,
+    "built_at": 1798527231,
     "meta": {
+      "description": "Git-native issue tracker with Turso index over JSONL",
       "mainProgram": "seeds"
     },
     "name": "seeds",
     "outputs": {
-      "out": "/nix/store/kz2wzskhpvhsbldzkgdbk5ifdyrn5w8b-seeds-0.7.0-r1"
+      "out": "/nix/store/8rpava31y0dd75yik6r7xra7k0z71nzf-seeds-0.1.0-5488e4b7"
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "99be34cdacff71fe3717bb2f418c93a6ebb01b93",
+    "rev": "ec189260e46fc6984bc2e601e973c6d4ef7eae32",
     "system": "x86_64-linux",
-    "version": "0.7.0-r1"
+    "version": "0.1.0-5488e4b7"
   },
   "smallstep-ca": {
     "attr": "default",
