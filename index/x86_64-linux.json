@@ -240,7 +240,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1798543786,
+    "built_at": 1798576617,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -251,7 +251,7 @@
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "0cd116c12b332452b321534e1fbe4cc90c1a22a7",
+    "rev": "2f2b300481f66825e7c1beab4eb3c708c170bde5",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -291,7 +291,7 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1798543807,
+    "built_at": 1798576804,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -299,7 +299,7 @@
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "72b2472ea15ab0b45d4cffe204649a0ae7e3f43f",
+    "rev": "62753fca6e5399a90b0cef199d1816834bb5e3ae",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -474,18 +474,18 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1798543830,
+    "built_at": 1798577425,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/p5s14h1x619fdj26qa8l4j8f10wfzkjx-headroom-ai-0.46.0"
+      "out": "/nix/store/cahq1qaaxx21mr951y8pzbq8gjskdb21-headroom-ai-0.46.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "08dae073bc9a3bd1d841b49c1261f67cb32b27dd",
+    "rev": "cc0cc8f0627119da370b78ed01a6e0a37379d948",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
