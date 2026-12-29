@@ -356,7 +356,7 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1798543809,
+    "built_at": 1798576296,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
@@ -367,7 +367,7 @@
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "ea21fb658fc70f732095b4831f6ddf001df3b601",
+    "rev": "a24e5abc8c453f8ebc3d05e90a3b48d75fce60b4",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
