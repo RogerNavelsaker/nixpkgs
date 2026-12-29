@@ -576,7 +576,7 @@
   },
   "lightcraft": {
     "attr": "default",
-    "built_at": 1798543886,
+    "built_at": 1798553995,
     "meta": {
       "description": "LightCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "lightcraft"
@@ -587,7 +587,7 @@
     },
     "pname": "lightcraft",
     "repo": "RogerNavelsaker/nixpkg-lightcraft",
-    "rev": "35e66e6960c34b6783b465d6833fadaa72fc6140",
+    "rev": "e505668b66e79d8f149415b83a0f37bfa69b073d",
     "system": "x86_64-linux",
     "version": "0.24.0"
   },
