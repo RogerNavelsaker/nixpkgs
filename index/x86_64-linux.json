@@ -1049,20 +1049,20 @@
   },
   "truffle": {
     "attr": "default",
-    "built_at": 1798573983,
+    "built_at": 1798581893,
     "meta": {
       "description": "Lexical and semantic search over local knowledge bases",
       "mainProgram": "truffle"
     },
     "name": "truffle",
     "outputs": {
-      "out": "/nix/store/das7p44944jh3gfbzslnmskykhbsfbnz-truffle-0.1.0-f11dcfcb"
+      "out": "/nix/store/ylkr9gbq5nlvhbac7k7by5b6j6118rdp-truffle-0.1.0-8bbcaed2"
     },
     "pname": "truffle",
     "repo": "RogerNavelsaker/nixpkg-truffle",
-    "rev": "456211f28023a103da70146b369fec2254d21fcf",
+    "rev": "daeb6486061c8d1e72634957007959c39cccc0d9",
     "system": "x86_64-linux",
-    "version": "0.1.0-f11dcfcb"
+    "version": "0.1.0-8bbcaed2"
   },
   "valkey": {
     "attr": "default",
