@@ -506,6 +506,23 @@
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
+  "hevy-cli": {
+    "attr": "default",
+    "built_at": 1798551404,
+    "meta": {
+      "description": "Rust CLI for the Hevy public REST API (API-key and OAuth profiles)",
+      "mainProgram": "hevy"
+    },
+    "name": "hevy-cli",
+    "outputs": {
+      "out": "/nix/store/rw1cfxdki0z6xa0sypq91i7fh7ihbwf0-hevy-cli-0.1.0"
+    },
+    "pname": "hevy-cli",
+    "repo": "RogerNavelsaker/nixpkg-hevy-cli",
+    "rev": "d260eb8b563221161bef3e3fea56c57ac2620feb",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
+  },
   "knip": {
     "attr": "default",
     "built_at": 1798543846,
@@ -946,6 +963,23 @@
     "rev": "f1a2cc32776bf72ced048f00197fa17f5b6c2bf6",
     "system": "x86_64-linux",
     "version": ""
+  },
+  "strava-cli": {
+    "attr": "default",
+    "built_at": 1798551359,
+    "meta": {
+      "description": "Rust CLI for the Strava API v3 with per-user OAuth profiles",
+      "mainProgram": "strava"
+    },
+    "name": "strava-cli",
+    "outputs": {
+      "out": "/nix/store/04s0clswjb58f3hwaxbxs6ch93x24zv0-strava-cli-0.1.0"
+    },
+    "pname": "strava-cli",
+    "repo": "RogerNavelsaker/nixpkg-strava-cli",
+    "rev": "a590d2aed0c497afa51ca01a2a081e0d3e212636",
+    "system": "x86_64-linux",
+    "version": "0.1.0"
   },
   "terrarium": {
     "attr": "default",
