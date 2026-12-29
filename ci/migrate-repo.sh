@@ -21,11 +21,18 @@ repo_name() {
 [ -d "$repo/.git" ] || [ -f "$repo/.git" ] || { echo "not a git checkout: $repo" >&2; exit 1; }
 wf="$repo/.github/workflows"; mkdir -p "$wf"
 cp "$here/templates/ci.yml" "$wf/ci.yml"
-minute=$(grep -oE 'cron: "[0-9]+ ' "$wf/sync-upstream.yml" 2>/dev/null | grep -oE '[0-9]+' | head -n1 || true)
+minute=$(grep -hoE 'cron: "[0-9]+ ' "$wf/sync-upstream.yml" "$wf/refresh-lock.yml" 2>/dev/null | grep -oE '[0-9]+' | head -n1 || true)
 if [ -z "$minute" ]; then
   name=$(repo_name "$repo")
   minute=$(( $(printf '%s' "$name" | cksum | cut -d' ' -f1) % 60 ))
 fi
-sed "s/__MINUTE__/$minute/" "$here/templates/sync-upstream.yml" > "$wf/sync-upstream.yml"
 [ -f "$repo/.nixpkg-sync.json" ] || cp "$here/templates/nixpkg-sync.json" "$repo/.nixpkg-sync.json"
-echo "migrated $repo (cron minute $minute); edit .nixpkg-sync.json kind/upstream/version_file"
+kind=$(jq -r '.kind // "none"' "$repo/.nixpkg-sync.json" 2>/dev/null || echo "none")
+if [ "$kind" = "none" ]; then
+  sed "s/__MINUTE__/$minute/" "$here/templates/refresh-lock.yml" > "$wf/refresh-lock.yml"
+  rm -f "$wf/sync-upstream.yml"
+else
+  sed "s/__MINUTE__/$minute/" "$here/templates/sync-upstream.yml" > "$wf/sync-upstream.yml"
+  rm -f "$wf/refresh-lock.yml"
+fi
+echo "migrated $repo (kind $kind, cron minute $minute); edit .nixpkg-sync.json kind/upstream/version_file"

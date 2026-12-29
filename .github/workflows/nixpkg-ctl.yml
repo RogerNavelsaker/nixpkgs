@@ -1,0 +1,104 @@
+name: nixpkg-ctl
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Lifecycle action"
+        type: choice
+        required: true
+        options:
+          - add
+          - disable
+          - enable
+          - remove
+          - sync-templates
+      repo:
+        description: "Package or repo name (e.g. my-tool or nixpkg-my-tool)"
+        type: string
+        required: false
+        default: ""
+      reason:
+        description: "Reason for disable/remove"
+        type: string
+        required: false
+        default: ""
+      kind:
+        description: "Sync kind for add"
+        type: string
+        required: false
+        default: "none"
+      upstream:
+        description: "Upstream identifier for add"
+        type: string
+        required: false
+        default: ""
+      archive:
+        description: "Archive GitHub repo on remove"
+        type: boolean
+        required: false
+        default: false
+      dry_run:
+        description: "Print planned actions without mutating state"
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  ctl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            accept-flake-config = true
+            access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
+      - name: Run nixpkg-ctl
+        env:
+          GH_TOKEN: ${{ secrets.META_FLAKE_DISPATCH_TOKEN || secrets.GITHUB_TOKEN }}
+          CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
+          META_FLAKE_DISPATCH_TOKEN: ${{ secrets.META_FLAKE_DISPATCH_TOKEN }}
+        run: |
+          flags=(--yes)
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            flags+=(--dry-run)
+          fi
+          case "${{ inputs.action }}" in
+            add)
+              args=(add "${{ inputs.repo }}" --kind "${{ inputs.kind }}")
+              [ -n "${{ inputs.upstream }}" ] && args+=(--upstream "${{ inputs.upstream }}")
+              ;;
+            disable)
+              args=(disable "${{ inputs.repo }}")
+              [ -n "${{ inputs.reason }}" ] && args+=(--reason "${{ inputs.reason }}")
+              ;;
+            enable)
+              args=(enable "${{ inputs.repo }}")
+              ;;
+            remove)
+              args=(remove "${{ inputs.repo }}")
+              [ "${{ inputs.archive }}" = "true" ] && args+=(--archive)
+              [ -n "${{ inputs.reason }}" ] && args+=(--reason "${{ inputs.reason }}")
+              ;;
+            sync-templates)
+              args=(sync-templates --remote)
+              if [ -n "${{ inputs.repo }}" ]; then
+                args+=(--repo "${{ inputs.repo }}")
+              else
+                args+=(--all)
+              fi
+              ;;
+          esac
+          scripts/nixpkg-ctl.sh "${flags[@]}" "${args[@]}"
+      - name: Commit and push meta-flake changes
+        if: ${{ !inputs.dry_run }}
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore(nixpkg-ctl): ${{ inputs.action }} ${{ inputs.repo || 'all' }}"
+          file_pattern: scripts/meta-flake-exclude.txt index/*.json flake.nix flake.lock
