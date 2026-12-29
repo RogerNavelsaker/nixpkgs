@@ -583,19 +583,20 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1798497158,
+    "built_at": 1798502940,
     "meta": {
+      "description": "Git-native structured expertise store with Turso index over JSONL",
       "mainProgram": "mulch"
     },
     "name": "mulch",
     "outputs": {
-      "out": "/nix/store/lzf20x60bldjlfkfd764z4frb8b9zkz3-mulch-0.11.0-r1"
+      "out": "/nix/store/29nr2ngifqk0fw7n365ai25jz4g1b9p9-mulch-0.1.0"
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "fd0fb3ed304c439fa47bc310a39a98e45f8039cd",
+    "rev": "4fc273535833bdefc791fec3b4d480f3e395ac07",
     "system": "x86_64-linux",
-    "version": "0.11.0-r1"
+    "version": "0.1.0"
   },
   "nebula-commander": {
     "attr": "default",
@@ -780,22 +781,6 @@
     "rev": "c2b6ed3a39dd97884586b098fe0c206590e06dad",
     "system": "x86_64-linux",
     "version": ""
-  },
-  "sapling": {
-    "attr": "default",
-    "built_at": 1798489811,
-    "meta": {
-      "mainProgram": "sapling"
-    },
-    "name": "sapling",
-    "outputs": {
-      "out": "/nix/store/idfs57rlhykywpah90n57miwzy45zvmk-sapling-0.3.2-r1"
-    },
-    "pname": "sapling",
-    "repo": "RogerNavelsaker/nixpkg-sapling",
-    "rev": "3ca5a3b6c1e495da8c3f9d7d4f8c0cdb4ac1018b",
-    "system": "x86_64-linux",
-    "version": "0.3.2-r1"
   },
   "searxng": {
     "attr": "default",
