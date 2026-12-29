@@ -26,6 +26,9 @@ expect "kind none without sync workflow passes" 0 k-none-nosync 'SKIP  sync work
 mk k-grep git-tag; jq 'del(.version_jq)|.version_file="flake.nix"|.version_grep="version = \"[^\"]+\""' "$ROOT/k-grep/.nixpkg-sync.json" > "$ROOT/k-grep/x" && mv "$ROOT/k-grep/x" "$ROOT/k-grep/.nixpkg-sync.json"
 echo '{ version = "9.9.9"; nixConfig.extra-substituters = ["https://rogernavelsaker.cachix.org"]; }' > "$ROOT/k-grep/flake.nix"
 expect "version_grep reads flake.nix" 0 k-grep 'SKIP  manifest version == latest upstream \(CHECK_OFFLINE'
+mk k-regex git-tag; jq 'del(.version_jq)|.version_file="flake.nix"|.version_regex="version = \"[^\"]+\""' "$ROOT/k-regex/.nixpkg-sync.json" > "$ROOT/k-regex/x" && mv "$ROOT/k-regex/x" "$ROOT/k-regex/.nixpkg-sync.json"
+echo '{ version = "9.9.9"; nixConfig.extra-substituters = ["https://rogernavelsaker.cachix.org"]; }' > "$ROOT/k-regex/flake.nix"
+expect "version_regex reads flake.nix" 0 k-regex 'SKIP  manifest version == latest upstream \(CHECK_OFFLINE'
 # induced structural failures (each from a clean git-tag fixture)
 inject() { mk "f-$1" git-tag; (cd "$ROOT/f-$1" && eval "$2"); expect "induced: $1" 1 "f-$1" "$3"; }
 inject path-input   "echo 'inputs.x.url = \"path:../x\";' >> flake.nix"                     'FAIL  no path: flake inputs'
