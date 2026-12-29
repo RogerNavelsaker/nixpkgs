@@ -256,7 +256,7 @@
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1798489661,
+    "built_at": 1798508720,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
@@ -267,7 +267,7 @@
     },
     "pname": "designcraft",
     "repo": "RogerNavelsaker/nixpkg-designcraft",
-    "rev": "010359cf90c7aae9c4de626e89267290d79993b1",
+    "rev": "ba65e810ffec41159eb0b4367e148c9a8a11a1df",
     "system": "x86_64-linux",
     "version": "0.23.0"
   },
@@ -600,7 +600,7 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1798489777,
+    "built_at": 1798508822,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
@@ -608,7 +608,7 @@
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "aa784e59d8eb2ea977a8aeb78464ea8cdd84fbcc",
+    "rev": "6c87edc70cb03124f117d88e8b44bb9392e3832c",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -953,7 +953,7 @@
   },
   "vectorcraft": {
     "attr": "default",
-    "built_at": 1798489862,
+    "built_at": 1798508760,
     "meta": {
       "description": "VectorCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "vectorcraft"
@@ -964,7 +964,7 @@
     },
     "pname": "vectorcraft",
     "repo": "RogerNavelsaker/nixpkg-vectorcraft",
-    "rev": "389a89d79b432acfe3f89f75ae0c6fca8b704bd8",
+    "rev": "449f2e2ab2aafa1bbae2ea970be04ddf31cafadb",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
