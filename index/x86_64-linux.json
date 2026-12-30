@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1798576280,
+    "built_at": 1798660706,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,7 +40,7 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "1476fa61e13eec23b35605c6f9cc9e7c275202d2",
+    "rev": "e30330992f6f2c919b1025a443e4876d0c4aff48",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
@@ -356,7 +356,7 @@
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1798576296,
+    "built_at": 1798660661,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
@@ -367,7 +367,7 @@
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "a24e5abc8c453f8ebc3d05e90a3b48d75fce60b4",
+    "rev": "a7aaecc391a17a944f8b7e3dab9daf977da964a8",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -576,20 +576,20 @@
   },
   "lean-ctx": {
     "attr": "default",
-    "built_at": 1798574725,
+    "built_at": 1798660734,
     "meta": {
       "description": "Hybrid Context Optimizer for LLMs",
       "mainProgram": "lean-ctx"
     },
     "name": "lean-ctx",
     "outputs": {
-      "out": "/nix/store/gry3sqcjzbdvlf7hzn7v6p18ndzbz7pj-lean-ctx-3.12.31"
+      "out": "/nix/store/cxxhi5kslajav5gfhs65wj306pbqw6f8-lean-ctx-3.12.32"
     },
     "pname": "lean-ctx",
     "repo": "RogerNavelsaker/nixpkg-lean-ctx",
-    "rev": "6b83a5d3830eb317fa80df0038865c941ffd432a",
+    "rev": "ee6bf1813ef7300fad585aa72a7574c1030867c6",
     "system": "x86_64-linux",
-    "version": "3.12.31"
+    "version": "3.12.32"
   },
   "lightcraft": {
     "attr": "default",
