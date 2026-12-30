@@ -158,7 +158,7 @@
   },
   "claude-code": {
     "attr": "default",
-    "built_at": 1798574386,
+    "built_at": 1798659342,
     "meta": {
       "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
       "mainProgram": "claude"
@@ -169,7 +169,7 @@
     },
     "pname": "claude",
     "repo": "RogerNavelsaker/nixpkg-claude-code",
-    "rev": "d032d5b534746c4bdcdac3b66b0982100a61538e",
+    "rev": "65bdf57e748123b2a06c9eaba9bbc055933d81bd",
     "system": "x86_64-linux",
     "version": "2.1.358"
   },
@@ -305,7 +305,7 @@
   },
   "effectcraft": {
     "attr": "default",
-    "built_at": 1798574498,
+    "built_at": 1798659483,
     "meta": {
       "description": "EffectCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "effectcraft"
@@ -316,7 +316,7 @@
     },
     "pname": "effectcraft",
     "repo": "RogerNavelsaker/nixpkg-effectcraft",
-    "rev": "419679c52abc17dc56d29bfaf8af375a06643266",
+    "rev": "348f9ee5946866e3320a69b37a286b08e91b96ab",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
@@ -339,20 +339,20 @@
   },
   "espalier": {
     "attr": "default",
-    "built_at": 1798653643,
+    "built_at": 1798659432,
     "meta": {
       "description": "Standalone Git native specs and plans CLI",
       "mainProgram": "espalier"
     },
     "name": "espalier",
     "outputs": {
-      "out": "/nix/store/wpq4zsys33bhhqpfxvmfq2nxzafmsxib-espalier-0.1.0-14bc6502"
+      "out": "/nix/store/il31xhjgyb8x2r91s03xgcn4v9h8mpf0-espalier-0.1.0-9439b7e"
     },
     "pname": "espalier",
     "repo": "RogerNavelsaker/nixpkg-espalier",
-    "rev": "f5cd87ebe4a41239c442abeab1ed43068487d209",
+    "rev": "29d7597269d3c97d27815456152407e66421f58d",
     "system": "x86_64-linux",
-    "version": "0.1.0-14bc6502"
+    "version": "0.1.0-9439b7e"
   },
   "figcraft": {
     "attr": "default",
@@ -559,7 +559,7 @@
   },
   "lean-ctl": {
     "attr": "default",
-    "built_at": 1798574446,
+    "built_at": 1798659380,
     "meta": {
       "description": "Terminal-native AI coding agent",
       "mainProgram": "leanctl"
@@ -570,7 +570,7 @@
     },
     "pname": "lean-ctl",
     "repo": "RogerNavelsaker/nixpkg-lean-ctl",
-    "rev": "500c69c50db6956404caccb22db5a0b86c19a141",
+    "rev": "528c6b430195f61c07e47d62a54f300a7a7cc5fc",
     "system": "x86_64-linux",
     "version": "0.3.0"
   },
@@ -610,7 +610,7 @@
   },
   "linehash": {
     "attr": "default",
-    "built_at": 1798574480,
+    "built_at": 1798659456,
     "meta": {},
     "name": "linehash",
     "outputs": {
@@ -618,7 +618,7 @@
     },
     "pname": "linehash",
     "repo": "RogerNavelsaker/nixpkg-linehash",
-    "rev": "5fccac8c40ca816ff0979ac635c325e552b8a2a6",
+    "rev": "9fe5a5af38cb29ef254a6fa7eb081d4e7e69087c",
     "system": "x86_64-linux",
     "version": "0.1.0-b6cbdf1"
   },
@@ -1033,7 +1033,7 @@
   },
   "toolflow-mcp": {
     "attr": "default",
-    "built_at": 1798574378,
+    "built_at": 1798659459,
     "meta": {
       "description": "Thin Nix package for the toolflow-mcp MCP server",
       "mainProgram": "toolflow"
@@ -1044,7 +1044,7 @@
     },
     "pname": "toolflow",
     "repo": "RogerNavelsaker/nixpkg-toolflow-mcp",
-    "rev": "3febf54cee5a97ae5a8591c1c205b4019e0fc845",
+    "rev": "0a7ad7a32e2077d123e4f4d14cc1279db5ad0d62",
     "system": "x86_64-linux",
     "version": "0.4.0-r1"
   },
