@@ -291,7 +291,7 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1798576804,
+    "built_at": 1798661354,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -299,7 +299,7 @@
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "62753fca6e5399a90b0cef199d1816834bb5e3ae",
+    "rev": "ee1d4f3f1db543e3d53c954fe10f967e2ddb2de8",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -339,20 +339,20 @@
   },
   "espalier": {
     "attr": "default",
-    "built_at": 1798659432,
+    "built_at": 1798662693,
     "meta": {
       "description": "Standalone Git native specs and plans CLI",
       "mainProgram": "espalier"
     },
     "name": "espalier",
     "outputs": {
-      "out": "/nix/store/il31xhjgyb8x2r91s03xgcn4v9h8mpf0-espalier-0.1.0-9439b7e"
+      "out": "/nix/store/hib81l09rn9s82y1qh476ifb49hsz4s1-espalier-0.1.0-46bf9fe"
     },
     "pname": "espalier",
     "repo": "RogerNavelsaker/nixpkg-espalier",
-    "rev": "29d7597269d3c97d27815456152407e66421f58d",
+    "rev": "ff73633bf7fe42a21eb743ce0af7d383925a29ba",
     "system": "x86_64-linux",
-    "version": "0.1.0-9439b7e"
+    "version": "0.1.0-46bf9fe"
   },
   "figcraft": {
     "attr": "default",
@@ -525,20 +525,20 @@
   },
   "humus": {
     "attr": "default",
-    "built_at": 1798659103,
+    "built_at": 1798662883,
     "meta": {
       "description": "Global $HOME cross-repo memory and todo CLI over Markdown, JSONL, and rhizome",
       "mainProgram": "humus"
     },
     "name": "humus",
     "outputs": {
-      "out": "/nix/store/8yciw1ccb108jk4dnmalybi9aw8pzxdv-humus-0.1.0-8990c433"
+      "out": "/nix/store/k3wvay3g1mrw93c3z49xhrvsghf86r1w-humus-0.1.0-6039479"
     },
     "pname": "humus",
     "repo": "RogerNavelsaker/nixpkg-humus",
-    "rev": "fa05dee35f3fb5f4795a57634d3a769b9c590a6d",
+    "rev": "663b4c40c5589d79612331d8b5529ca6719cd5b2",
     "system": "x86_64-linux",
-    "version": "0.1.0-8990c433"
+    "version": "0.1.0-6039479"
   },
   "knip": {
     "attr": "default",
@@ -890,20 +890,20 @@
   },
   "scion": {
     "attr": "default",
-    "built_at": 1798659291,
+    "built_at": 1798662591,
     "meta": {
       "description": "Git-native live-state handoff and session continuation CLI",
       "mainProgram": "scion"
     },
     "name": "scion",
     "outputs": {
-      "out": "/nix/store/lqfphsxl7sh42jgsmdxv5rkpmw7p9h9p-scion-0.1.0-20d6f707"
+      "out": "/nix/store/pfzf3vawlrx18viwln1c2nsdfxqlymd6-scion-0.1.0-b1eb2db7"
     },
     "pname": "scion",
     "repo": "RogerNavelsaker/nixpkg-scion",
-    "rev": "a2ded39b4295edfe3dca8deda136964e21a49ef3",
+    "rev": "8f7f26503ec38eff2bdd3f1569a0076b5c25c5e8",
     "system": "x86_64-linux",
-    "version": "0.1.0-20d6f707"
+    "version": "0.1.0-b1eb2db7"
   },
   "searxng": {
     "attr": "default",
@@ -921,20 +921,20 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1798659198,
+    "built_at": 1798662587,
     "meta": {
       "description": "Git-native issue tracker with Turso index over JSONL",
       "mainProgram": "seeds"
     },
     "name": "seeds",
     "outputs": {
-      "out": "/nix/store/m1410hlfw22hq4n3vljq0v06f6df9vw8-seeds-0.1.0-f534feaa"
+      "out": "/nix/store/q5kjcxpv2b2yfxmwx1cfwpq63kip9m2n-seeds-0.1.0-50204111"
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "09eef9f0f34c28911e0bac172fef49c348cec971",
+    "rev": "ad77e99918cd3f3662983a0de4515c53f5555a1b",
     "system": "x86_64-linux",
-    "version": "0.1.0-f534feaa"
+    "version": "0.1.0-50204111"
   },
   "smallstep-ca": {
     "attr": "default",
