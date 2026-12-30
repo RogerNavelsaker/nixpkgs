@@ -508,7 +508,7 @@
   },
   "hevy-cli": {
     "attr": "default",
-    "built_at": 1798551404,
+    "built_at": 1798610483,
     "meta": {
       "description": "Rust CLI for the Hevy public REST API (API-key and OAuth profiles)",
       "mainProgram": "hevy"
@@ -519,7 +519,7 @@
     },
     "pname": "hevy-cli",
     "repo": "RogerNavelsaker/nixpkg-hevy-cli",
-    "rev": "d260eb8b563221161bef3e3fea56c57ac2620feb",
+    "rev": "97dfeb2a2b7f6b413dc8e1132005d4f586d47d93",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
