@@ -508,7 +508,7 @@
   },
   "hevy-cli": {
     "attr": "default",
-    "built_at": 1798610483,
+    "built_at": 1798639580,
     "meta": {
       "description": "Rust CLI for the Hevy public REST API (API-key and OAuth profiles)",
       "mainProgram": "hevy"
@@ -519,7 +519,7 @@
     },
     "pname": "hevy-cli",
     "repo": "RogerNavelsaker/nixpkg-hevy-cli",
-    "rev": "97dfeb2a2b7f6b413dc8e1132005d4f586d47d93",
+    "rev": "fcde4f32e7e7348ee7e3b8f3b50b10f2bef43913",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -827,7 +827,7 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1798556222,
+    "built_at": 1798639931,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
@@ -837,7 +837,7 @@
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "d02474b7873fc1046c8cdd92e8990f890e15cc4a",
+    "rev": "3d9ddc6029301c5965c7a464f622a38e1edb14e0",
     "system": "x86_64-linux",
     "version": "1.12.0-r4"
   },
