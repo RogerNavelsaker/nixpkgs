@@ -127,20 +127,20 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1798653644,
+    "built_at": 1798659332,
     "meta": {
       "description": "Git-native prompt composition CLI",
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/53xzhzvv5cfrlgs3x3kzcl00b4p578p7-canopy-0.1.0-d35d6a3c"
+      "out": "/nix/store/szqxb0p9haa4ck8vjmfpj7vykm4vyxy1-canopy-0.1.0-fbcb709"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "253282a091777669376a8ef0efceaefea3c1539c",
+    "rev": "11d5f52393405f0a6c732d995f34c54a1493d217",
     "system": "x86_64-linux",
-    "version": "0.1.0-d35d6a3c"
+    "version": "0.1.0-fbcb709"
   },
   "caveman": {
     "attr": "default",
@@ -223,7 +223,7 @@
   },
   "crawlberg": {
     "attr": "default",
-    "built_at": 1798574395,
+    "built_at": 1798659320,
     "meta": {
       "description": "High-performance web crawling and scraping CLI",
       "mainProgram": "crawlberg"
@@ -234,7 +234,7 @@
     },
     "pname": "crawlberg",
     "repo": "RogerNavelsaker/nixpkg-crawlberg",
-    "rev": "58101b5fcfea17f46efd95587492255de1e1a63a",
+    "rev": "856f385e484a4ba9d04909be46aaa438b032443d",
     "system": "x86_64-linux",
     "version": "2.2.0"
   },
@@ -542,7 +542,7 @@
   },
   "knip": {
     "attr": "default",
-    "built_at": 1798574340,
+    "built_at": 1798659281,
     "meta": {
       "description": "Find unused files, dependencies and exports in your JavaScript and TypeScript projects",
       "mainProgram": "knip"
@@ -553,7 +553,7 @@
     },
     "pname": "knip",
     "repo": "RogerNavelsaker/nixpkg-knip",
-    "rev": "e118b94606f0b7cd2c694dadcdb74273262503af",
+    "rev": "5e18e32f329366a66cbfbfed19cc43f5b7c14947",
     "system": "x86_64-linux",
     "version": "6.59.0"
   },
@@ -655,37 +655,37 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1798653538,
+    "built_at": 1798659300,
     "meta": {
       "description": "Git-native structured expertise store with Turso index over JSONL",
       "mainProgram": "mulch"
     },
     "name": "mulch",
     "outputs": {
-      "out": "/nix/store/hh4i93vkcwampww5qkz5ijfvdd3z2ka4-mulch-0.1.0-2cc1c186"
+      "out": "/nix/store/kx1gihyla8q11jrl21v1gj4dbybzd0sj-mulch-0.1.0-30641306"
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "7c944011ccdece8eb6237662dfadf1684ba69a99",
+    "rev": "3281362e033532d8e581a7b521ec9d3bf14b999b",
     "system": "x86_64-linux",
-    "version": "0.1.0-2cc1c186"
+    "version": "0.1.0-30641306"
   },
   "mycelium": {
     "attr": "default",
-    "built_at": 1798653492,
+    "built_at": 1798659307,
     "meta": {
       "description": "Deterministic concept co-occurrence graph over Turso and Rhizome",
       "mainProgram": "mycelium"
     },
     "name": "mycelium",
     "outputs": {
-      "out": "/nix/store/lf35nsnkd6lfw5d6xc8pjv9lr4ydlqkb-mycelium-0.1.0-6a20baa5"
+      "out": "/nix/store/vqjbz42r8n88ijvx5qzfrr7nkxinv5jy-mycelium-0.1.0-bc5d7dd8"
     },
     "pname": "mycelium",
     "repo": "RogerNavelsaker/nixpkg-mycelium",
-    "rev": "30b74d7b550701e30582bd248a7714a054c17b99",
+    "rev": "73a69b9900316d17b1613db460bc341de4ad760c",
     "system": "x86_64-linux",
-    "version": "0.1.0-6a20baa5"
+    "version": "0.1.0-bc5d7dd8"
   },
   "nebula-commander": {
     "attr": "default",
@@ -776,7 +776,7 @@
   },
   "pdfcraft": {
     "attr": "default",
-    "built_at": 1798574458,
+    "built_at": 1798659333,
     "meta": {
       "description": "PdfCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "pdfcraft"
@@ -787,7 +787,7 @@
     },
     "pname": "pdfcraft",
     "repo": "RogerNavelsaker/nixpkg-pdfcraft",
-    "rev": "fcf18614f95ce4ac2b770e2a4251ee739a28aad4",
+    "rev": "517df5e154fcc4c65738731989f24ebdc8cb4c51",
     "system": "x86_64-linux",
     "version": "0.23.2"
   },
@@ -860,7 +860,7 @@
   },
   "plot": {
     "attr": "default",
-    "built_at": 1798574342,
+    "built_at": 1798659229,
     "meta": {
       "mainProgram": "plot"
     },
@@ -870,7 +870,7 @@
     },
     "pname": "plot",
     "repo": "RogerNavelsaker/nixpkg-plot",
-    "rev": "680aa69b2498c269866e11ae8142d05916ff3105",
+    "rev": "9db3f4d29fc1d210f13ed54b35142c5ee053a6bf",
     "system": "x86_64-linux",
     "version": "0.4.1-r1"
   },
@@ -890,20 +890,20 @@
   },
   "scion": {
     "attr": "default",
-    "built_at": 1798653499,
+    "built_at": 1798659291,
     "meta": {
       "description": "Git-native live-state handoff and session continuation CLI",
       "mainProgram": "scion"
     },
     "name": "scion",
     "outputs": {
-      "out": "/nix/store/8130hyaqh5dcqa4rlzvg5c7xw3p16mn5-scion-0.1.0-020a92bb"
+      "out": "/nix/store/lqfphsxl7sh42jgsmdxv5rkpmw7p9h9p-scion-0.1.0-20d6f707"
     },
     "pname": "scion",
     "repo": "RogerNavelsaker/nixpkg-scion",
-    "rev": "fb366644f8bf8307bba37cc026b71a55a38ad4e5",
+    "rev": "a2ded39b4295edfe3dca8deda136964e21a49ef3",
     "system": "x86_64-linux",
-    "version": "0.1.0-020a92bb"
+    "version": "0.1.0-20d6f707"
   },
   "searxng": {
     "attr": "default",
@@ -1000,7 +1000,7 @@
   },
   "terrarium": {
     "attr": "default",
-    "built_at": 1798574351,
+    "built_at": 1798659307,
     "meta": {
       "mainProgram": "terrarium"
     },
@@ -1010,7 +1010,7 @@
     },
     "pname": "terrarium",
     "repo": "RogerNavelsaker/nixpkg-terrarium",
-    "rev": "d8df9b2450dd4aecae1c721c99ec9fde5a8e9fa8",
+    "rev": "f41e90a9eb606622136adf7bf71ade6619fc3fd9",
     "system": "x86_64-linux",
     "version": "0.1.0-r1"
   },
@@ -1050,7 +1050,7 @@
   },
   "trellis": {
     "attr": "default",
-    "built_at": 1798574360,
+    "built_at": 1798659280,
     "meta": {
       "mainProgram": "trellis"
     },
@@ -1060,7 +1060,7 @@
     },
     "pname": "trellis",
     "repo": "RogerNavelsaker/nixpkg-trellis",
-    "rev": "6eba322f78ba253d2c47c107b7aca8911e3ef37d",
+    "rev": "ad23efeb4e74ad6f617b6c532184b1da5259735d",
     "system": "x86_64-linux",
     "version": "0.3.0-r2"
   },
