@@ -440,7 +440,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1798575999,
+    "built_at": 1798660432,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -451,7 +451,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "5b18106fbd1fe1cddbe86ec0bc9da240ce2d228d",
+    "rev": "62f489c52f72108f7a806980a0cc50364304f4ba",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -474,7 +474,7 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1798577425,
+    "built_at": 1798660573,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
@@ -485,7 +485,7 @@
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "cc0cc8f0627119da370b78ed01a6e0a37379d948",
+    "rev": "a612a0f82e21bd468e180781b24c6f8d0614c53c",
     "system": "x86_64-linux",
     "version": "0.46.0"
   },
@@ -810,20 +810,20 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1798576208,
+    "built_at": 1798660523,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
     },
     "name": "pi-bolt",
     "outputs": {
-      "out": "/nix/store/n2slwxfjxvihf6xl0zhlsf7hq4liyb4d-pi-bolt-pi-bolt-v1.7.3"
+      "out": "/nix/store/bkys4i2dy2w5c4yps7g1fkircsrhg9fv-pi-bolt-pi-bolt-v1.7.4"
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "02cc50d63263bdca3605e4f052b92fcef5bb11e8",
+    "rev": "9b31089378d5590d1f4c614ec4580082f9ef49b1",
     "system": "x86_64-linux",
-    "version": "pi-bolt-v1.7.3"
+    "version": "pi-bolt-v1.7.4"
   },
   "pi-coding-agent": {
     "attr": "default",
@@ -983,7 +983,7 @@
   },
   "strava-cli": {
     "attr": "default",
-    "built_at": 1798551359,
+    "built_at": 1798660505,
     "meta": {
       "description": "Rust CLI for the Strava API v3 with per-user OAuth profiles",
       "mainProgram": "strava"
@@ -994,7 +994,7 @@
     },
     "pname": "strava-cli",
     "repo": "RogerNavelsaker/nixpkg-strava-cli",
-    "rev": "a590d2aed0c497afa51ca01a2a081e0d3e212636",
+    "rev": "ed7714c49a0409901f9b101d52a7bf414affc71a",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
