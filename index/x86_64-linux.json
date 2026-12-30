@@ -240,7 +240,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1798576617,
+    "built_at": 1798660898,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -251,7 +251,7 @@
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "2f2b300481f66825e7c1beab4eb3c708c170bde5",
+    "rev": "11c4099474f8ff9e51e689e8234849fd763d8a30",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
