@@ -523,6 +523,23 @@
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
+  "humus": {
+    "attr": "default",
+    "built_at": 1798594750,
+    "meta": {
+      "description": "Global $HOME cross-repo memory and todo CLI over Markdown, JSONL, and rhizome",
+      "mainProgram": "humus"
+    },
+    "name": "humus",
+    "outputs": {
+      "out": "/nix/store/m1q9xhjh86hqxqm9v37mkky8d0h71swg-humus-0.1.0-712025ea"
+    },
+    "pname": "humus",
+    "repo": "RogerNavelsaker/nixpkg-humus",
+    "rev": "10e974d33133da811437e1d3ea84ebd451fdfc3b",
+    "system": "x86_64-linux",
+    "version": "0.1.0-712025ea"
+  },
   "knip": {
     "attr": "default",
     "built_at": 1798574340,
