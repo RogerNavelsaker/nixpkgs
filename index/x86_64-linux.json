@@ -94,7 +94,7 @@
   },
   "burrow": {
     "attr": "default",
-    "built_at": 1798556225,
+    "built_at": 1798639947,
     "meta": {
       "mainProgram": "burrow"
     },
@@ -104,7 +104,7 @@
     },
     "pname": "burrow",
     "repo": "RogerNavelsaker/nixpkg-burrow",
-    "rev": "57b63232aa132c639ab1c1db1c3ff92200bdb93e",
+    "rev": "5fc5780171397211ea2129496678fe00f0f04d25",
     "system": "x86_64-linux",
     "version": "0.3.15-r1"
   },
