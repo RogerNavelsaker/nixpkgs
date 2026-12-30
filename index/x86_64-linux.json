@@ -175,7 +175,7 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1798574190,
+    "built_at": 1798640783,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
@@ -186,7 +186,7 @@
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "4cd0c20fcddbcf86d77aff3e62000b67abb72b14",
+    "rev": "a51d1defbdb2d68bc49d29c19af8fe78df6181f4",
     "system": "x86_64-linux",
     "version": "1.4.0"
   },
