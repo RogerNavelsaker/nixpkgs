@@ -1,7 +1,7 @@
 {
   "antigravity": {
     "attr": "default",
-    "built_at": 1798612965,
+    "built_at": 1798659614,
     "meta": {
       "description": "Antigravity CLI: terminal AI coding agent from Google Antigravity",
       "mainProgram": "antigravity"
@@ -12,7 +12,7 @@
     },
     "pname": "antigravity-cli",
     "repo": "RogerNavelsaker/nixpkg-antigravity",
-    "rev": "96731a65a4e788dc41c876c0282a22d9a0663ea6",
+    "rev": "555d7f987393e0fddd56c153b6ae43c7ebc8f102",
     "system": "x86_64-linux",
     "version": "1.6.6"
   },
@@ -638,7 +638,7 @@
   },
   "mnemosyne": {
     "attr": "default",
-    "built_at": 1798574523,
+    "built_at": 1798659509,
     "meta": {
       "description": "Local-first SQLite-backed AI memory CLI",
       "mainProgram": "mnemosyne"
@@ -649,7 +649,7 @@
     },
     "pname": "mnemosyne-memory",
     "repo": "RogerNavelsaker/nixpkg-mnemosyne",
-    "rev": "45df9cec4fb53eb73c699f2148ef85acdbb27778",
+    "rev": "e84a299eeb1e0aa40703e4408002adb48c09e65e",
     "system": "x86_64-linux",
     "version": "4.2.5"
   },
@@ -759,18 +759,18 @@
   },
   "orca-ops": {
     "attr": "default",
-    "built_at": 1798653354,
+    "built_at": 1798659701,
     "meta": {
       "description": "Batch fan-out and cleanup companion for orca-ide",
       "mainProgram": "orca-ops"
     },
     "name": "orca-ops",
     "outputs": {
-      "out": "/nix/store/8a5mfng44c9nxzwh9c9ynymas4fsgcxn-orca-ops-0.1.0"
+      "out": "/nix/store/ncbcn4wzs2gvkbfjhfqr0j2sfqmjii67-orca-ops-0.1.0"
     },
     "pname": "orca-ops",
     "repo": "RogerNavelsaker/nixpkg-orca-ops",
-    "rev": "2cac77fd197d3820b6ac1ecbf19c5269e0c423d8",
+    "rev": "21a3f49eb3bc7cd413ccc35ca5e02ef2ea817b12",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -1161,18 +1161,18 @@
   },
   "wt-ops": {
     "attr": "default",
-    "built_at": 1798653330,
+    "built_at": 1798659638,
     "meta": {
       "description": "Parallel worktree hygiene and cleanup companion",
       "mainProgram": "wt-ops"
     },
     "name": "wt-ops",
     "outputs": {
-      "out": "/nix/store/75sv4cia4bdcdz8gmgqfhy0l0i1vlrks-wt-ops-0.1.0"
+      "out": "/nix/store/424akbvplxlwwjl00zjm1kc7sqslwxpx-wt-ops-0.1.0"
     },
     "pname": "wt-ops",
     "repo": "RogerNavelsaker/nixpkg-wt-ops",
-    "rev": "94d3aa389877baeda3daf6c6295a73d1c94eee60",
+    "rev": "ee56f70ac63a2f43aea3470af13fbc76d342c99b",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
