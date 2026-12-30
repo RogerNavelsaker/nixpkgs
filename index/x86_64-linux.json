@@ -423,18 +423,18 @@
   },
   "gh-ops": {
     "attr": "default",
-    "built_at": 1798653359,
+    "built_at": 1798659169,
     "meta": {
       "description": "Fast GitHub CLI companion for multi-repo CI assessment, PR triage, and safe PR shipping",
       "mainProgram": "gh-ops"
     },
     "name": "gh-ops",
     "outputs": {
-      "out": "/nix/store/wql3wb3wnb6wvfpjkxqpklipibra398i-gh-ops-0.1.0"
+      "out": "/nix/store/wav7mmybv53a3f3f5s59cm6ix0zc8xm3-gh-ops-0.1.0"
     },
     "pname": "gh-ops",
     "repo": "RogerNavelsaker/nixpkg-gh-ops",
-    "rev": "d221f3c4a29d4617099fee39eca54ef4c47c975e",
+    "rev": "ccae4a78241f9cd29df344b664893d35102aa27a",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -525,20 +525,20 @@
   },
   "humus": {
     "attr": "default",
-    "built_at": 1798653266,
+    "built_at": 1798659103,
     "meta": {
       "description": "Global $HOME cross-repo memory and todo CLI over Markdown, JSONL, and rhizome",
       "mainProgram": "humus"
     },
     "name": "humus",
     "outputs": {
-      "out": "/nix/store/d4mm4flb822f2p53c9kysimb10lg3kh0-humus-0.1.0-2894f8cf"
+      "out": "/nix/store/8yciw1ccb108jk4dnmalybi9aw8pzxdv-humus-0.1.0-8990c433"
     },
     "pname": "humus",
     "repo": "RogerNavelsaker/nixpkg-humus",
-    "rev": "90480c384c8e0510c5cc9398084585a46bee5103",
+    "rev": "fa05dee35f3fb5f4795a57634d3a769b9c590a6d",
     "system": "x86_64-linux",
-    "version": "0.1.0-2894f8cf"
+    "version": "0.1.0-8990c433"
   },
   "knip": {
     "attr": "default",
@@ -921,20 +921,20 @@
   },
   "seeds": {
     "attr": "default",
-    "built_at": 1798653447,
+    "built_at": 1798659198,
     "meta": {
       "description": "Git-native issue tracker with Turso index over JSONL",
       "mainProgram": "seeds"
     },
     "name": "seeds",
     "outputs": {
-      "out": "/nix/store/iy0igixx0d9shyaz0jm46n51lp7y7nc9-seeds-0.1.0-95e0d4c9"
+      "out": "/nix/store/m1410hlfw22hq4n3vljq0v06f6df9vw8-seeds-0.1.0-f534feaa"
     },
     "pname": "seeds",
     "repo": "RogerNavelsaker/nixpkg-seeds",
-    "rev": "3c489e711a33b07411be2f458475b4f9ede522a0",
+    "rev": "09eef9f0f34c28911e0bac172fef49c348cec971",
     "system": "x86_64-linux",
-    "version": "0.1.0-95e0d4c9"
+    "version": "0.1.0-f534feaa"
   },
   "smallstep-ca": {
     "attr": "default",
@@ -1066,20 +1066,20 @@
   },
   "truffle": {
     "attr": "default",
-    "built_at": 1798653500,
+    "built_at": 1798659166,
     "meta": {
       "description": "Lexical and semantic search over local knowledge bases",
       "mainProgram": "truffle"
     },
     "name": "truffle",
     "outputs": {
-      "out": "/nix/store/s09k1wqkvrl22nby7058752y8vqa8m6s-truffle-0.1.0-74875ad5"
+      "out": "/nix/store/0li7l1hx85lhapmv10hqyk70hdc7m653-truffle-0.1.0-cfa1fed"
     },
     "pname": "truffle",
     "repo": "RogerNavelsaker/nixpkg-truffle",
-    "rev": "af8f15b44943ef87479d276685f49fda86217cfa",
+    "rev": "c6cc009c9d298ecbacf1150f641e16fcbac62eb2",
     "system": "x86_64-linux",
-    "version": "0.1.0-74875ad5"
+    "version": "0.1.0-cfa1fed"
   },
   "valkey": {
     "attr": "default",
