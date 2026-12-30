@@ -127,20 +127,20 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1798594072,
+    "built_at": 1798619547,
     "meta": {
       "description": "Git-native prompt composition CLI",
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/52gbah9sqfy7inwbww6psd5ynb1mp9a6-canopy-0.1.0-a76cdc34"
+      "out": "/nix/store/1nqn7qszhk7fcpcpb4y8b5yzvlvbhq28-canopy-0.1.0-21021ad4"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "29b50d1b4956246339002b0b23a5990bafef3bb1",
+    "rev": "7b0e2358f4903386739aae16a3a52b477cd26869",
     "system": "x86_64-linux",
-    "version": "0.1.0-a76cdc34"
+    "version": "0.1.0-21021ad4"
   },
   "caveman": {
     "attr": "default",
@@ -423,18 +423,18 @@
   },
   "gh-ops": {
     "attr": "default",
-    "built_at": 1798593953,
+    "built_at": 1798619460,
     "meta": {
       "description": "Fast GitHub CLI companion for multi-repo CI assessment, PR triage, and safe PR shipping",
       "mainProgram": "gh-ops"
     },
     "name": "gh-ops",
     "outputs": {
-      "out": "/nix/store/rv9vhm2idcnwjjjn1wm8jfvb5nyk1jkm-gh-ops-0.1.0"
+      "out": "/nix/store/mp001bw90rwagamy4ha7afa58dz3m92a-gh-ops-0.1.0"
     },
     "pname": "gh-ops",
     "repo": "RogerNavelsaker/nixpkg-gh-ops",
-    "rev": "082c6003cf55aeec4d67e53bdb577d06b6f8ff39",
+    "rev": "55681ca2ccdf426225aad2dfa1221a886ba8fcbb",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -525,20 +525,20 @@
   },
   "humus": {
     "attr": "default",
-    "built_at": 1798594750,
+    "built_at": 1798619400,
     "meta": {
       "description": "Global $HOME cross-repo memory and todo CLI over Markdown, JSONL, and rhizome",
       "mainProgram": "humus"
     },
     "name": "humus",
     "outputs": {
-      "out": "/nix/store/m1q9xhjh86hqxqm9v37mkky8d0h71swg-humus-0.1.0-712025ea"
+      "out": "/nix/store/akf7kgnf0nhymvlifl3r66azm1dbqv31-humus-0.1.0-4f3a1d96"
     },
     "pname": "humus",
     "repo": "RogerNavelsaker/nixpkg-humus",
-    "rev": "10e974d33133da811437e1d3ea84ebd451fdfc3b",
+    "rev": "54e59d80b379cca5d954959876c29220098526eb",
     "system": "x86_64-linux",
-    "version": "0.1.0-712025ea"
+    "version": "0.1.0-4f3a1d96"
   },
   "knip": {
     "attr": "default",
@@ -759,18 +759,18 @@
   },
   "orca-ops": {
     "attr": "default",
-    "built_at": 1798593864,
+    "built_at": 1798619415,
     "meta": {
       "description": "Batch fan-out and cleanup companion for orca-ide",
       "mainProgram": "orca-ops"
     },
     "name": "orca-ops",
     "outputs": {
-      "out": "/nix/store/blp3isdr1nd470x2yhlwz08p6w9nvdg3-orca-ops-0.1.0"
+      "out": "/nix/store/ifknphhnds5f3bwnp8a4g7bi9zr8kp9x-orca-ops-0.1.0"
     },
     "pname": "orca-ops",
     "repo": "RogerNavelsaker/nixpkg-orca-ops",
-    "rev": "bfbea1177efdf10aeaf9312b89fe47835410337e",
+    "rev": "c44404530fce115b0ed2412fa26acc2a97441425",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
@@ -1161,18 +1161,18 @@
   },
   "wt-ops": {
     "attr": "default",
-    "built_at": 1798593866,
+    "built_at": 1798619414,
     "meta": {
       "description": "Parallel worktree hygiene and cleanup companion",
       "mainProgram": "wt-ops"
     },
     "name": "wt-ops",
     "outputs": {
-      "out": "/nix/store/q2h3ry0p0ssvr90sadwqyb490f3mawz2-wt-ops-0.1.0"
+      "out": "/nix/store/0vb90x0bg6kwadp48y54q5lvkiypgnqm-wt-ops-0.1.0"
     },
     "pname": "wt-ops",
     "repo": "RogerNavelsaker/nixpkg-wt-ops",
-    "rev": "3c90e734860d844c4eb3434214fba5ad214f36e1",
+    "rev": "e03b8cad47538243b8a885874e9e574c63aa0aeb",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
