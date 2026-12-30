@@ -491,7 +491,7 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1798574199,
+    "built_at": 1798659008,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
@@ -502,7 +502,7 @@
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "933e50eef169d57ec516eaf533c6d9337dca739a",
+    "rev": "73a40d8f130c40129eb8ab45603729c747c52abb",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
@@ -1016,7 +1016,7 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1798574232,
+    "built_at": 1798659041,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
@@ -1027,7 +1027,7 @@
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "dc8f41ded850d59ce82377c4173f559db32a5376",
+    "rev": "6aaf2f091770e88ed4f5481b8d8c6c8964662473",
     "system": "x86_64-linux",
     "version": "4.0.7"
   },
