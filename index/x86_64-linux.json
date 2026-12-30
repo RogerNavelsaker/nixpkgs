@@ -127,20 +127,20 @@
   },
   "canopy": {
     "attr": "default",
-    "built_at": 1798659332,
+    "built_at": 1798667906,
     "meta": {
       "description": "Git-native prompt composition CLI",
       "mainProgram": "canopy"
     },
     "name": "canopy",
     "outputs": {
-      "out": "/nix/store/szqxb0p9haa4ck8vjmfpj7vykm4vyxy1-canopy-0.1.0-fbcb709"
+      "out": "/nix/store/bxgpdzv1zzskddcq3vn5919q8f9sqd6x-canopy-0.1.0-782105e"
     },
     "pname": "canopy",
     "repo": "RogerNavelsaker/nixpkg-canopy",
-    "rev": "11d5f52393405f0a6c732d995f34c54a1493d217",
+    "rev": "9f6844e61403150060fdd4fd7bb037f106de04f2",
     "system": "x86_64-linux",
-    "version": "0.1.0-fbcb709"
+    "version": "0.1.0-782105e"
   },
   "caveman": {
     "attr": "default",
@@ -655,20 +655,20 @@
   },
   "mulch": {
     "attr": "default",
-    "built_at": 1798659300,
+    "built_at": 1798667446,
     "meta": {
       "description": "Git-native structured expertise store with Turso index over JSONL",
       "mainProgram": "mulch"
     },
     "name": "mulch",
     "outputs": {
-      "out": "/nix/store/kx1gihyla8q11jrl21v1gj4dbybzd0sj-mulch-0.1.0-30641306"
+      "out": "/nix/store/jhdpzydpm2wf1hkng44bwxbbmnrnliil-mulch-0.1.0-cf673716"
     },
     "pname": "mulch",
     "repo": "RogerNavelsaker/nixpkg-mulch",
-    "rev": "3281362e033532d8e581a7b521ec9d3bf14b999b",
+    "rev": "1d4459677ef1163afd68a0b66baac8ad4cc31f63",
     "system": "x86_64-linux",
-    "version": "0.1.0-30641306"
+    "version": "0.1.0-cf673716"
   },
   "mycelium": {
     "attr": "default",
