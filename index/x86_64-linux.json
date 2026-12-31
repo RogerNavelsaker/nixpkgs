@@ -46,20 +46,20 @@
   },
   "beeper-desktop-cli": {
     "attr": "default",
-    "built_at": 1798659725,
+    "built_at": 1798747111,
     "meta": {
       "description": "CLI for the Beeper Desktop API",
       "mainProgram": "beeper"
     },
     "name": "beeper-desktop-cli",
     "outputs": {
-      "out": "/nix/store/wndr1mxsm2y8kq2hxqxhdq53rfxhgif8-beeper-desktop-cli-0.6.9"
+      "out": "/nix/store/c4qkgxg22qnlnr87lwgl4cmiyzzp3r9y-beeper-desktop-cli-0.6.10"
     },
     "pname": "beeper-desktop-cli",
     "repo": "RogerNavelsaker/nixpkg-beeper-desktop-cli",
-    "rev": "50b14cba85323ebfdc46a94088e6966e62e05eb9",
+    "rev": "a48b1f7253035a5b9a6abe183d714411ece10edc",
     "system": "x86_64-linux",
-    "version": "0.6.9"
+    "version": "0.6.10"
   },
   "bifrost": {
     "attr": "default",
@@ -322,20 +322,20 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1798659806,
+    "built_at": 1798747163,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
     },
     "name": "engram",
     "outputs": {
-      "out": "/nix/store/5z76v9lhny80c2m2pl1580gxy4g2y5r9-engram-3.9.0"
+      "out": "/nix/store/5pj4cpg28hkvk6n16cdjfba0268sr518-engram-3.10.0"
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "ff7ef8ce587e31710591d8007283e04998a027be",
+    "rev": "cca386185a2c4c9bde42862e45879b812a7f2d0d",
     "system": "x86_64-linux",
-    "version": "3.9.0"
+    "version": "3.10.0"
   },
   "espalier": {
     "attr": "default",
