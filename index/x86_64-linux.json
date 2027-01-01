@@ -94,7 +94,7 @@
   },
   "burrow": {
     "attr": "default",
-    "built_at": 1798639947,
+    "built_at": 1798832861,
     "meta": {
       "mainProgram": "burrow"
     },
@@ -104,7 +104,7 @@
     },
     "pname": "burrow",
     "repo": "RogerNavelsaker/nixpkg-burrow",
-    "rev": "5fc5780171397211ea2129496678fe00f0f04d25",
+    "rev": "683268fb1ae573ae8a7d37c543d744a590c90e84",
     "system": "x86_64-linux",
     "version": "0.3.15-r1"
   },
@@ -175,7 +175,7 @@
   },
   "cloudflare-cli": {
     "attr": "default",
-    "built_at": 1798640783,
+    "built_at": 1798832988,
     "meta": {
       "description": "The Cloudflare CLI — unified CLI for the entire Cloudflare platform",
       "mainProgram": "cf"
@@ -186,13 +186,13 @@
     },
     "pname": "cf",
     "repo": "RogerNavelsaker/nixpkg-cloudflare-cli",
-    "rev": "a51d1defbdb2d68bc49d29c19af8fe78df6181f4",
+    "rev": "e41bbb66e3cd24810432571e597fdd3f7c1d933b",
     "system": "x86_64-linux",
     "version": "1.4.0"
   },
   "codex": {
     "attr": "default",
-    "built_at": 1798640853,
+    "built_at": 1798832988,
     "meta": {
       "description": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
       "mainProgram": "codex"
@@ -203,7 +203,7 @@
     },
     "pname": "codex",
     "repo": "RogerNavelsaker/nixpkg-codex",
-    "rev": "02cc6b0a87138e1ff7f7d8aeb77f039c8f4ccc4d",
+    "rev": "96e802a8cedd08fb6281f2d663c1c1ebea685fca",
     "system": "x86_64-linux",
     "version": "0.180.0"
   },
@@ -491,7 +491,7 @@
   },
   "herdr": {
     "attr": "default",
-    "built_at": 1798659008,
+    "built_at": 1798833022,
     "meta": {
       "description": "Terminal workspace manager for AI coding agents",
       "mainProgram": "herdr"
@@ -502,7 +502,7 @@
     },
     "pname": "herdr",
     "repo": "RogerNavelsaker/nixpkg-herdr",
-    "rev": "73a40d8f130c40129eb8ab45603729c747c52abb",
+    "rev": "ee63a5883c16f7f9fde9812802eff684e12e9d01",
     "system": "x86_64-linux",
     "version": "0.9.5"
   },
