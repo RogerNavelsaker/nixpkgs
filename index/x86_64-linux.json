@@ -77,18 +77,18 @@
   },
   "browser-cli": {
     "attr": "default",
-    "built_at": 1798640835,
+    "built_at": 1798833019,
     "meta": {
       "description": "Control Firefox browser from CLI (bundled with WebExtension and policies)",
       "mainProgram": "browser-cli"
     },
     "name": "browser-cli",
     "outputs": {
-      "out": "/nix/store/dmksi4a7xllimbxb7hrha5wanwsi61r0-browser-cli-with-extension-0.4.0"
+      "out": "/nix/store/lqdm8imr4350x7kf5269x4y05r9vvvkd-browser-cli-with-extension-0.4.0"
     },
     "pname": "browser-cli",
     "repo": "RogerNavelsaker/nixpkg-browser-cli",
-    "rev": "f20554876adefcd768a5f0e7ff85b079d17d163e",
+    "rev": "421fcf8cdf82479c4422264ad73e3341f258720a",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -1016,7 +1016,7 @@
   },
   "tinacms-cli": {
     "attr": "default",
-    "built_at": 1798659041,
+    "built_at": 1798833084,
     "meta": {
       "description": "TinaCMS CLI",
       "mainProgram": "tinacms"
@@ -1027,7 +1027,7 @@
     },
     "pname": "tinacms-cli",
     "repo": "RogerNavelsaker/nixpkg-tinacms-cli",
-    "rev": "6aaf2f091770e88ed4f5481b8d8c6c8964662473",
+    "rev": "b851751efcf3574e08009fd80066a78faf51030e",
     "system": "x86_64-linux",
     "version": "4.0.7"
   },
