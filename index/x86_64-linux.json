@@ -474,20 +474,20 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1798660573,
+    "built_at": 1798748728,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/cahq1qaaxx21mr951y8pzbq8gjskdb21-headroom-ai-0.46.0"
+      "out": "/nix/store/s6ba1rzjvsbj196hc47v9yqcn9asq5lw-headroom-ai-0.47.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "a612a0f82e21bd468e180781b24c6f8d0614c53c",
+    "rev": "2ecad989da5a26b0e3a39e754cc6f7019de2e89d",
     "system": "x86_64-linux",
-    "version": "0.46.0"
+    "version": "0.47.0"
   },
   "herdr": {
     "attr": "default",
@@ -508,7 +508,7 @@
   },
   "hevy-cli": {
     "attr": "default",
-    "built_at": 1798639580,
+    "built_at": 1798759648,
     "meta": {
       "description": "Rust CLI for the Hevy public REST API (API-key and OAuth profiles)",
       "mainProgram": "hevy"
@@ -519,7 +519,7 @@
     },
     "pname": "hevy-cli",
     "repo": "RogerNavelsaker/nixpkg-hevy-cli",
-    "rev": "fcde4f32e7e7348ee7e3b8f3b50b10f2bef43913",
+    "rev": "e21a76b7f92abcff4e4429ff7a6b7e464bb5c6e2",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
