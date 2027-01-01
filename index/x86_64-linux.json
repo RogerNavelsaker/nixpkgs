@@ -32,7 +32,7 @@
   },
   "aweb": {
     "attr": "default",
-    "built_at": 1798660706,
+    "built_at": 1798835696,
     "meta": {},
     "name": "aweb",
     "outputs": {
@@ -40,7 +40,7 @@
     },
     "pname": "aw",
     "repo": "RogerNavelsaker/nixpkg-aweb",
-    "rev": "e30330992f6f2c919b1025a443e4876d0c4aff48",
+    "rev": "140b9ee1d1e5422e720a2fd587a5313d9919a7a8",
     "system": "x86_64-linux",
     "version": "unstable-2026-12-09"
   },
@@ -240,7 +240,7 @@
   },
   "deckcraft": {
     "attr": "default",
-    "built_at": 1798660898,
+    "built_at": 1798835997,
     "meta": {
       "description": "DeckCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "deckcraft"
@@ -251,7 +251,7 @@
     },
     "pname": "deckcraft",
     "repo": "RogerNavelsaker/nixpkg-deckcraft",
-    "rev": "11c4099474f8ff9e51e689e8234849fd763d8a30",
+    "rev": "95847a897d15df018448182b82cd36d79d3f928a",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -291,7 +291,7 @@
   },
   "docling": {
     "attr": "default",
-    "built_at": 1798661354,
+    "built_at": 1798836126,
     "meta": {},
     "name": "docling",
     "outputs": {
@@ -299,7 +299,7 @@
     },
     "pname": "docling",
     "repo": "RogerNavelsaker/nixpkg-docling",
-    "rev": "ee1d4f3f1db543e3d53c954fe10f967e2ddb2de8",
+    "rev": "99680f891eb8591136fce8357458f510363e17bb",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -339,24 +339,24 @@
   },
   "espalier": {
     "attr": "default",
-    "built_at": 1798662693,
+    "built_at": 1798844209,
     "meta": {
       "description": "Standalone Git native specs and plans CLI",
       "mainProgram": "espalier"
     },
     "name": "espalier",
     "outputs": {
-      "out": "/nix/store/hib81l09rn9s82y1qh476ifb49hsz4s1-espalier-0.1.0-46bf9fe"
+      "out": "/nix/store/9zpncr0nslmjb45qkcj8qizbaczfif1k-espalier-0.1.0-20cadf2"
     },
     "pname": "espalier",
     "repo": "RogerNavelsaker/nixpkg-espalier",
-    "rev": "ff73633bf7fe42a21eb743ce0af7d383925a29ba",
+    "rev": "aaccdc047a1c546f19664ed53595be2f1bdab04c",
     "system": "x86_64-linux",
-    "version": "0.1.0-46bf9fe"
+    "version": "0.1.0-20cadf2"
   },
   "figcraft": {
     "attr": "default",
-    "built_at": 1798660661,
+    "built_at": 1798835680,
     "meta": {
       "description": "FigCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "figcraft"
@@ -367,7 +367,7 @@
     },
     "pname": "figcraft",
     "repo": "RogerNavelsaker/nixpkg-figcraft",
-    "rev": "a7aaecc391a17a944f8b7e3dab9daf977da964a8",
+    "rev": "b692be89356a09828a0e2f9734ab1f036a0e3a86",
     "system": "x86_64-linux",
     "version": "0.21.0"
   },
@@ -440,7 +440,7 @@
   },
   "gridcraft": {
     "attr": "default",
-    "built_at": 1798660432,
+    "built_at": 1798835260,
     "meta": {
       "description": "GridCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "gridcraft"
@@ -451,7 +451,7 @@
     },
     "pname": "gridcraft",
     "repo": "RogerNavelsaker/nixpkg-gridcraft",
-    "rev": "62f489c52f72108f7a806980a0cc50364304f4ba",
+    "rev": "5abcf4a57d33cd90bf3bf9f507e5cbc8db205a46",
     "system": "x86_64-linux",
     "version": "0.20.0"
   },
@@ -474,18 +474,18 @@
   },
   "headroom": {
     "attr": "default",
-    "built_at": 1798748728,
+    "built_at": 1798836554,
     "meta": {
       "description": "Headroom proxy pinned to the Caveman retrieval safeguard",
       "mainProgram": "headroom"
     },
     "name": "headroom",
     "outputs": {
-      "out": "/nix/store/s6ba1rzjvsbj196hc47v9yqcn9asq5lw-headroom-ai-0.47.0"
+      "out": "/nix/store/2wqb736brsw9sswqjkmy3fx6dqk3in50-headroom-ai-0.47.0"
     },
     "pname": "headroom-ai",
     "repo": "RogerNavelsaker/nixpkg-headroom",
-    "rev": "2ecad989da5a26b0e3a39e754cc6f7019de2e89d",
+    "rev": "0e50c4b2b0bb48aa7a9a41ef25440cfd4d090e84",
     "system": "x86_64-linux",
     "version": "0.47.0"
   },
@@ -593,7 +593,7 @@
   },
   "lightcraft": {
     "attr": "default",
-    "built_at": 1798672189,
+    "built_at": 1798844680,
     "meta": {
       "description": "LightCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "lightcraft"
@@ -604,7 +604,7 @@
     },
     "pname": "lightcraft",
     "repo": "RogerNavelsaker/nixpkg-lightcraft",
-    "rev": "f73ebe6a07f38efef228119fae3334b0cadd537f",
+    "rev": "63d9270813e8eac865c541cab5a51a3a17a1d1d2",
     "system": "x86_64-linux",
     "version": "0.24.0"
   },
@@ -810,7 +810,7 @@
   },
   "pi-bolt": {
     "attr": "default",
-    "built_at": 1798660523,
+    "built_at": 1798835446,
     "meta": {
       "description": "Pi coding agent compiled ahead of time to native code",
       "mainProgram": "pi-bolt"
@@ -821,7 +821,7 @@
     },
     "pname": "pi-bolt",
     "repo": "RogerNavelsaker/nixpkg-pi-bolt",
-    "rev": "9b31089378d5590d1f4c614ec4580082f9ef49b1",
+    "rev": "9d755b0fa5deed62baed1faac894a78b4167933e",
     "system": "x86_64-linux",
     "version": "pi-bolt-v1.7.4"
   },
@@ -983,7 +983,7 @@
   },
   "strava-cli": {
     "attr": "default",
-    "built_at": 1798660505,
+    "built_at": 1798835426,
     "meta": {
       "description": "Rust CLI for the Strava API v3 with per-user OAuth profiles",
       "mainProgram": "strava"
@@ -994,7 +994,7 @@
     },
     "pname": "strava-cli",
     "repo": "RogerNavelsaker/nixpkg-strava-cli",
-    "rev": "ed7714c49a0409901f9b101d52a7bf414affc71a",
+    "rev": "4ebfddce1095fc97d9eb41136a5070f0942fe0fc",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
