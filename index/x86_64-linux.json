@@ -274,7 +274,7 @@
   },
   "designcraft": {
     "attr": "default",
-    "built_at": 1798673423,
+    "built_at": 1798832698,
     "meta": {
       "description": "DesignCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "designcraft"
@@ -285,7 +285,7 @@
     },
     "pname": "designcraft",
     "repo": "RogerNavelsaker/nixpkg-designcraft",
-    "rev": "29753e0832a298715f9b89030da4a72a201a562d",
+    "rev": "e655e58c12ef88aaf36b47189344e116eb66a138",
     "system": "x86_64-linux",
     "version": "0.23.0"
   },
@@ -1111,7 +1111,7 @@
   },
   "vectorcraft": {
     "attr": "default",
-    "built_at": 1798673433,
+    "built_at": 1798832697,
     "meta": {
       "description": "VectorCraft, an open-source creative app from the ArtCraft Craft app suite",
       "mainProgram": "vectorcraft"
@@ -1122,7 +1122,7 @@
     },
     "pname": "vectorcraft",
     "repo": "RogerNavelsaker/nixpkg-vectorcraft",
-    "rev": "0b19be99ca0bd9a700bb53eab26a34b8e163db07",
+    "rev": "db7476f1d202219ad378cc695933ccd21afd480f",
     "system": "x86_64-linux",
     "version": "0.27.0"
   },
