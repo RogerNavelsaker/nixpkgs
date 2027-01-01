@@ -689,7 +689,7 @@
   },
   "nebula-commander": {
     "attr": "default",
-    "built_at": 1798673521,
+    "built_at": 1798832727,
     "meta": {},
     "name": "nebula-commander",
     "outputs": {
@@ -697,7 +697,7 @@
     },
     "pname": "nebula-commander",
     "repo": "RogerNavelsaker/nixpkg-nebula-commander",
-    "rev": "07e0a559cd525b78eaa73eb0a18e136847f3e61e",
+    "rev": "0f04f4d62945a56fefef794a3a50a260cb634912",
     "system": "x86_64-linux",
     "version": ""
   },
@@ -827,7 +827,7 @@
   },
   "pi-coding-agent": {
     "attr": "default",
-    "built_at": 1798639931,
+    "built_at": 1798832853,
     "meta": {
       "mainProgram": "pi-coding-agent"
     },
@@ -837,7 +837,7 @@
     },
     "pname": "pi-coding-agent",
     "repo": "RogerNavelsaker/nixpkg-pi-coding-agent",
-    "rev": "3d9ddc6029301c5965c7a464f622a38e1edb14e0",
+    "rev": "06e8eae5134fb59f590f27991e2c981f2e44cc68",
     "system": "x86_64-linux",
     "version": "1.12.0-r4"
   },
