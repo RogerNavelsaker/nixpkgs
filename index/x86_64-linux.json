@@ -406,7 +406,7 @@
   },
   "gemini": {
     "attr": "default",
-    "built_at": 1798833858,
+    "built_at": 1798872438,
     "meta": {
       "description": "Gemini CLI",
       "mainProgram": "gemini"
@@ -417,7 +417,7 @@
     },
     "pname": "gemini",
     "repo": "RogerNavelsaker/nixpkg-gemini",
-    "rev": "eccf6b6c543e420c71b06cf72385ae8ec45eaefd",
+    "rev": "f0e895617a69280027c86c09cc5b54d912da12d7",
     "system": "x86_64-linux",
     "version": "0.74.1"
   },
