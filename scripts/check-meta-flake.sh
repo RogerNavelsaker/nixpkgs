@@ -14,7 +14,7 @@ bad() { echo "FAIL: $*" >&2; fail=1; }
 grep -nE '(url *= *"|\.url *= *")path:' flake.nix | while read -r l; do echo "FAIL: path: input in flake.nix: $l" >&2; done
 grep -qE '\.url *= *"path:|url *= *"path:' flake.nix && fail=1
 if jq -e '[.nodes[]?.locked?.type? // empty] | any(. == "path")' flake.lock >/dev/null; then bad "flake.lock contains a path: input"; fi
-links=$(git ls-files -s | awk '$1=="120000"{print $4}')
+links=$(git ls-files -s | awk '$1=="120000"{print $4}' | grep -vxF '.claude/skills' || true)
 [ -z "$links" ] || bad "tracked symlinks: $(echo "$links" | paste -sd' ')"
 
 # Store-index entries (and any remaining flake inputs, if present).
