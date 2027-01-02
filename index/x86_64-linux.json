@@ -322,20 +322,20 @@
   },
   "engram": {
     "attr": "default",
-    "built_at": 1798833675,
+    "built_at": 1798872250,
     "meta": {
       "description": "Engram CLI: Persistent memory for AI coding agents",
       "mainProgram": "engram"
     },
     "name": "engram",
     "outputs": {
-      "out": "/nix/store/5pj4cpg28hkvk6n16cdjfba0268sr518-engram-3.10.0"
+      "out": "/nix/store/k6ssrnnzwgr84809m1lr2mnj0xxbgfm2-engram-3.11.0"
     },
     "pname": "engram",
     "repo": "RogerNavelsaker/nixpkg-engram",
-    "rev": "b1734b14e2ced36cc11f190e8003143aabd29a5d",
+    "rev": "300ae2d510e11db6ea0346294aef119eee847b27",
     "system": "x86_64-linux",
-    "version": "3.10.0"
+    "version": "3.11.0"
   },
   "espalier": {
     "attr": "default",
@@ -508,18 +508,18 @@
   },
   "hevy-cli": {
     "attr": "default",
-    "built_at": 1798759648,
+    "built_at": 1798869459,
     "meta": {
       "description": "Rust CLI for the Hevy public REST API (API-key and OAuth profiles)",
       "mainProgram": "hevy"
     },
     "name": "hevy-cli",
     "outputs": {
-      "out": "/nix/store/rw1cfxdki0z6xa0sypq91i7fh7ihbwf0-hevy-cli-0.1.0"
+      "out": "/nix/store/9ri0jhiyyvk16lsd82cjk81b6bjlc4qf-hevy-cli-0.1.0"
     },
     "pname": "hevy-cli",
     "repo": "RogerNavelsaker/nixpkg-hevy-cli",
-    "rev": "e21a76b7f92abcff4e4429ff7a6b7e464bb5c6e2",
+    "rev": "c60dc702e2a1ae3509a1d0220aaa15547b337593",
     "system": "x86_64-linux",
     "version": "0.1.0"
   },
