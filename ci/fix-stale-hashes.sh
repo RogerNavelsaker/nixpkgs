@@ -3,7 +3,7 @@
 # pinned hash in flake.nix from the "got:" value and rebuild. Bounded retries. Run from the repo root.
 # Usage: fix-stale-hashes.sh <flake-attr>...   (default: .#default)
 # Only dependency-hash lines are rewritten (outputHash, npmDepsHash, vendorHash, cargoHash, ...; plus plain
-# `hash =` for kind none, which pins no upstream source). Anything else, or no progress, exits 1 so the
+# `hash =` for kind none, which pins no upstream source; quoted `"crate" = ` entries of cargoLock.outputHashes). Anything else, or no progress, exits 1 so the
 # caller can revert the lock refresh. Never touches source rev/hash lines of tracked upstreams.
 set -uo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -12,7 +12,10 @@ cd "$(git rev-parse --show-toplevel)"
 
 targets=("$@"); [ "${#targets[@]}" -gt 0 ] || targets=(.#default)
 max=${FIX_HASH_MAX_ATTEMPTS:-5}
-keys='outputHash|npmDepsHash|vendorHash|cargoHash|pnpmDepsHash|yarnOfflineCacheHash'
+# "crate-name" = "sha256-..." entries (cargoLock.outputHashes for git dependencies) are dependency hashes too.
+# Searched: flake.nix and every nix/*.nix (fetch and package expressions such as nix/package.nix).
+nix_files=(flake.nix $(find nix -name '*.nix' 2>/dev/null | sort))
+keys='"[^"]+"|outputHash|npmDepsHash|vendorHash|cargoHash|pnpmDepsHash|yarnOfflineCacheHash'
 if [ -f "$SYNC_CONFIG" ] && [ "$(jq -r '.kind // ""' "$SYNC_CONFIG")" = none ]; then keys="$keys|hash"; fi
 
 for attempt in $(seq 1 "$max"); do
@@ -26,11 +29,15 @@ for attempt in $(seq 1 "$max"); do
     rm -f "$log"
     for p in "${pairs[@]}"; do
       old=${p% *}; new=${p#* }; eold=${old//+/\\+}  # base64 hashes: only '+' is a regex metachar
-      if ! grep -qE "^[[:space:]]*($keys)[[:space:]]*=[[:space:]]*\"$eold\"" flake.nix; then
-        echo "fix-stale-hashes: stale hash $old is not a dependency-hash line in flake.nix; refusing to rewrite" >&2; exit 1
+      hit=""
+      for f in "${nix_files[@]}"; do
+        if grep -qE "^[[:space:]]*($keys)[[:space:]]*=[[:space:]]*\"$eold\"" "$f"; then hit=$f; break; fi
+      done
+      if [ -z "$hit" ]; then
+        echo "fix-stale-hashes: stale hash $old is not a dependency-hash line in ${nix_files[*]}; refusing to rewrite" >&2; exit 1
       fi
-      sed -i -E "s#^([[:space:]]*($keys)[[:space:]]*=[[:space:]]*\")$eold(\")#\1$new\3#" flake.nix
-      echo "fix-stale-hashes: $old -> $new"
+      sed -i -E "s#^([[:space:]]*($keys)[[:space:]]*=[[:space:]]*\")$eold(\")#\1$new\3#" "$hit"
+      echo "fix-stale-hashes: $old -> $new ($hit)"
     done
     break
   done

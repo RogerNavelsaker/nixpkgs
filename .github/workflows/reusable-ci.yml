@@ -78,6 +78,7 @@ jobs:
         if: inputs.sync_checks
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+          CHECK_UPSTREAM_DRIFT: ${{ github.event_name == 'pull_request' && '0' || '1' }}
           GH_TOKEN: ${{ github.token }}
         run: nix shell nixpkgs#jq -c bash "$RUNNER_TEMP/nixpkgs-ci/check-sync.sh"
 
