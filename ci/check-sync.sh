@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Central sync checks for nixpkg-* repos. Run from (or inside) a caller checkout; reads .nixpkg-sync.json.
 # One PASS/FAIL/SKIP line per check; exit non-zero on any FAIL.
-# Env: CHECK_OFFLINE=1 skips network checks; BASE_REF=<ref> enables the bump-on-change check;
+# Env: CHECK_OFFLINE=1 skips network checks; CHECK_UPSTREAM_DRIFT=0 skips only the manifest-vs-upstream drift check
+#      (PR CI: drift is not caused by the PR; the scheduled sync runs with it enabled); BASE_REF=<ref> enables the bump-on-change check;
 #      SYNC_CONFIG=<file> overrides .nixpkg-sync.json; GH_TOKEN used by `gh api` for github-release.
 set -uo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -89,6 +90,8 @@ else
     bad "manifest version readable ($VERSION_FILE)"
   elif [ "${CHECK_OFFLINE:-0}" = 1 ]; then
     skip "manifest version == latest upstream (CHECK_OFFLINE=1)"
+  elif [ "${CHECK_UPSTREAM_DRIFT:-1}" = 0 ]; then
+    skip "manifest version == latest upstream (CHECK_UPSTREAM_DRIFT=0; the scheduled sync enforces drift)"
   else
     latest=$(latest_upstream)
     if [ -z "$latest" ] || [ "$latest" = null ]; then
@@ -115,7 +118,7 @@ else
   if [ "${#PINNED_PATHS[@]}" -gt 0 ] && [ -n "$(git diff --name-only "$base" -- "${PINNED_PATHS[@]}")" ]; then changed="${PINNED_PATHS[*]}"; fi
   # Dependency-hash lines (outputHash, npmDepsHash, vendorHash, ...) derive from the toolchain, not the source:
   # they may drift without a version bump, but only alongside a flake.lock change (nixpkgs/bun2nix moved).
-  DEPHASH_LINE='^[+-][[:space:]]*(outputHash|npmDepsHash|vendorHash|cargoHash|pnpmDepsHash|yarnOfflineCacheHash)[[:space:]]*='
+  DEPHASH_LINE='^[+-][[:space:]]*("[^"]+"|outputHash|npmDepsHash|vendorHash|cargoHash|pnpmDepsHash|yarnOfflineCacheHash)[[:space:]]*='
   lock_moved=0; git diff --quiet "$base" -- flake.lock || lock_moved=1
   if [ -z "$changed" ] && [ -n "$PINNED_FLAKE_REGEX" ]; then
     flake_lines=$(git diff -U0 "$base" -- flake.nix | grep -E '^[+-][^+-]' | grep -E "$PINNED_FLAKE_REGEX")

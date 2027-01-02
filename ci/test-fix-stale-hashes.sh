@@ -10,7 +10,7 @@ cat > "$ROOT/bin/nix" <<'S'
 #!/usr/bin/env bash
 echo "$*" >> "$STUB_LOG"
 case "${STUB_MODE:-}" in
-  mismatch) grep -qF 'sha256-NEW+hash/AAAA=' flake.nix && exit 0
+  mismatch) grep -rqF 'sha256-NEW+hash/AAAA=' flake.nix nix 2>/dev/null && exit 0
     printf 'error: hash mismatch in fixed-output derivation:\n         specified: %s\n            got:    sha256-NEW+hash/AAAA=\n' "$STUB_OLD" >&2; exit 1 ;;
   always) printf 'error: hash mismatch\n         specified: %s\n            got:    sha256-NEW+hash/AAAA=\n' "$STUB_OLD" >&2; exit 1 ;;
   other) echo 'error: builder failed' >&2; exit 1 ;;
@@ -31,5 +31,10 @@ mk src git-tag "hash = \"$OLD\";";             t "tracked-source hash never rewr
 mk none none "hash = \"$OLD\";";               t "kind none plain hash rewritten" none mismatch 0 'sha256-NEW+hash/AAAA='
 mk other git-tag "outputHash = \"$OLD\";";     t "non-hash failure fails fast" other other 1 -
 mk loop git-tag "outputHash = \"$OLD\";";      t "bounded attempts" loop always 1 -
+# cargoLock.outputHashes git-dep entry lives in nix/package.nix, not flake.nix; still rewritten, flake.nix untouched
+d=$ROOT/cargo; mkdir -p "$d/nix"; (cd "$d" && git init -q -b main && jq -n '{kind:"git-tag"}' > .nixpkg-sync.json && echo '{ }' > flake.nix \
+  && printf '  outputHashes = {\n    "rhizome-0.1.0" = "%s";\n  };\n' "$OLD" > nix/package.nix && git add -A && git commit -qm base)
+t "quoted outputHashes entry in nix/*.nix rewritten" cargo mismatch 0 -
+grep -qF 'sha256-NEW+hash/AAAA=' "$ROOT/cargo/nix/package.nix" && echo "ok    outputHashes rewrite landed in nix/package.nix" || { echo "NOTOK outputHashes location"; nfail=1; }
 mk ok git-tag "outputHash = \"$OLD\";";        t "clean build is a no-op" ok pass 0 "$OLD"
 exit $nfail

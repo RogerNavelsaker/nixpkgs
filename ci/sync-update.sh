@@ -11,5 +11,6 @@ elif [ -f ./update.sh ]; then bash ./update.sh
 elif [ -f package.json ] && grep -q '"sync:source"' package.json; then nix shell nixpkgs#bun -c sh -c 'bun run sync:source'
 elif [ -f scripts/sync-from-github.sh ]; then bash scripts/sync-from-github.sh
 elif [ -f scripts/sync-from-upstream.sh ]; then bash scripts/sync-from-upstream.sh
+elif [ "$(cfg kind)" = git-head ]; then bash "$NIXPKG_CI_DIR/sync-git-head.sh"  # nix-update cannot bump git-head pins
 else nix run nixpkgs#nix-update -- --flake default
 fi
